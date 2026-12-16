@@ -42,6 +42,15 @@ topics:
         pedagogical_role: "Connect subspace projection, reconstruction-error minimisation, variance maximisation, algorithm and evaluation."
         intended_use: "Reference for the written lesson sequence, learning objectives and worked example."
         caveat: "Check covariance and matrix-dimension conventions; do not reuse course figures or exercises without permission."
+      - id: purdue-statistical-consultants-cheat-sheet
+        title: "A Cheat Sheet for Statistical Consultants — PCA section 6.1"
+        creator: "Chong Gu / Purdue University"
+        format: compact-reference
+        url: "https://www.stat.purdue.edu/~chong/stat582/pdfs/cheat.pdf"
+        status: selected
+        pedagogical_role: "Compact reminder of covariance eigendecomposition, explained variability and scaling sensitivity."
+        intended_use: "Supplementary quick-reference inspiration, not a model for the full synthesis sheet."
+        caveat: "The PCA subsection is brief and embedded in a broader statistical reference; it is not a standalone PCA lesson."
       - id: shlens-pca-tutorial-2014
         title: "A Tutorial on Principal Component Analysis"
         creator: "Jonathon Shlens"
@@ -51,3 +60,10 @@ topics:
         pedagogical_role: "Bridge an experimental motivation to change of basis, covariance, eigenvectors and SVD."
         intended_use: "Reference for the mathematical narrative and PCA–SVD connection."
         caveat: "Assumes working knowledge of linear algebra; complement with statistical references."
+    format_gaps:
+      flashcards: "No dedicated PCA flashcard deck selected after review; create original cards from the validated ML Lab synthesis."
+    not_selected:
+      - url: "https://www.studley.ai/study-sets/mathematics/principal-component-analysis/flashcards"
+        reason: "Deck title suggests PCA, but much of its content concerns SVD, matrix norms and matrix completion; too mixed for a PCA-specific recommendation."
+      - url: "https://getoncourse.ai/flashcards/cfa/quantitative-methods-level-ii/machine-learning/principal-components-analysis-and-clustering-algorithms/"
+        reason: "The visible cards include numerous unrelated questions; insufficient topical precision."
