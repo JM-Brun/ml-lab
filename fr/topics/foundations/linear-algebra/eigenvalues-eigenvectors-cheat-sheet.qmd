@@ -9,7 +9,7 @@ lang: fr
 :::
 
 ::: {.callout-tip .key-takeaway}
-**Modèle mental :** un vecteur propre identifie une direction invariante d'une application linéaire carrée ; sa valeur propre est le facteur d'échelle signé sur cette direction.
+**Modèle mental :** un vecteur propre engendre un sous-espace invariant de dimension 1 pour une application linéaire carrée. Pour un couple propre réel, la valeur propre réelle donne le facteur d'échelle signé ; une valeur propre non réelle nécessite des vecteurs complexes (ou correspond à un plan réel invariant pour une paire conjuguée).
 :::
 
 ## Relation fondamentale
@@ -19,7 +19,7 @@ flowchart LR
  v["v ≠ 0"] --> A["Appliquer A"]
  A --> av["Av = λv"]
  av --> line["Même droite vectorielle"]
- av --> scale["λ : facteur signé"]
+ av --> scale["λ réel : facteur signé"]
 ```
 
 \[
@@ -35,7 +35,7 @@ Une solution non nulle existe exactement lorsque \(\det(A-\lambda I)=0\).
 2. Pour chaque valeur propre, résoudre \((A-\lambda I)v=0\).
 3. L'ensemble des solutions forme le sous-espace propre \(E_\lambda=\ker(A-\lambda I)\).
 
-Un vecteur propre est non nul et n'est pas unique : tous ses multiples non nuls représentent la même direction.
+Un vecteur propre est non nul et n'est pas unique : tous ses multiples non nuls engendrent le même sous-espace propre de dimension 1. Pour une matrice réelle, les valeurs propres non réelles apparaissent par paires conjuguées et leurs vecteurs propres sont généralement complexes.
 
 ## La multiplicité a deux sens
 
