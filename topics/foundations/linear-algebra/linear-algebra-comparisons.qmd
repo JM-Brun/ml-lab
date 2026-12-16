@@ -18,15 +18,15 @@ subtitle: "PCA vs SVD · eigenvalues vs singular values · exact vs numerical ra
 | Role of $k$ | Number of components retained | Truncation level for a low-rank approximation |
 
 For a centred observations-by-features matrix $X_c\in\mathbb R^{n\times p}$, with $n>1$, the thin SVD is
-$
+$$
 X_c=U\Sigma V^T.
-$
+$$
 The columns of $V$ are the principal directions. Under the sample-covariance convention,
-$
+$$
 S=\frac{X_c^TX_c}{n-1},
 \qquad
 \lambda_i(S)=\frac{\sigma_i^2}{n-1}.
-$
+$$
 Thus PCA can be computed through the SVD of centred data, or through the eigendecomposition of its covariance matrix. These are two computational routes to the same principal subspaces in exact arithmetic.
 
 **Important choices:** centring is part of ordinary covariance PCA; scaling each feature changes the metric and therefore the result. The SVD itself does not decide whether data should be centred or standardised.
@@ -59,9 +59,9 @@ flowchart LR
 ```
 
 For any matrix $A\in\mathbb C^{m\times n}$,
-$
+$$
 \sigma_i(A)=\sqrt{\lambda_i(A^*A)}
-$
+$$
 for each nonzero singular value, paired with the corresponding positive eigenvalue of $A^*A$, where $A^*$ is the conjugate transpose. For real matrices, $A^*=A^T$.
 
 Do **not** identify eigenvalues with singular values in general. If $A$ is real symmetric, its singular values are $|\lambda_i(A)|$. They equal its eigenvalues only when $A$ is also positive semidefinite.
@@ -69,14 +69,14 @@ Do **not** identify eigenvalues with singular values in general. If $A$ is real 
 ## 3. Exact rank and numerical rank
 
 **Exact rank** is the dimension of the image (equivalently, the number of strictly nonzero singular values in exact arithmetic):
-$
+$$
 \operatorname{rank}(A)=\#\{i:\sigma_i>0\}.
-$
+$$
 
 In floating-point computation, tiny singular values may reflect rounding, measurement noise or weak but real structure. A numerical rank therefore applies a threshold:
-$
+$$
 \operatorname{rank}_{\tau}(A)=\#\{i:\sigma_i>\tau\}.
-$
+$$
 
 - The threshold must be interpreted relative to the scale of the matrix.
 - A common roundoff heuristic uses a factor proportional to machine precision, matrix dimensions and the largest singular value.
