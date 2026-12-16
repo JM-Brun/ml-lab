@@ -117,4 +117,4 @@ Les deux droites invariantes sont perpendiculaires. La première est dilatée d'
 **Comparer les notions :** [Valeurs propres vs valeurs singulières et rang exact vs numérique](linear-algebra-comparisons.qmd)
 
 
-[Exercices appliqués](${link})
+[Exercices appliqués](applied-exercises.qmd)
