@@ -63,24 +63,24 @@ Here $r=\operatorname{rank}(X_c)$ is the number of positive covariance eigenvalu
 ## Worked example: covariance, eigenvalues and retained variance
 
 Take four observations (rows) in two features, already centred:
-\[
+$$
 X_c=\begin{bmatrix}-1&0\\1&0\\0&-2\\0&2\end{bmatrix}.
-\]
-There are \(n=4\) observations. Under the sample-covariance convention,
-\[
+$$
+There are $n=4$ observations. Under the sample-covariance convention,
+$$
 X_c^TX_c=\begin{bmatrix}2&0\\0&8\end{bmatrix},
 \qquad
 S=\frac{X_c^TX_c}{n-1}
 =\begin{bmatrix}2/3&0\\0&8/3\end{bmatrix}.
-\]
-The eigenpairs are \((2/3,e_1)\) and \((8/3,e_2)\). Therefore PC1 is \(e_2\), not \(e_1\), and its score vector is
-\[
+$$
+The eigenpairs are $(2/3,e_1)$ and $(8/3,e_2)$. Therefore PC1 is $e_2$, not $e_1$, and its score vector is
+$$
 X_ce_2=\begin{bmatrix}0\\0\\-2\\2\end{bmatrix}.
-\]
-The total variance is \(2/3+8/3=10/3\). Keeping only PC1 retains
-\[
+$$
+The total variance is $2/3+8/3=10/3$. Keeping only PC1 retains
+$$
 \frac{8/3}{10/3}=\frac45=0.8=80\%
-\]
+$$
 of the sample variance. This is a statement about variance/reconstruction, not a guarantee of predictive usefulness.
 
 ## Explained variance
