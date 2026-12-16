@@ -110,4 +110,4 @@ On peut aussi écrire $Ax=2a_1-a_2$ : une combinaison linéaire des colonnes. Ce
 **Comparer les notions :** [ACP vs SVD, valeurs propres vs singulières et rang numérique](linear-algebra-comparisons.qmd)
 
 
-[Exercices appliqués](${link})
+[Exercices appliqués](applied-exercises.qmd)
