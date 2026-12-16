@@ -17,6 +17,17 @@ The scalar $\lambda$ is the eigenvalue. It describes signed scaling: negative va
 
 An eigenvector is not unique: every nonzero scalar multiple is also an eigenvector. The zero vector is never called an eigenvector.
 
+::: {.callout-tip .key-takeaway}
+**Core idea:** an eigenvector keeps its direction under the transformation; the eigenvalue tells how it is scaled.
+:::
+
+```{mermaid}
+flowchart LR
+  v["Direction v"] --> A["Apply A"]
+  A --> av["Av = λv"]
+  av --> s["Same line; signed scale λ"]
+```
+
 ## 2. Calculation
 
 Rearrange to
@@ -91,3 +102,6 @@ The result depends on centring and feature scaling. High variance does not imply
 - [Andréa Gourion — Interactive Linear Algebra](https://andreagourion.com/animations): visual material shared with SVD (non-commercial-use restriction stated by creator).
 
 Private Wiki Knowledge source IDs (pending PR #788): `src-3blue1brown-eigenvalues-2016`, `src-unl-eigenvalues-interactive-textbook`, `src-tudelft-eigenvalues-course`, `src-gourion-linear-algebra-animations`.
+
+
+[Français — version traduite](../../../../fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
