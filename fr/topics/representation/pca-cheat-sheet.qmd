@@ -137,4 +137,4 @@ $$
 **Comparer les notions :** [ACP vs SVD, valeurs propres vs singulières et rang numérique](../foundations/linear-algebra/linear-algebra-comparisons.qmd)
 
 
-[Exercices appliqués](${link})
+[Exercices appliqués](../foundations/linear-algebra/applied-exercises.qmd)
