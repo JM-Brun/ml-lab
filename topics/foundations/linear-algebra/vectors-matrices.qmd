@@ -127,4 +127,4 @@ The columns are the images of the standard basis vectors. They are independent, 
 Private Wiki Knowledge source IDs (pending PR #789): `src-3blue1brown-linear-algebra-foundations`, `src-mit-ocw-1806-linear-algebra`, `src-3blue1brown-linear-transformations`.
 
 
-[Français — version traduite](../../../../fr/topics/foundations/linear-algebra/vectors-matrices.qmd)
+[Français — version traduite](../../../fr/topics/foundations/linear-algebra/vectors-matrices.qmd)
