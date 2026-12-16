@@ -87,4 +87,4 @@ The identity involving \(A^TA\) explains the theory; explicitly forming \(A^TA\)
 - Full, compact and truncated SVD.
 - Best low-rank reconstruction with best downstream predictive model.
 
-[Full explanation](svd.qmd) · [Flashcards](svd-flashcards.qmd) · [Français](../../../../fr/topics/foundations/linear-algebra/svd-cheat-sheet.qmd)
+[Full explanation](svd.qmd) · [Flashcards](svd-flashcards.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/svd-cheat-sheet.qmd)
