@@ -135,3 +135,4 @@ $$
 - Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5e éd. : formulation par valeurs propres et lien avec la SVD.
 
 **Comparer les notions :** [ACP vs SVD, valeurs propres vs singulières et rang numérique](../foundations/linear-algebra/linear-algebra-comparisons.qmd)
+\n\n[Exercices appliqués](${link})
