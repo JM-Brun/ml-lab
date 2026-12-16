@@ -23,18 +23,18 @@ flowchart LR
  av --> scale["Real λ: signed scaling"]
 ```
 
-\[
+$$
 Av=\lambda v
 \qquad\Longleftrightarrow\qquad
 (A-\lambda I)v=0.
-\]
-A nonzero solution exists exactly when \(\det(A-\lambda I)=0\).
+$$
+A nonzero solution exists exactly when $\det(A-\lambda I)=0$.
 
 ## From matrix to eigenspaces
 
-1. Find roots of the characteristic polynomial \(p_A(\lambda)=\det(A-\lambda I)\).
-2. For each eigenvalue, solve \((A-\lambda I)v=0\).
-3. The full solution space is the eigenspace \(E_\lambda=\ker(A-\lambda I)\).
+1. Find roots of the characteristic polynomial $p_A(\lambda)=\det(A-\lambda I)$.
+2. For each eigenvalue, solve $(A-\lambda I)v=0$.
+3. The full solution space is the eigenspace $E_\lambda=\ker(A-\lambda I)$.
 
 An eigenvector is never zero and is not unique: all its nonzero scalar multiples represent the same one-dimensional eigenspace. For a real matrix, non-real eigenvalues occur in conjugate pairs and their eigenvectors are generally complex.
 
@@ -42,12 +42,12 @@ An eigenvector is never zero and is not unique: all its nonzero scalar multiples
 
 | Notion | Definition | What it tells you |
 |---|---|---|
-| Algebraic multiplicity | Multiplicity as a root of \(p_A\) | How often the eigenvalue occurs in the characteristic polynomial |
-| Geometric multiplicity | \(\dim E_\lambda\) | Number of independent eigenvectors for that eigenvalue |
+| Algebraic multiplicity | Multiplicity as a root of $p_A$ | How often the eigenvalue occurs in the characteristic polynomial |
+| Geometric multiplicity | $\dim E_\lambda$ | Number of independent eigenvectors for that eigenvalue |
 
-\[
+$$
 1\le m_g(\lambda)\le m_a(\lambda).
-\]
+$$
 A matrix is diagonalizable over a field iff it has a basis of eigenvectors over that field. A repeated eigenvalue does not by itself imply failure of diagonalization.
 
 ## The special power of symmetry
@@ -65,22 +65,22 @@ For arbitrary matrices, eigenvalues may be complex and eigenvectors need not for
 ## Worked example: a non-axis-aligned pair
 
 Take the symmetric matrix
-\[
+$$
 A=\begin{bmatrix}2&1\\1&2\end{bmatrix}.
-\]
+$$
 First solve the characteristic equation:
-\[
+$$
 \det(A-\lambda I)=(2-\lambda)^2-1
 =(3-\lambda)(1-\lambda)=0,
-\]
-so \(\lambda_1=3\) and \(\lambda_2=1\). For \(\lambda_1=3\), the vector \(v_1=(1,1)^T\) satisfies
-\[
+$$
+so $\lambda_1=3$ and $\lambda_2=1$. For $\lambda_1=3$, the vector $v_1=(1,1)^T$ satisfies
+$$
 Av_1=\begin{bmatrix}3\\3\end{bmatrix}=3v_1.
-\]
-For \(\lambda_2=1\), \(v_2=(1,-1)^T\) satisfies
-\[
+$$
+For $\lambda_2=1$, $v_2=(1,-1)^T$ satisfies
+$$
 Av_2=\begin{bmatrix}1\\-1\end{bmatrix}=v_2.
-\]
+$$
 The two invariant lines are perpendicular. The first is stretched by 3; the second is unchanged. Normalising the vectors gives an orthonormal eigenbasis, as guaranteed by the spectral theorem for real symmetric matrices.
 
 ## Where it appears in ML
@@ -101,7 +101,7 @@ The two invariant lines are perpendicular. The first is stretched by 3; the seco
 ## Check yourself
 
 1. Can the zero vector be an eigenvector? **No.**
-2. What is the eigenspace? **\(\ker(A-\lambda I)\).**
+2. What is the eigenspace? **$\ker(A-\lambda I)$.**
 3. What extra property guarantees an orthonormal eigenbasis for a real matrix? **Symmetry.**
 4. Does a repeated eigenvalue imply non-diagonalizability? **No.**
 
