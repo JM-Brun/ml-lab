@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" role="img" aria-labelledby="title desc">
+<title id="title">Une application linéaire déforme une grille de coordonnées</title>
+<desc id="desc">Une grille carrée du plan d'entrée est transformée en grille de parallélogrammes dans le plan de sortie. Les deux vecteurs de base deviennent les deux vecteurs des côtés. L'origine reste fixe.</desc>
+<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#176b87" stroke-width="1.2"/></marker></defs>
+<g stroke="#c7d2d9" stroke-width="1" fill="none"><path d="M55 270H245 M55 240H245 M55 210H245 M55 180H245 M55 150H245 M55 120H245 M55 90H245 M55 60H245 M55 270V60 M85 270V60 M115 270V60 M145 270V60 M175 270V60 M205 270V60 M235 270V60"/></g>
+<g stroke="#425563" stroke-width="2" fill="none"><path d="M55 270H260 M55 270V45"/></g>
+<g fill="#344b59" font-family="sans-serif" font-size="16"><text x="263" y="275">x₁</text><text x="42" y="42">x₂</text><text x="110" y="315">Espace d'entrée</text></g>
+<path d="M285 165H415" stroke="#176b87" stroke-width="2.5" marker-end="url(#arr)"/><text x="344" y="148" fill="#176b87" font-family="sans-serif" font-size="20">A</text>
+<g transform="translate(500 270)" stroke="#c7d2d9" stroke-width="1" fill="none"><path d="M0 0H190 M-20 -30H170 M-40 -60H150 M-60 -90H130 M-80 -120H110 M-100 -150H90 M-120 -180H70 M0 0L-120 -180 M32 0L-88 -180 M64 0L-56 -180 M96 0L-24 -180 M128 0L8 -180 M160 0L40 -180 M190 0L70 -180"/></g>
+<g transform="translate(500 270)" stroke="#425563" stroke-width="2" fill="none"><path d="M0 0H210 M0 0L-135 -205"/></g>
+<g transform="translate(500 270)" stroke="#176b87" stroke-width="3" fill="none" marker-end="url(#arr)"><path d="M0 0L160 0 M0 0L-96 -144"/></g>
+<g fill="#176b87" font-family="sans-serif" font-size="16"><text x="660" y="260">Ae₁</text><text x="380" y="105">Ae₂</text></g>
+<g fill="#344b59" font-family="sans-serif" font-size="16"><text x="555" y="315">Espace de sortie</text><text x="500" y="335" font-size="12">A(0) = 0 · les droites du quadrillage restent parallèles</text></g>
+</svg>
