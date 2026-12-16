@@ -1,0 +1,27 @@
+---
+title: "Machine learning, understood and visualised"
+---
+
+# Learn the mechanism, not just the formula
+
+ML Lab is a structured collection of visual learning resources for machine learning. Each topic connects intuition, mathematics, algorithmic mechanics and practical interpretation.
+
+::: {.callout-note}
+**Editorial standard.** A formula without its assumptions is incomplete; a visual without an explanatory purpose is decoration; a summary without traceable references is not a reliable learning resource.
+:::
+
+## Explore the library
+
+- [Browse topics](catalog.qmd) by domain and maturity.
+- [Follow the learning map](learning-map.qmd) to understand conceptual dependencies.
+- Use synthesis sheets to build understanding, cheat sheets to revise, flashcards to practise retrieval and comparisons to distinguish related methods.
+
+## How a topic is built
+
+Research and source comparison are conducted in the private Wiki Knowledge repository. ML Lab publishes the validated pedagogical synthesis, with references and limitations visible to readers.
+
+A topic is published only after mathematical, pedagogical and documentary review. Planned and draft topics are not presented as validated knowledge.
+
+## Scope
+
+The library spans mathematical foundations, statistical learning, representation and dimensionality reduction, supervised and unsupervised learning, ensemble methods, deep learning, evaluation and advanced paradigms. LLM-specific material belongs primarily in [LLM Lab](https://github.com/JM-Brun/llm-lab).
