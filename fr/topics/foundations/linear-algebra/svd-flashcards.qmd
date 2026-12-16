@@ -8,6 +8,8 @@ lang: fr
 Répondre avant d'ouvrir chaque carte. Être attentif aux dimensions et à la distinction entre espaces d'entrée et de sortie.
 :::
 
+::: {.flashcard-deck}
+
 <details><summary><strong>1 · Toute matrice réelle possède-t-elle une SVD ?</strong></summary>
 
 Oui, y compris les matrices rectangulaires et de rang déficient.
@@ -67,5 +69,25 @@ Former AᵀA met le carré du conditionnement et peut dégrader la précision nu
 
 Non. Elles agissent dans des espaces différents et sont généralement distinctes ; leurs dimensions peuvent même différer.
 </details>
+
+
+<details><summary><strong>13 · Si une valeur singulière est très petite mais non nulle, le rang augmente-t-il sans ambiguïté d'une unité ?</strong></summary>
+
+En arithmétique exacte, oui. En calcul flottant, le rang numérique dépend d'une tolérance relative à l'échelle et au conditionnement. Il faut préciser la convention de seuil.
+</details>
+
+<details><summary><strong>14 · La meilleure reconstruction de rang k donne-t-elle nécessairement le meilleur classifieur ?</strong></summary>
+
+Non. La SVD optimise l'erreur de reconstruction, pas la performance prédictive liée à la cible. Évaluer l'utilité aval avec une validation sans fuite de données.
+</details>
+
+<details><summary><strong>15 · Les vecteurs singuliers sont-ils uniques ?</strong></summary>
+
+Pas toujours. Les signes peuvent être inversés sans changer la factorisation ; des valeurs singulières répétées autorisent des rotations dans les sous-espaces singuliers correspondants.
+</details>
+
+:::
+
+
 
 [Explication complète](svd.qmd) · [Fiche visuelle](svd-cheat-sheet.qmd) · [English](../../../../topics/foundations/linear-algebra/svd-flashcards.qmd)
