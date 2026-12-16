@@ -7,6 +7,9 @@ subtitle: "Spaces, maps, subspaces and dimensions at a glance"
 **Mental model:** a matrix is a coordinate representation of a linear map. Its columns are the images of the input basis vectors.
 :::
 
+
+![A linear map transforms a grid into a parallelogram grid.](../../../assets/diagrams/linear-map.svg){width=100%}
+
 ## The map
 
 ```{mermaid}
