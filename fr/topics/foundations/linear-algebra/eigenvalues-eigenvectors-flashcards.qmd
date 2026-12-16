@@ -8,6 +8,8 @@ lang: fr
 Répondre avant d'ouvrir. Ces cartes testent définitions, conditions et interprétations, pas seulement le vocabulaire.
 :::
 
+::: {.flashcard-deck}
+
 <details><summary><strong>1 · Qu'est-ce qu'un couple propre ?</strong></summary>
 
 Un scalaire \(\lambda\) et un vecteur non nul \(v\) tels que \(Av=\lambda v\).
@@ -67,5 +69,25 @@ Oui. Des coefficients réels ne garantissent pas des racines réelles du polynô
 
 Non. Tout multiple non nul convient ; l'objet invariant est le sous-espace propre.
 </details>
+
+
+<details><summary><strong>13 · Une valeur propre répétée garantit-elle deux vecteurs propres indépendants ?</strong></summary>
+
+Non. Un bloc de Jordan non trivial possède par exemple une valeur propre répétée mais un sous-espace propre de dimension 1. Comparer multiplicités géométrique et algébrique.
+</details>
+
+<details><summary><strong>14 · Une rotation réelle du plan n'a pas de vecteur propre réel (sauf angles particuliers). Est-ce contradictoire ?</strong></summary>
+
+Non. Ses directions invariantes peuvent n'exister que sur le corps complexe. Une matrice réelle peut avoir des valeurs propres et vecteurs propres complexes.
+</details>
+
+<details><summary><strong>15 · Deux valeurs propres sont presque égales. Qu'est-ce qui est le plus stable : chaque vecteur propre ou leur sous-espace conjoint ?</strong></summary>
+
+Souvent, le sous-espace invariant conjoint est plus stable. De petites perturbations peuvent fortement faire tourner les vecteurs propres individuels lorsque les valeurs propres sont proches ; éviter de surinterpréter chaque axe.
+</details>
+
+:::
+
+
 
 [Explication complète](eigenvalues-eigenvectors.qmd) · [Fiche visuelle](eigenvalues-eigenvectors-cheat-sheet.qmd) · [English](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors-flashcards.qmd)
