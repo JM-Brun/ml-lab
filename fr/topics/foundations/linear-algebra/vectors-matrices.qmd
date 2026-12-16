@@ -16,6 +16,16 @@ Un vecteur représente un élément d'un espace vectoriel. Une matrice représen
 **À retenir.** Les colonnes de $A$ sont les images des vecteurs de la base canonique du domaine. Multiplier par une matrice revient à appliquer une transformation, pas seulement à effectuer une recette de calcul.
 :::
 
+::: {.callout-tip .key-takeaway}
+**Idée centrale :** une matrice représente une transformation linéaire ; ses colonnes indiquent l'image des vecteurs de la base d'entrée.
+:::
+```{mermaid}
+flowchart LR
+ x["Vecteur x ∈ ℝⁿ"] --> A["Application linéaire A"]
+ A --> y["Image Ax ∈ ℝᵐ"]
+ A --> c["Colonnes = images des vecteurs de base"]
+```
+
 ## 2. Espaces, bases et coordonnées
 
 Un espace vectoriel est un ensemble muni d'une addition et d'une multiplication scalaire satisfaisant les axiomes usuels. Une famille engendre l'espace si toute combinaison linéaire de ses éléments peut représenter un vecteur de cet espace. Une base est une famille à la fois libre et génératrice.
@@ -78,5 +88,8 @@ Cette matrice définit une application de $\mathbb R^3$ vers $\mathbb R^2$. Son 
 - [3Blue1Brown — Essence of Linear Algebra](https://www.3blue1brown.com/topics/linear-algebra) : intuition géométrique.
 - [MIT OpenCourseWare — 18.06](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/) : cours, notes et exercices.
 - [3Blue1Brown — Linear Transformations](https://www.3blue1brown.com/lessons/linear-transformations/) : matrices comme images des vecteurs de base.
+
+[English version](../../../../topics/foundations/linear-algebra/vectors-matrices.qmd)
+
 
 [English version](../../../../topics/foundations/linear-algebra/vectors-matrices.qmd)
