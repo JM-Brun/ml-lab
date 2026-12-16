@@ -11,7 +11,7 @@ subtitle: "Invariant directions, spectral structure and what eigenvalues actuall
 **Mental model:** an eigenvector spans an invariant one-dimensional subspace of a square linear map. For a real eigenpair, the real eigenvalue gives signed scaling; non-real eigenvalues require complex vectors (or a real invariant plane for a conjugate pair).
 :::
 
-![Eigenvectors remain on invariant lines while their lengths change.](../../../assets/diagrams/eigendirections-geometry.svg){width=100%}
+![Eigenvectors remain on invariant lines while their lengths change.](../../../assets/diagrams/eigendirections-geometry.svg){width=100% fig-alt="Eigenvectors remain on invariant lines while their lengths change."}
 
 ## The defining relation
 
