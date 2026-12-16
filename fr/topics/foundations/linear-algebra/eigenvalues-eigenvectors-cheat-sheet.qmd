@@ -1,0 +1,71 @@
+---
+title: "Valeurs propres et vecteurs propres — fiche visuelle"
+subtitle: "Directions invariantes, sous-espaces propres, multiplicités et théorème spectral"
+lang: fr
+---
+
+::: {.callout-tip .key-takeaway}
+**Modèle mental :** un vecteur propre indique une direction préservée par une application linéaire carrée ; sa valeur propre est le facteur d'échelle signé.
+:::
+
+## Définition et calcul
+
+```{mermaid}
+flowchart LR
+ A["Matrice carrée A"] --> P["det(A − λI) = 0"]
+ P --> L["Valeurs propres λ"]
+ L --> K["ker(A − λI)"]
+ K --> V["Vecteurs et sous-espaces propres"]
+```
+
+[
+Av=\lambda v,\quad v\ne0
+\qquad\Longleftrightarrow\qquad
+(A-\lambda I)v=0.
+]
+
+## Interpréter la valeur propre
+
+| Valeur propre | Action sur le vecteur propre |
+|---|---|
+| \(\lambda>1\) | Dilatation, même sens |
+| \(0<\lambda<1\) | Contraction, même sens |
+| \(\lambda=1\) | Inchangé |
+| \(-1<\lambda<0\) | Contraction et inversion |
+| \(\lambda<-1\) | Dilatation et inversion |
+| \(\lambda=0\) | Annulation |
+
+## Sous-espace propre et multiplicités
+
+- Sous-espace propre : \(E_\lambda=\ker(A-\lambda I)\).
+- Multiplicité algébrique : multiplicité comme racine du polynôme caractéristique.
+- Multiplicité géométrique : dimension du sous-espace propre.
+- Toujours : \(1\le m_g(\lambda)\le m_a(\lambda)\).
+- Diagonalisable si et seulement s'il existe une base de vecteurs propres sur le corps considéré.
+
+## Le cas symétrique
+
+Pour une matrice réelle symétrique \(A=A^T\) :
+
+[
+A=Q\Lambda Q^T
+]
+
+avec \(Q\) orthogonale et \(\Lambda\) diagonale réelle. Les vecteurs propres peuvent être choisis orthonormés. Si A est semi-définie positive, ses valeurs propres sont non négatives.
+
+## Liens avec le ML
+
+- Les matrices de covariance sont symétriques semi-définies positives.
+- Les directions de l'ACP sont les vecteurs propres de la covariance, classés par valeur propre décroissante.
+- Les valeurs propres de la Hessienne décrivent la courbure locale d'un objectif deux fois différentiable.
+- Les méthodes spectrales exploitent la structure propre des graphes et matrices.
+
+## Pièges fréquents
+
+- Le vecteur nul n'est pas un vecteur propre.
+- Une valeur propre répétée n'implique pas nécessairement la non-diagonalisabilité.
+- Une matrice réelle peut avoir des valeurs propres complexes.
+- Le théorème spectral présenté ici exige la symétrie.
+- Un vecteur propre n'est pas unique : tout multiple non nul convient.
+
+[Explication complète](eigenvalues-eigenvectors.qmd) · [Flashcards](eigenvalues-eigenvectors-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd)
