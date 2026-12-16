@@ -1,0 +1,55 @@
+---
+title: "Synthesis — topic title"
+---
+
+::: {.callout-note}
+**Learning objective** — State what the reader should be able to explain, derive or decide after this page.
+:::
+
+## 1. The problem
+
+What problem does the concept or method solve? Why is it needed?
+
+## 2. Intuition
+
+Give the simplest faithful mental model. State where the intuition stops being valid.
+
+## 3. Visual mechanism
+
+Use a diagram, geometry, animation or interactive view only when it clarifies a transformation, dependency or trade-off. Caption every figure.
+
+## 4. Formal definition
+
+Define notation, dimensions, objects and conventions before using them.
+
+## 5. Mathematical formulation
+
+Present the objective, assumptions and derivation at the level required to understand the method. Distinguish equivalent formulations from approximations.
+
+## 6. Algorithm or mechanism
+
+Explain the steps and what each step changes.
+
+## 7. Worked example
+
+Use a small example that exposes the mechanism. Label it as illustrative, not universal.
+
+## 8. Assumptions and limitations
+
+State sensitivity, failure cases, edge conditions and interpretation constraints.
+
+## 9. Related methods
+
+Compare alternatives and explain when the choice changes.
+
+## 10. Practical interpretation
+
+Explain what outputs mean, how to diagnose a result and what not to conclude.
+
+## 11. Recall
+
+End with key ideas and questions for active retrieval.
+
+## References
+
+List sources with enough bibliographic detail and links to verify the claims.
