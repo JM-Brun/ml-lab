@@ -2,6 +2,7 @@ version: 1
 relation_types:
   - prerequisite
   - builds_on
+  - can_be_computed_with
   - alternative_to
   - compared_with
   - part_of
@@ -25,8 +26,8 @@ relations:
     rationale: The covariance-matrix formulation uses eigenvectors and eigenvalues.
   - from: pca
     to: svd
-    type: builds_on
-    rationale: PCA can be computed through SVD of the centred data matrix.
+    type: can_be_computed_with
+    rationale: Applying SVD to the centred data matrix is a numerically useful route to PCA.
   - from: random-forests
     to: decision-trees
     type: builds_on
@@ -35,7 +36,3 @@ relations:
     to: bias-variance
     type: compared_with
     rationale: Regularisation controls effective model complexity and its generalisation trade-offs.
-  - from: cross-validation
-    to: bias-variance
-    type: builds_on
-    rationale: Resampling helps estimate predictive performance and assess model stability.
