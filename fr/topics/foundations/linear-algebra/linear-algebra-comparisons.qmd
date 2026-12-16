@@ -19,15 +19,15 @@ lang: fr
 | Rôle de $k$ | Nombre de composantes conservées | Niveau de troncature d'une approximation de bas rang |
 
 Pour une matrice centrée observations × variables $X_c\in\mathbb R^{n\times p}$, avec $n>1$, la SVD réduite s'écrit
-$
+$$
 X_c=U\Sigma V^T.
-$
+$$
 Les colonnes de $V$ sont les directions principales. Avec la convention de covariance empirique,
-$
+$$
 S=\frac{X_c^TX_c}{n-1},
 \qquad
 \lambda_i(S)=\frac{\sigma_i^2}{n-1}.
-$
+$$
 L'ACP peut donc être calculée par la SVD des données centrées ou par la décomposition spectrale de leur matrice de covariance. En arithmétique exacte, ces deux voies de calcul donnent les mêmes sous-espaces principaux.
 
 **Choix déterminants :** le centrage fait partie de l'ACP usuelle fondée sur la covariance ; réduire chaque variable change la métrique et donc le résultat. La SVD, à elle seule, ne décide pas si les données doivent être centrées ou standardisées.
@@ -60,9 +60,9 @@ flowchart LR
 ```
 
 Pour toute matrice $A\in\mathbb C^{m\times n}$,
-$
+$$
 \sigma_i(A)=\sqrt{\lambda_i(A^*A)}
-$
+$$
 pour chaque valeur singulière non nulle, associée à la valeur propre strictement positive correspondante de $A^*A$, où $A^*$ désigne la transposée conjuguée. Pour une matrice réelle, $A^*=A^T$.
 
 Ne pas assimiler valeurs propres et valeurs singulières en général. Si $A$ est réelle symétrique, ses valeurs singulières sont $|\lambda_i(A)|$. Elles ne sont égales aux valeurs propres que si $A$ est également semi-définie positive.
@@ -70,14 +70,14 @@ Ne pas assimiler valeurs propres et valeurs singulières en général. Si $A$ es
 ## 3. Rang exact et rang numérique
 
 Le **rang exact** est la dimension de l'image (ou, de manière équivalente, le nombre de valeurs singulières strictement non nulles en arithmétique exacte) :
-$
+$$
 \operatorname{rang}(A)=\#\{i:\sigma_i>0\}.
-$
+$$
 
 En calcul flottant, de petites valeurs singulières peuvent provenir des arrondis, du bruit de mesure ou d'une structure faible mais réelle. Le rang numérique applique donc un seuil :
-$
+$$
 \operatorname{rang}_{\tau}(A)=\#\{i:\sigma_i>\tau\}.
-$
+$$
 
 - Le seuil doit être interprété relativement à l'échelle de la matrice.
 - Une heuristique courante liée aux erreurs d'arrondi utilise un facteur proportionnel à la précision machine, aux dimensions de la matrice et à sa plus grande valeur singulière.
