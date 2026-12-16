@@ -12,7 +12,7 @@ lang: fr
 **En une phrase :** l'ACP recherche des directions orthogonales qui capturent le maximum de variance dans les données centrées, puis représente chaque observation par ses coordonnées sur les directions retenues.
 :::
 
-![Les axes principaux se croisent au centroïde ; PC1 suit la variance maximale.](../../../assets/diagrams/pca-axes-geometry-fr.svg){width=100%}
+![Les axes principaux se croisent au centroïde ; PC1 suit la variance maximale.](../../../assets/diagrams/pca-axes-geometry-fr.svg){width=100% fig-alt="Les axes principaux se croisent au centroïde ; PC1 suit la variance maximale."}
 
 ## Le pipeline
 
