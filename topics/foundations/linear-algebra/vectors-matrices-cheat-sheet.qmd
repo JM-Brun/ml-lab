@@ -1,0 +1,79 @@
+---
+title: "Vectors & matrices — visual cheat sheet"
+subtitle: "Spaces, maps, dimensions and the geometry behind matrix algebra"
+---
+
+::: {.callout-warning}
+**Status: pedagogical draft.** Original synthesis; the source shortlist remains under review in [Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789).
+:::
+
+::: {.callout-tip .key-takeaway}
+**Mental model:** vectors are points/directions in spaces; a matrix is the coordinate representation of a linear map. Matrix multiplication composes maps.
+:::
+
+## One map, three views
+
+```{mermaid}
+flowchart LR
+ x["Input x ∈ ℝⁿ"] --> A["A : ℝⁿ → ℝᵐ"]
+ A --> y["Output Ax ∈ ℝᵐ"]
+ A --> c["Column j = A eⱼ"]
+ c --> v["Image of basis vector eⱼ"]
+```
+
+For (A\in\mathbb R^{m\times n}), the input has (n) coordinates and the output has (m). The columns of (A) are the images of the input basis vectors.
+
+## The four fundamental subspaces
+
+| Subspace | Lives in | Captures |
+|---|---:|---|
+| Column space \(\mathcal C(A)\) | \(\mathbb R^m\) | Reachable outputs |
+| Null space \(\mathcal N(A)\) | \(\mathbb R^n\) | Inputs mapped to zero |
+| Row space \(\mathcal C(A^T)\) | \(\mathbb R^n\) | Input directions detected by the map |
+| Left null space \(\mathcal N(A^T)\) | \(\mathbb R^m\) | Output directions orthogonal to every column |
+
+```{mermaid}
+flowchart TB
+ A["A : ℝⁿ → ℝᵐ"] --> R["rank r"]
+ R --> C["dim Col(A) = r"]
+ R --> N["dim Null(A) = n − r"]
+ R --> L["dim LeftNull(A) = m − r"]
+```
+
+Rank–nullity: \(\operatorname{rank}(A)+\operatorname{nullity}(A)=n\).
+
+## Dimensions are a type system
+
+| Expression | Required dimensions | Result |
+|---|---|---|
+| \(Ax\) | \((m\times n)(n\times1)\) | \(m\times1\) |
+| \(BA\) | \((p\times m)(m\times n)\) | \(p\times n\) |
+| \(A^T\) | \(m\times n\) | \(n\times m\) |
+| \(A^TA\) | \((n\times m)(m\times n)\) | \(n\times n\) |
+
+If \(A:U\to V\) and \(B:V\to W\), then \(BA:U\to W\): composition is read right to left. Usually \(AB\ne BA\).
+
+## Geometry to remember
+
+- **Span:** all linear combinations; the subspace reachable from a set of vectors.
+- **Basis:** an independent spanning family; coordinates depend on the chosen basis.
+- **Rank:** number of independent output directions.
+- **Orthogonal matrix:** \(Q^TQ=I\); preserves lengths and angles.
+- **Affine vs linear:** \(Ax+b\) is linear only when \(b=0\).
+
+## A tiny worked example
+
+Let \(A=\begin{bmatrix}1&2\\0&1\\1&1\end{bmatrix}\) and \(x=(2,-1)^T\). Then
+\[
+Ax=2(1,0,1)^T-(2,1,1)^T=(0,-1,1)^T.
+\]
+The output is a linear combination of the columns, weighted by the input coordinates.
+
+## Check yourself
+
+1. An \(m\times n\) matrix maps which space to which? **\(\mathbb R^n\to\mathbb R^m\).**
+2. Which subspace contains all inputs sent to zero? **The null space.**
+3. Why is \(BA\) the composition “first A, then B”? **Because the rightmost map acts first.**
+4. Does full column rank imply a trivial null space? **Yes, by rank–nullity.**
+
+[Full explanation](vectors-matrices.qmd) · [Flashcards](vectors-matrices-flashcards.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd)
