@@ -30,8 +30,9 @@ The following resources were selected and reviewed as pedagogical inspirations. 
 | [StatQuest — PCA, Step-by-Step](https://www.youtube.com/watch?v=FgakZw6K1QQ) | Video | Progressive worked example and pacing |
 | [University of Toronto — CSC311 PCA](https://www.teach.cs.toronto.edu/~csc311notes/dimensionality_reduction/pca.html) | Course notes and interactive figures | Projection, reconstruction error, variance maximisation and exercises |
 | [Jonathon Shlens — A Tutorial on PCA](https://arxiv.org/abs/1404.1100) | Mathematical tutorial | Intuition, change of basis, covariance and SVD |
+| [Purdue — A Cheat Sheet for Statistical Consultants](https://www.stat.purdue.edu/~chong/stat582/pdfs/cheat.pdf) | Compact reference | Quick reminder of eigendecomposition, explained variance and scaling caveats |
 
-Internal provenance keys in private Wiki Knowledge: `src-setosa-pca-explained-visually`, `src-statquest-pca-step-by-step`, `src-toronto-csc311-pca-notes`, `src-shlens-pca-tutorial-2014`. The selection rationale and source assessments remain in that private repository.
+Internal provenance keys in private Wiki Knowledge: `src-setosa-pca-explained-visually`, `src-statquest-pca-step-by-step`, `src-toronto-csc311-pca-notes`, `src-shlens-pca-tutorial-2014`, `src-purdue-statistical-consultants-cheat-sheet`. No dedicated PCA flashcard deck met the selection threshold; original cards will be built from the validated ML Lab synthesis. The selection rationale and source assessments remain in that private repository.
 
 ## Planned visual artefact
 
