@@ -57,6 +57,8 @@ flowchart TB
 
 La SVD évite de former explicitement $X_c^TX_c$ et est souvent préférable numériquement. Pour des données très volumineuses ou creuses, des méthodes tronquées ou itératives peuvent être plus adaptées.
 
+Ici, $r=\\operatorname{rang}(X_c)$ est le nombre de valeurs propres strictement positives de la covariance (en arithmétique exacte). La convention de covariance empirique suppose $n\\ge2$. Si toutes les variables centrées ont une variance nulle, la variance totale est nulle et les ratios de variance expliquée ne sont pas définis.
+
 ## Variance expliquée
 
 $$
@@ -67,6 +69,7 @@ $$
 
 - Le scree plot aide à examiner le spectre.
 - Le ratio cumulé décrit la variance conservée, pas l'information prédictive.
+- En calcul flottant, le rang numérique dépend d'une tolérance ; les très petites valeurs propres ne doivent pas être considérées comme strictement positives de manière fiable.
 - Aucun seuil universel ne détermine le bon $k$.
 
 ## Les choix qui changent le résultat
