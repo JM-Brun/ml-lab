@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img" aria-labelledby="title desc">
+<title id="title">Eigenvectors preserve their lines</title>
+<desc id="desc">Two eigenvector directions through the origin remain on the same lines after transformation. One direction is stretched by a factor of two and the other contracted by one half.</desc>
+<defs><marker id="blue" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#176b87" stroke-width="1.2"/></marker><marker id="orange" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#b06a28" stroke-width="1.2"/></marker></defs>
+<g stroke="#d3dde2" stroke-width="1"><path d="M55 180H705M380 30V330"/></g>
+<g stroke="#758a96" stroke-width="2" fill="none"><path d="M95 300L665 60M95 60L665 300"/></g>
+<g stroke="#176b87" stroke-width="3" fill="none"><path d="M380 180L465 144" stroke-dasharray="7 6"/><path d="M380 180L550 108" marker-end="url(#blue)"/></g>
+<g stroke="#b06a28" stroke-width="3" fill="none"><path d="M380 180L465 216" stroke-dasharray="7 6"/><path d="M380 180L422 198" marker-end="url(#orange)"/></g>
+<circle cx="380" cy="180" r="4" fill="#344b59"/>
+<g fill="#344b59" font-family="sans-serif" font-size="16"><text x="555" y="100" fill="#176b87">v₁ → 2v₁</text><text x="430" y="220" fill="#b06a28">v₂ → ½v₂</text><text x="55" y="28">Same invariant lines; only the signed scale changes</text><text x="55" y="340" font-size="13">Dashed: original vector · Solid: transformed vector</text></g>
+</svg>
