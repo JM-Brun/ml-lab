@@ -10,5 +10,5 @@
 <g transform="translate(500 270)" stroke="#425563" stroke-width="2" fill="none"><path d="M0 0H210 M0 0L-135 -205"/></g>
 <g transform="translate(500 270)" stroke="#176b87" stroke-width="3" fill="none" marker-end="url(#arr)"><path d="M0 0L160 0 M0 0L-96 -144"/></g>
 <g fill="#176b87" font-family="sans-serif" font-size="16"><text x="660" y="260">Ae₁</text><text x="380" y="105">Ae₂</text></g>
-<g fill="#344b59" font-family="sans-serif" font-size="16"><text x="555" y="315">Espace de sortie</text><text x="500" y="335" font-size="12">A(0) = 0 · les droites du quadrillage restent parallèles</text></g>
+<g fill="#344b59" font-family="sans-serif" font-size="16"><text x="555" y="315">Espace de sortie</text><text x="500" y="335" font-size="12" text-anchor="middle">A(0) = 0 · les droites du quadrillage restent parallèles</text></g>
 </svg>
