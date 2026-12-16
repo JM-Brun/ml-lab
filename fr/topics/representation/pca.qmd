@@ -18,6 +18,17 @@ X_c=X-\mathbf 1\mu^T.
 $$
 L'ACP est sensible à l'échelle des variables. Les standardiser à variance unitaire est un choix de modélisation, pas une obligation universelle.
 
+::: {.callout-tip .key-takeaway}
+**Idée centrale :** l'ACP recherche des directions orthogonales de variance maximale, puis projette les observations sur le sous-espace retenu.
+:::
+```{mermaid}
+flowchart LR
+ X["Matrice X"] --> C["Centrer"]
+ C --> S["Covariance ou SVD"]
+ S --> W["Choisir les k directions"]
+ W --> Z["Projeter : Z = Xc Wk"]
+```
+
 ## 2. Première composante principale
 
 Pour une direction unitaire $w\in\mathbb R^p$, les scores projetés sont $z=X_cw$. Leur variance empirique vaut
@@ -110,3 +121,6 @@ Le ratio cumulé des $k$ premières composantes est $\sum_{i=1}^k\operatorname{E
 - [Purdue — A Cheat Sheet for Statistical Consultants](https://www.stat.purdue.edu/~chong/stat582/pdfs/cheat.pdf) : référence compacte.
 
 [English version](../../topics/representation/pca.qmd)
+
+
+[English version](../../../topics/representation/pca.qmd)
