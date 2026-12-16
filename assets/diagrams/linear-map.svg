@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" role="img" aria-labelledby="t d">
+<title id="t">A linear map transforms a grid</title><desc id="d">A square coordinate grid is mapped to a parallelogram grid. The basis vectors become the two edge directions. The origin remains fixed.</desc>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#176b87" stroke-width="1.2"/></marker></defs>
+<g fill="none" stroke="#c5d2d9" stroke-width="1">
+<path d="M70 250H250 M70 220H250 M70 190H250 M70 160H250 M70 130H250 M70 100H250 M70 70H250 M70 250V70 M100 250V70 M130 250V70 M160 250V70 M190 250V70 M220 250V70 M250 250V70"/>
+</g><g stroke="#354d5b" stroke-width="2" fill="none"><path d="M70 250H270 M70 250V55"/></g><g fill="#354d5b" font-family="sans-serif" font-size="15"><text x="275" y="255">x₁</text><text x="56" y="52">x₂</text><text x="130" y="290">Input space</text></g>
+<path d="M290 160H420" stroke="#176b87" stroke-width="2.5" marker-end="url(#a)"/><text x="342" y="145" fill="#176b87" font-family="sans-serif" font-size="18">A</text>
+<g transform="translate(480 250)" fill="none" stroke="#c5d2d9" stroke-width="1">
+<path d="M0 0H180 M-12 -26H168 M-24 -52H156 M-36 -78H144 M-48 -104H132 M-60 -130H120 M-72 -156H108 M0 0L-72 -156 M30 0L-42 -156 M60 0L-12 -156 M90 0L18 -156 M120 0L48 -156 M150 0L78 -156 M180 0L108 -156"/>
+</g><g transform="translate(480 250)" stroke="#354d5b" stroke-width="2" fill="none"><path d="M0 0H205 M0 0L-90 -190"/></g>
+<g transform="translate(480 250)" stroke="#176b87" stroke-width="3" fill="none"><path d="M0 0L150 0 M0 0L-60 -130"/></g>
+<g fill="#176b87" font-family="sans-serif" font-size="15"><text x="605" y="268">A e₁</text><text x="390" y="98">A e₂</text></g>
+<g fill="#354d5b" font-family="sans-serif" font-size="15"><text x="530" y="290">Output space</text><text x="475" y="310" font-size="12">Origin stays fixed: A(0) = 0</text></g></svg>
