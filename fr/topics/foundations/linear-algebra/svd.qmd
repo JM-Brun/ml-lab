@@ -1,0 +1,103 @@
+---
+title: "Décomposition en valeurs singulières"
+subtitle: "Une factorisation orthogonale universelle des matrices"
+lang: fr
+---
+
+::: {.callout-warning}
+**Statut : brouillon pédagogique.** Les sources sont proposées dans [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788). La revue d'analyse numérique reste ouverte.
+:::
+
+## 1. Pourquoi la SVD ?
+
+La diagonalisation spectrale ne fournit pas une diagonalisation orthogonale pour toute matrice. La décomposition en valeurs singulières (SVD) existe pour toute matrice réelle ou complexe, y compris rectangulaire ou de rang déficient.
+
+Pour $A\in\mathbb R^{m\times n}$, la SVD complète s'écrit
+$$
+A=U\Sigma V^T,
+$$
+où $U$ et $V$ sont orthogonales et $\Sigma$ est diagonale au sens rectangulaire, avec des valeurs singulières non négatives. La SVD compacte de rang $r=\operatorname{rang}(A)$ est
+$$
+A=U_r\Sigma_rV_r^T.
+$$
+
+## 2. Interprétation géométrique
+
+L'application $x\mapsto Ax$ se décompose en trois opérations :
+
+1. $V^Tx$ : exprimer l'entrée dans la base orthogonale des vecteurs singuliers droits ;
+2. $\Sigma V^Tx$ : dilater selon des axes orthogonaux ;
+3. $U\Sigma V^Tx$ : exprimer le résultat dans une base orthogonale de sortie.
+
+Les vecteurs droits $v_i$ appartiennent à l'espace d'entrée ; les vecteurs gauches $u_i$ à l'espace de sortie ; les valeurs singulières $\sigma_i\ge0$ sont les facteurs de dilatation. Les transformations orthogonales peuvent inclure des réflexions, pas seulement des rotations.
+
+## 3. Lien avec les valeurs propres
+
+La matrice $A^TA$ est symétrique semi-définie positive. Ses vecteurs propres sont les vecteurs singuliers droits :
+$$
+A^TAv_i=\sigma_i^2v_i,
+\qquad \sigma_i=\sqrt{\lambda_i(A^TA)}.
+$$
+Les vecteurs singuliers gauches non nuls sont les vecteurs propres de $AA^T$.
+
+C'est une dérivation conceptuelle, pas une recommandation de calculer la SVD en formant explicitement $A^TA$ : cette opération peut mettre le carré du conditionnement et dégrader la précision numérique.
+
+## 4. Exemple
+
+Pour $A=\begin{bmatrix}3&0\\0&1\end{bmatrix}$, une SVD est $U=I$, $V=I$ et $\Sigma=\operatorname{diag}(3,1)$. Pour une matrice générale, les directions d'entrée et de sortie diffèrent et $U$ n'est pas nécessairement égal à $V$.
+
+## 5. Rang et approximation
+
+La SVD s'écrit comme somme de matrices de rang un :
+$$
+A=\sum_{i=1}^{r}\sigma_i u_iv_i^T.
+$$
+Conserver les $k$ premiers termes donne $A_k=\sum_{i=1}^{k}\sigma_i u_iv_i^T$. Le théorème d'Eckart–Young–Mirsky établit que cette approximation tronquée est optimale parmi les matrices de rang au plus $k$, en normes spectrale et de Frobenius. En norme de Frobenius :
+$$
+\|A-A_k\|_F^2=\sum_{i=k+1}^{r}\sigma_i^2.
+$$
+
+## 6. Lien avec l'ACP
+
+Pour des données centrées $X=U\Sigma V^T$ :
+$$
+\frac{1}{n-1}X^TX=V\frac{\Sigma^T\Sigma}{n-1}V^T.
+$$
+Les vecteurs singuliers droits sont les directions principales ; les valeurs propres de covariance valent $\sigma_i^2/(n-1)$.
+
+## 7. Calcul numérique
+
+La relation avec $A^TA$ explique la théorie, mais les bibliothèques numériques utilisent des algorithmes dédiés à la SVD (par exemple réduction bidiagonale puis diagonalisation itérative). Distinguer :
+- SVD complète, économique/compacte et tronquée ;
+- rang exact et rang numérique défini par une tolérance ;
+- méthodes tronquées exactes et algorithmes randomisés approchés.
+
+## 8. Erreurs fréquentes
+
+- Supposer que la SVD exige une matrice carrée.
+- Confondre vecteurs singuliers gauches et droits.
+- Traiter les valeurs singulières comme des valeurs propres signées.
+- Supposer $U=V$ pour une matrice générale.
+- Former explicitement $A^TA$ comme méthode numérique privilégiée.
+- Confondre erreur de reconstruction et erreur prédictive.
+
+## Fiche de révision
+
+| Question | Réponse courte |
+|---|---|
+| Toute matrice possède-t-elle une SVD ? | Oui |
+| SVD complète ? | $A=U\Sigma V^T$ |
+| Vecteurs singuliers droits/gauches ? | Colonnes de $V$/colonnes de $U$ |
+| Valeurs singulières ? | Racines des valeurs propres de $A^TA$ |
+| Rang ? | Nombre de valeurs singulières non nulles |
+| Meilleure approximation de rang $k$ ? | SVD tronquée |
+| Lien ACP ? | Les vecteurs droits de $X$ centré sont les directions principales |
+
+## Inspirations pédagogiques
+
+- [University of Illinois — Interactive SVD](https://heath.cs.illinois.edu/iem/least_squares/svd/) : cercle unité et ellipse.
+- [TU Delft — Singular Value Decomposition](https://interactivetextbooks.tudelft.nl/linear-algebra/Chapter8/SingularValueDecomp.html) : définition et exemple.
+- [EECS 245 — Computing and Visualizing the SVD](https://notes.eecs245.org/singular-value-decomposition/computing-svd/) : décomposition géométrique en trois étapes.
+- [Andréa Gourion — Interactive Linear Algebra](https://andreagourion.com/animations) : SVD et approximation de rang $k$ (usage non commercial indiqué).
+
+[English version](../../../../topics/foundations/linear-algebra/svd.qmd)
