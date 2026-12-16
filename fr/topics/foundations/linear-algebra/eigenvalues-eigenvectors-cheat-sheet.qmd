@@ -12,6 +12,8 @@ lang: fr
 **Modèle mental :** un vecteur propre engendre un sous-espace invariant de dimension 1 pour une application linéaire carrée. Pour un couple propre réel, la valeur propre réelle donne le facteur d'échelle signé ; une valeur propre non réelle nécessite des vecteurs complexes (ou correspond à un plan réel invariant pour une paire conjuguée).
 :::
 
+![Les vecteurs propres restent sur leurs droites invariantes, tandis que leur longueur change.](../../../../assets/diagrams/eigendirections-geometry.svg){width=100%}
+
 ## Relation fondamentale
 
 ```{mermaid}
@@ -90,4 +92,36 @@ Les axes de coordonnées sont invariants : \(e_1\) est multiplié par 3 et \(e_2
 3. Quelle propriété garantit une base propre orthonormée dans le cas réel ? **La symétrie.**
 4. Une valeur propre répétée implique-t-elle une non-diagonalisabilité ? **Non.**
 
-[Explication complète](eigenvalues-eigenvectors.qmd) · [Flashcards](eigenvalues-eigenvectors-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd)
+## Références mathématiques
+
+- Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5e éd. : valeurs propres, vecteurs propres et théorème spectral.
+- Gene H. Golub et Charles F. Van Loan, *[Matrix Computations](https://www.press.jhu.edu/books/title/10678/matrix-computations)*, 4e éd., chapitre 8 : problèmes propres symétriques et algorithmes numériques.
+
+[Explication complète](eigenvalues-eigenvectors.qmd) · [Flashcards](eigenvalues-eigenvectors-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd)## Exemple calculé : deux directions non alignées sur les axes
+
+Prenons la matrice symétrique
+\[
+A=\begin{bmatrix}2&1\\1&2\end{bmatrix}.
+\]
+On résout d'abord l'équation caractéristique :
+\[
+\det(A-\lambda I)=(2-\lambda)^2-1
+=(3-\lambda)(1-\lambda)=0,
+\]
+d'où \(\lambda_1=3\) et \(\lambda_2=1\). Pour \(\lambda_1=3\), le vecteur \(v_1=(1,1)^T\) vérifie
+\[
+Av_1=\begin{bmatrix}3\\3\end{bmatrix}=3v_1.
+\]
+Pour \(\lambda_2=1\), \(v_2=(1,-1)^T\) vérifie
+\[
+Av_2=\begin{bmatrix}1\\-1\end{bmatrix}=v_2.
+\]
+Les deux droites invariantes sont perpendiculaires. La première est dilatée d'un facteur 3 ; la seconde reste inchangée. Après normalisation, on obtient une base propre orthonormée, conformément au théorème spectral des matrices réelles symétriques.
+
+## Références mathématiques
+
+- Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5e éd. : valeurs propres, vecteurs propres et théorème spectral.
+- Gene H. Golub et Charles F. Van Loan, *[Matrix Computations](https://www.press.jhu.edu/books/title/10678/matrix-computations)*, 4e éd., chapitre 8 : problèmes propres symétriques et algorithmes numériques.
+
+
+
