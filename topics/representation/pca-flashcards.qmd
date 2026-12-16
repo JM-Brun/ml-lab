@@ -69,4 +69,37 @@ Individual eigenvectors can be sensitive to small perturbations. Interpret the a
 The projection onto the leading $k$-dimensional principal subspace minimises total squared reconstruction error among rank-$k$ linear subspaces (with the stated centring and Euclidean/Frobenius criterion).
 </details>
 
+
+## Applied reasoning cards
+
+<details>
+<summary><strong>11 · Two features use radically different units. What should you decide before fitting PCA?</strong></summary>
+
+Whether scaling is justified by the measurement meaning. Standardisation changes the geometry and the relative contribution of each feature; it is not a neutral preprocessing step.
+</details>
+
+<details>
+<summary><strong>12 · PCA retains 98% of variance, but a classifier performs worse. Is this contradictory?</strong></summary>
+
+No. PCA optimises unsupervised reconstruction variance, not target information. A low-variance direction may carry useful class signal; compare downstream performance inside a leakage-safe validation pipeline.
+</details>
+
+<details>
+<summary><strong>13 · Two leading eigenvalues are nearly equal. How should you interpret the corresponding axes?</strong></summary>
+
+Avoid over-interpreting each axis separately. Small perturbations can rotate the individual eigenvectors substantially; inspect the joint subspace and its stability.
+</details>
+
+<details>
+<summary><strong>14 · A PCA plot changes because one extreme observation was added. What does this suggest?</strong></summary>
+
+PCA is variance-driven and sensitive to outliers. Inspect data quality and robust alternatives; do not remove observations automatically without understanding their origin.
+</details>
+
+<details>
+<summary><strong>15 · Why must scaling and PCA be fitted separately inside each training fold?</strong></summary>
+
+Their parameters are learned from data. Fitting them before splitting leaks information from validation/test observations into the representation.
+</details>
+
 [Visual cheat sheet](pca-cheat-sheet.qmd) · [Full PCA explanation](pca.qmd) · [Français](../../fr/topics/representation/pca-flashcards.qmd)
