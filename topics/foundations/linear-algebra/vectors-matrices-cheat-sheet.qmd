@@ -91,12 +91,6 @@ Ax=\begin{bmatrix}
 \]
 Equivalently, this is \(2a_1-a_2\), a linear combination of the columns. The two columns are independent, so \(\operatorname{rank}(A)=2\); rank–nullity then gives \(\dim\ker(A)=2-2=0\). The map is injective, but it cannot reach every point of \(\mathbb R^3\): its image is a plane.
 
-## Mathematical references
-
-- Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5th ed.: vector spaces, linear transformations, orthogonality and the four fundamental subspaces.
-- Gilbert Strang, [The Four Fundamental Subspaces: 4 Lines](https://web.mit.edu/~linalg/webpage/Essays/newpaper_ver3.pdf): formal statement and geometric relationships among the four subspaces.
-
-
 ## Check yourself
 
 1. An \(m\times n\) matrix maps which space to which? **\(\mathbb R^n\to\mathbb R^m\).**
