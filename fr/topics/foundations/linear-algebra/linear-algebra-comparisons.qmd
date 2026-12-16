@@ -16,9 +16,9 @@ lang: fr
 | Entrée | Observations et variables, avec choix explicites de centrage/réduction | Toute matrice réelle ou complexe |
 | Question | Quelles directions orthogonales conservent le plus de variance ? | Comment cette matrice agit-elle selon des directions orthogonales d'entrée et de sortie ? |
 | Sorties | Axes principaux, scores, variance expliquée | Valeurs singulières et vecteurs singuliers gauches/droits |
-| Rôle de (k) | Nombre de composantes conservées | Niveau de troncature d'une approximation de bas rang |
+| Rôle de \(k\) | Nombre de composantes conservées | Niveau de troncature d'une approximation de bas rang |
 
-Pour une matrice centrée observations × variables (X_c\in\mathbb R^{n\times p}), la SVD réduite s'écrit
+Pour une matrice centrée observations × variables \(X_c\in\mathbb R^{n\times p}\), la SVD réduite s'écrit
 \[
 X_c=U\Sigma V^T.
 \]
@@ -42,6 +42,16 @@ flowchart LR
  L --> E
 ```
 
+## 2. Valeurs propres et valeurs singulières
+
+| | Valeurs propres \\(\lambda_i\\) | Valeurs singulières \\(\sigma_i\\) |
+|---|---|---|
+| Forme de la matrice | Définies pour les matrices carrées | Définies pour toute matrice rectangulaire ou carrée |
+| Signe / domaine | Peuvent être négatives ou complexes | Réelles et positives ou nulles |
+| Sens | Facteur d'échelle sur un vecteur propre : \(Av=\lambda v\) | Dilatation entre directions singulières appariées : \(Av_i=\sigma_i u_i\) |
+| Relation définitoire | Polynôme caractéristique / problème propre | Racines carrées des valeurs propres de (A^*A) |
+| Stabilité | Les vecteurs propres individuels peuvent être sensibles, notamment près de valeurs propres regroupées | Les sous-espaces singuliers peuvent aussi être sensibles si les valeurs singulières sont regroupées |
+
 ```{mermaid}
 flowchart LR
  A["Matrice A (m × n)"] --> G["A* A (n × n)"]
@@ -49,17 +59,7 @@ flowchart LR
  L --> R["Valeurs singulières σᵢ = √λᵢ"]
 ```
 
-## 2. Valeurs propres et valeurs singulières
-
-| | Valeurs propres \(\lambda_i\) | Valeurs singulières \(\sigma_i\) |
-|---|---|---|
-| Forme de la matrice | Définies pour les matrices carrées | Définies pour toute matrice rectangulaire ou carrée |
-| Signe / domaine | Peuvent être négatives ou complexes | Réelles et positives ou nulles |
-| Sens | Facteur d'échelle sur un vecteur propre : (Av=\lambda v) | Dilatation entre directions singulières appariées : (Av_i=\sigma_i u_i) |
-| Relation définitoire | Polynôme caractéristique / problème propre | Racines carrées des valeurs propres de (A^*A) |
-| Stabilité | Les vecteurs propres individuels peuvent être sensibles, notamment près de valeurs propres regroupées | Les sous-espaces singuliers peuvent aussi être sensibles si les valeurs singulières sont regroupées |
-
-Pour toute matrice (A\in\mathbb C^{m\times n}),
+Pour toute matrice \(A\in\mathbb C^{m\times n}\),
 \[
 \sigma_i(A)=\sqrt{\lambda_i(A^*A)}
 \]
