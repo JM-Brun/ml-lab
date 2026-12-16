@@ -35,16 +35,6 @@ cross_topic_resources:
     pedagogical_role: "Reference for one-concept-per-card visual explanation, compact diagrams and print/digital/Anki delivery."
     intended_use: "Benchmark visual clarity and card composition; do not treat as an open dataset."
     caveat: "Commercial product; no open reuse licence is stated. Do not copy or redistribute cards, diagrams or source files."
-  - id: the-handbook-ml-interview-anki
-    title: "The ML Handbook — ML Interview Anki Deck"
-    creator: "The ML Handbook"
-    format: anki-flashcard-deck
-    url: "https://themlhandbook.com/"
-    status: candidate
-    pedagogical_role: "Potential reference for spaced-repetition deck organisation and interview-oriented coverage."
-    intended_use: "Evaluate later for import/export and topic coverage."
-    caveat: "Verify current deck availability, card quality and reuse terms before adoption."
-
 topics:
   vectors-matrices:
     status: awaiting_wiki_merge
@@ -235,7 +225,7 @@ topics:
         intended_use: "Reference for the mathematical narrative and PCA–SVD connection."
         caveat: "Assumes working knowledge of linear algebra; complement with statistical references."
     format_gaps:
-      flashcards: "No dedicated PCA flashcard deck selected after review; create original cards from the validated ML Lab synthesis."
+      flashcards: "Original bilingual deck created in ML Lab; external decks inform interaction design only."
     not_selected:
       - url: "https://www.studley.ai/study-sets/mathematics/principal-component-analysis/flashcards"
         reason: "Deck title suggests PCA, but much of its content concerns SVD, matrix norms and matrix completion; too mixed for a PCA-specific recommendation."
