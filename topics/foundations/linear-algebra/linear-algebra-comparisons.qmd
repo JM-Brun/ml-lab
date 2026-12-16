@@ -15,9 +15,9 @@ subtitle: "PCA vs SVD · eigenvalues vs singular values · exact vs numerical ra
 | Input | Observations and features, with explicit centring/scaling choices | Any real or complex matrix |
 | Main question | Which orthogonal directions retain the most variance? | How does this matrix act along orthogonal input/output directions? |
 | Output | Principal directions, scores, explained variance | Singular values and left/right singular vectors |
-| Role of (k) | Number of components retained | Truncation level for a low-rank approximation |
+| Role of \(k\) | Number of components retained | Truncation level for a low-rank approximation |
 
-For a centred observations-by-features matrix (X_c\in\mathbb R^{n\times p}), the thin SVD is
+For a centred observations-by-features matrix \(X_c\in\mathbb R^{n\times p}\), the thin SVD is
 \[
 X_c=U\Sigma V^T.
 \]
@@ -41,6 +41,16 @@ flowchart LR
  L --> E
 ```
 
+## 2. Eigenvalues and singular values
+
+| | Eigenvalues \\(\lambda_i\\) | Singular values \\(\sigma_i\\) |
+|---|---|---|
+| Matrix shape | Defined for square matrices | Defined for every rectangular matrix |
+| Sign / field | May be negative or complex | Real and nonnegative |
+| Meaning | Scaling on an eigenvector: \(Av=\lambda v\) | Stretching between paired singular directions: \(Av_i=\sigma_i u_i\) |
+| Defining relation | Characteristic polynomial / eigenproblem | Square roots of eigenvalues of (A^*A) |
+| Stability caveat | Individual eigenvectors can be sensitive, especially near clustered eigenvalues | Singular subspaces can also be sensitive when singular values are clustered |
+
 ```{mermaid}
 flowchart LR
  A["Matrix A (m × n)"] --> G["A* A (n × n)"]
@@ -48,17 +58,7 @@ flowchart LR
  L --> R["Singular values σᵢ = √λᵢ"]
 ```
 
-## 2. Eigenvalues and singular values
-
-| | Eigenvalues \(\lambda_i\) | Singular values \(\sigma_i\) |
-|---|---|---|
-| Matrix shape | Defined for square matrices | Defined for every rectangular matrix |
-| Sign / field | May be negative or complex | Real and nonnegative |
-| Meaning | Scaling on an eigenvector: (Av=\lambda v) | Stretching between paired singular directions: (Av_i=\sigma_i u_i) |
-| Defining relation | Characteristic polynomial / eigenproblem | Square roots of eigenvalues of (A^*A) |
-| Stability caveat | Individual eigenvectors can be sensitive, especially near clustered eigenvalues | Singular subspaces can also be sensitive when singular values are clustered |
-
-For any matrix (A\in\mathbb C^{m\times n}),
+For any matrix \(A\in\mathbb C^{m\times n}\),
 \[
 \sigma_i(A)=\sqrt{\lambda_i(A^*A)}
 \]
