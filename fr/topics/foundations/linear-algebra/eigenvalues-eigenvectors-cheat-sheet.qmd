@@ -9,7 +9,7 @@ lang: fr
 :::
 
 
-![Les directions propres restent invariantes ; leur échelle peut changer.](../../../assets/diagrams/eigendirections.svg){width=100%}
+![Les directions propres restent invariantes ; leur échelle peut changer.](../../../../assets/diagrams/eigendirections.svg){width=100%}
 
 ## Définition et calcul
 
