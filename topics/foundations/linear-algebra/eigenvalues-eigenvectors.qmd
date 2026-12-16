@@ -1,46 +1,93 @@
 ---
 title: "Eigenvalues and eigenvectors"
+subtitle: "The directions a linear transformation preserves"
 ---
 
 ::: {.callout-warning}
-**Status: planned.** This page is a catalogue placeholder, not a validated learning resource. Research, source comparison and pedagogical synthesis have not yet been completed.
+**Status: pedagogical draft.** The source shortlist is proposed in [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788). Mathematical review remains open.
 :::
 
-## Intended scope
+## 1. The question
 
-Spectral structure, invariant directions and their role in linear transformations.
+For a square matrix $A\in\mathbb R^{n\times n}$, an eigenvector is a nonzero vector whose image remains on the same one-dimensional subspace:
+$$
+Av=\lambda v,\qquad v\ne0.
+$$
+The scalar $\lambda$ is the eigenvalue. It describes signed scaling: negative values reverse direction; zero collapses the vector to zero.
 
-## Planned learning outcomes
+An eigenvector is not unique: every nonzero scalar multiple is also an eigenvector. The zero vector is never called an eigenvector.
 
-This topic should ultimately let the reader explain the motivating problem, derive or interpret its central formulation, identify assumptions and failure modes, and relate it to neighbouring methods.
+## 2. Calculation
 
-## Pedagogical source inspirations
+Rearrange to
+$$
+(A-\lambda I)v=0.
+$$
+A nonzero solution exists exactly when $A-\lambda I$ is singular:
+$$
+\det(A-\lambda I)=0.
+$$
+Solve this characteristic equation for eigenvalues, then solve the null-space system $(A-\lambda I)v=0$ for each eigenspace.
 
-These resources guide the teaching design; they are not substitutes for mathematical references.
+Eigenvalues depend on the field. A real matrix may have complex eigenvalues and no real eigenvectors for certain invariant directions.
 
-| Resource | Format | Contribution |
-|---|---|---|
-| [3Blue1Brown — Eigenvectors and Eigenvalues](https://www.3blue1brown.com/lessons/eigenvalues/) | Animated visual lesson | Geometric intuition for invariant directions and diagonalization |
-| [University of Nebraska–Lincoln — Eigenvalues and Eigenvectors](https://mathbooks.unl.edu/LinearAlgebra/Section-Describing-Eigenvalues-and-Eigenvectors.html) | Interactive course text | Guided observation of matrix actions before formalisation |
-| [TU Delft — Eigenvalues and Eigenvectors](https://ocw.tudelft.nl/courses/linear-algebra-1/subjects/eigenvalues-and-eigenvectors/) | University course module | Eigenspaces, multiplicities, diagonalization and complex eigenvalues |
-| [Andréa Gourion — Interactive Linear Algebra Animations](https://andreagourion.com/animations) | Interactive collection | Eigendirections and eigenbasis visualisations shared with SVD |
+## 3. Worked example
 
-Private Wiki Knowledge source IDs: `src-3blue1brown-eigenvalues-2016`, `src-unl-eigenvalues-interactive-textbook`, `src-tudelft-eigenvalues-course`, `src-gourion-linear-algebra-animations`. Detailed assessments and reading notes remain private. Gourion states non-commercial use only; ML Lab links to the original and does not adapt its assets.
+For
+$$
+A=\begin{bmatrix}3&0\\0&1\end{bmatrix},
+$$
+the characteristic polynomial is $(3-\lambda)(1-\lambda)$. The eigenvalues are $3$ and $1$, with eigenspaces spanned by $(1,0)^T$ and $(0,1)^T$. The first axis is stretched by three; the second is unchanged.
 
-## Proposed pedagogical progression
+## 4. Eigenspaces and multiplicities
 
-1. Observe the action of a matrix on vectors.
-2. Identify invariant one-dimensional subspaces.
-3. Formalise (Av=\lambda v), with (v\ne0).
-4. Connect the characteristic equation to eigenspaces.
-5. Distinguish algebraic and geometric multiplicity.
-6. Explain diagonalizability and complex eigenpairs.
-7. Connect symmetric matrices to covariance matrices, Hessians and PCA.
+The eigenspace is $E_\lambda=\ker(A-\lambda I)$.
 
-## Research and review
+- **Algebraic multiplicity:** multiplicity of $\lambda$ as a root of the characteristic polynomial.
+- **Geometric multiplicity:** dimension of $E_\lambda$.
 
-- Pedagogical shortlist and source notes: proposed in private Wiki Knowledge PR [#788](https://github.com/JM-Brun/wiki-knowledge/pull/788); source records remain draft.
-- Mathematical review: pending.
-- Pedagogical and visual design: pending.
-- Formal references: to be added with the substantive synthesis.
+Geometric multiplicity is between one and algebraic multiplicity. A matrix is diagonalizable over a field exactly when it has a basis of eigenvectors over that field. Repeated eigenvalues do not automatically imply non-diagonalizability.
 
+## 5. Symmetric matrices: the ML-relevant case
+
+For a real symmetric matrix $A=A^T$, the spectral theorem guarantees an orthonormal eigenbasis:
+$$
+A=Q\Lambda Q^T,
+$$
+where $Q$ is orthogonal and $\Lambda$ is real diagonal.
+
+Covariance matrices and many Hessians are symmetric. Covariance matrices are also positive semidefinite, so their eigenvalues are nonnegative. This guarantee does not apply to arbitrary square matrices.
+
+## 6. Connection to PCA
+
+For centred data $X\in\mathbb R^{n\times p}$, the sample covariance is $S=X^TX/(n-1)$. Its eigenvectors give orthogonal feature-space directions; its eigenvalues give variance along those directions. PCA orders these directions by decreasing eigenvalue.
+
+The result depends on centring and feature scaling. High variance does not imply predictive usefulness.
+
+## 7. Common errors
+
+- Calling zero an eigenvector.
+- Treating an eigenvector as unique rather than as a direction/eigenspace.
+- Assuming every real matrix has a real eigenbasis.
+- Assuming repeated eigenvalues imply a defective matrix.
+- Applying the symmetric spectral theorem to a non-symmetric matrix.
+
+## Revision card
+
+| Question | Short answer |
+|---|---|
+| Eigenpair equation? | $Av=\lambda v$, $v\ne0$ |
+| Characteristic equation? | $\det(A-\lambda I)=0$ |
+| Eigenspace? | $\ker(A-\lambda I)$ |
+| Algebraic vs geometric multiplicity? | Root multiplicity vs eigenspace dimension |
+| Real symmetric matrix? | Orthogonally diagonalizable |
+| PCA connection? | Covariance eigenvectors are principal directions |
+
+## Pedagogical inspirations
+
+- [3Blue1Brown — Eigenvectors and Eigenvalues](https://www.3blue1brown.com/lessons/eigenvalues/): geometric intuition.
+- [University of Nebraska–Lincoln](https://mathbooks.unl.edu/LinearAlgebra/Section-Describing-Eigenvalues-and-Eigenvectors.html): guided interactive exploration.
+- [TU Delft — Eigenvalues and Eigenvectors](https://ocw.tudelft.nl/courses/linear-algebra-1/subjects/eigenvalues-and-eigenvectors/): eigenspaces, multiplicities and diagonalization.
+- [Andréa Gourion — Interactive Linear Algebra](https://andreagourion.com/animations): visual material shared with SVD (non-commercial-use restriction stated by creator).
+
+Private Wiki Knowledge source IDs (pending PR #788): `src-3blue1brown-eigenvalues-2016`, `src-unl-eigenvalues-interactive-textbook`, `src-tudelft-eigenvalues-course`, `src-gourion-linear-algebra-animations`.
