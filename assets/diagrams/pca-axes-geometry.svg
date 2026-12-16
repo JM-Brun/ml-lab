@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" role="img" aria-labelledby="title desc">
 <title id="title">PCA principal axes pass through the data centroid</title>
-<desc id="desc">A centred elongated cloud of observations is shown with two perpendicular principal axes intersecting at the origin. The first principal component follows the direction of greatest variance.</desc>
+<desc id="desc">A centred elongated cloud of observations is shown with two perpendicular principal axes intersecting at the centroid. The first principal component follows the direction of greatest variance.</desc>
 <g stroke="#718792" stroke-width="2"><path d="M65 190H700M380 350V35"/></g>
-<g fill="#8ca7b5" opacity=".85"><circle cx="185" cy="265" r="6"/><circle cx="220" cy="248" r="6"/><circle cx="260" cy="230" r="6"/><circle cx="295" cy="215" r="6"/><circle cx="330" cy="198" r="6"/><circle cx="370" cy="180" r="6"/><circle cx="410" cy="162" r="6"/><circle cx="445" cy="146" r="6"/><circle cx="480" cy="130" r="6"/><circle cx="520" cy="112" r="6"/><circle cx="555" cy="96" r="6"/><circle cx="300" cy="250" r="6"/><circle cx="390" cy="200" r="6"/><circle cx="465" cy="165" r="6"/><circle cx="250" cy="280" r="6"/><circle cx="430" cy="125" r="6"/></g>
-<g stroke-width="4" fill="none"><path d="M155 292L605 88" stroke="#176b87"/><path d="M313 41L447 339" stroke="#b06a28"/></g>
+<g fill="#8ca7b5" opacity=".85"><circle cx="200" cy="270" r="6"/><circle cx="560" cy="110" r="6"/><circle cx="240" cy="250" r="6"/><circle cx="520" cy="130" r="6"/><circle cx="280" cy="230" r="6"/><circle cx="480" cy="150" r="6"/><circle cx="320" cy="210" r="6"/><circle cx="440" cy="170" r="6"/><circle cx="300" cy="280" r="6"/><circle cx="460" cy="100" r="6"/><circle cx="340" cy="220" r="6"/><circle cx="420" cy="160" r="6"/><circle cx="260" cy="200" r="6"/><circle cx="500" cy="180" r="6"/><circle cx="360" cy="250" r="6"/><circle cx="400" cy="130" r="6"/></g>
+<g stroke-width="4" fill="none"><path d="M155 292L605 88" stroke="#176b87"/><path d="M312 40L448 340" stroke="#b06a28"/></g>
 <circle cx="380" cy="190" r="5" fill="#344b59"/>
 <g fill="#344b59" font-family="sans-serif" font-size="17"><text x="610" y="84" fill="#176b87">PC1 · maximum variance</text><text x="450" y="345" fill="#b06a28">PC2</text><text x="95" y="28">Centred observations</text><text x="85" y="375" font-size="13">PC1 ⟂ PC2 · both axes pass through the centroid (0, 0)</text></g>
 </svg>
