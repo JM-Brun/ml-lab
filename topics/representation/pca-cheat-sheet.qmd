@@ -58,7 +58,7 @@ flowchart TB
 
 The SVD route avoids explicitly forming $X_c^TX_c$ and is often preferable numerically. For very large or sparse data, specialised truncated or iterative methods may be more appropriate.
 
-Here $r=\\operatorname{rank}(X_c)$ is the number of positive covariance eigenvalues (in exact arithmetic). The sample-covariance convention assumes $n\\ge2$. If all centred features have zero variance, the total variance is zero and the explained-variance ratios are undefined.
+Here $r=\operatorname{rank}(X_c)$ is the number of positive covariance eigenvalues (in exact arithmetic). The sample-covariance convention assumes $n\ge2$. If all centred features have zero variance, the total variance is zero and the explained-variance ratios are undefined.
 
 ## Worked example: covariance, eigenvalues and retained variance
 
