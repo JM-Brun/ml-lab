@@ -20,9 +20,9 @@ flowchart LR
 For \(A\in\mathbb R^{m\times n}\):
 
 
-$
+$$
 A=U\Sigma V^T.
-$
+$$
 
 - \(U\): orthonormal output directions (left singular vectors).
 - \(V\): orthonormal input directions (right singular vectors).
@@ -42,10 +42,10 @@ Take \(A=\begin{bmatrix}3&0\\0&1\end{bmatrix}\). One valid SVD is \(U=V=I\), \(\
 ## Core relations
 
 
-$
+$$
 Av_i=\sigma_i u_i,\qquad
 A^TAv_i=\sigma_i^2v_i.
-$
+$$
 
 - Singular values are square roots of eigenvalues of \(A^TA\).
 - Rank equals the number of nonzero singular values (exact arithmetic).
@@ -54,11 +54,11 @@ $
 ## Low-rank approximation
 
 
-$
+$$
 A_k=\sum_{i=1}^{k}\sigma_i u_iv_i^T,
 \qquad
 \|A-A_k\|_F^2=\sum_{i=k+1}^{r}\sigma_i^2.
-$
+$$
 
 Truncated SVD is a best rank-at-most-k approximation in both spectral and Frobenius norms (Eckart–Young–Mirsky).
 
@@ -67,12 +67,12 @@ Truncated SVD is a best rank-at-most-k approximation in both spectral and Froben
 For centred data \(X_c=U\Sigma V^T\):
 
 
-$
+$$
 S=\frac{X_c^TX_c}{n-1}
 =V\frac{\Sigma^T\Sigma}{n-1}V^T,
 \qquad
 \lambda_i=\frac{\sigma_i^2}{n-1}.
-$
+$$
 
 The right singular vectors are PCA directions.
 
