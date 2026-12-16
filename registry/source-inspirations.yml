@@ -1,0 +1,203 @@
+version: 1
+policy:
+  purpose: "Public references to pedagogical resources used as inspiration; not a bibliography of scientific evidence."
+  ownership: "Source discovery, ingestion, evaluation and provenance notes live in the private JM-Brun/wiki-knowledge repository."
+  reuse: "References may inform pedagogy; do not copy text, figures, exercises, animations or code without checking their licences and permissions."
+  minimum_per_topic: "Select complementary resources where available; do not fill format categories artificially."
+  status_values: [candidate, selected, recheck, retired]
+  topic_status_values: [not_started, researching, awaiting_wiki_merge, ingested, recheck]
+
+topics:
+  vectors-matrices:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  eigenvalues-eigenvectors:
+    status: awaiting_wiki_merge
+    wiki_concept_id: null
+    wiki_source_ids:
+      - src-3blue1brown-eigenvalues-2016
+      - src-unl-eigenvalues-interactive-textbook
+      - src-tudelft-eigenvalues-course
+      - src-gourion-linear-algebra-animations
+    resources:
+      - id: 3blue1brown-eigenvalues-2016
+        title: "Eigenvectors and Eigenvalues"
+        creator: "Grant Sanderson / 3Blue1Brown"
+        format: animated-visual-lesson
+        url: "https://www.3blue1brown.com/lessons/eigenvalues/"
+        status: selected
+        pedagogical_role: "Build geometric intuition for invariant directions, signed scaling and diagonalization."
+        intended_use: "Primary intuition reference and model for the visual opening of the sheet."
+        caveat: "Complement with multiplicities, defective matrices and complex eigenvalues; do not copy animations or text."
+      - id: unl-eigenvalues-interactive-textbook
+        title: "Eigenvalues and Eigenvectors"
+        creator: "University of Nebraska–Lincoln"
+        format: interactive-course-text
+        url: "https://mathbooks.unl.edu/LinearAlgebra/Section-Describing-Eigenvalues-and-Eigenvectors.html"
+        status: selected
+        pedagogical_role: "Connect matrix-action animations to the formal definition through guided exploration."
+        intended_use: "Inspiration for prediction prompts and short original exercises."
+        caveat: "Introductory scope; check embedded applet availability and reuse terms."
+      - id: tudelft-eigenvalues-course
+        title: "Eigenvalues and Eigenvectors"
+        creator: "TU Delft OpenCourseWare"
+        format: university-course-module
+        url: "https://ocw.tudelft.nl/courses/linear-algebra-1/subjects/eigenvalues-and-eigenvectors/"
+        status: selected
+        pedagogical_role: "Cover eigenspaces, algebraic/geometric multiplicity, diagonalization and complex eigenvalues."
+        intended_use: "Structure the formal coverage and identify prerequisite exercises."
+        caveat: "Full course module, not a compact revision sheet."
+      - id: gourion-linear-algebra-animations
+        title: "Interactive Linear Algebra Animations"
+        creator: "Andréa Gourion"
+        format: interactive-visualization-collection
+        url: "https://andreagourion.com/animations"
+        status: selected
+        pedagogical_role: "Provide manipulable eigendirection and eigenbasis visualizations shared with the SVD topic."
+        intended_use: "Cross-topic inspiration for a consistent visual language."
+        caveat: "Non-commercial use only is stated; link to the original and do not adapt assets without permission."
+    format_gaps:
+      flashcards: "No dedicated eigenvalue flashcard deck selected; create original cards after mathematical validation."
+  svd:
+    status: awaiting_wiki_merge
+    wiki_concept_id: null
+    wiki_source_ids:
+      - src-illinois-interactive-svd
+      - src-tudelft-svd-notes
+      - src-eecs245-svd-course-notes
+      - src-gourion-linear-algebra-animations
+    resources:
+      - id: illinois-interactive-svd
+        title: "Interactive Educational Modules: Singular Value Decomposition"
+        creator: "University of Illinois"
+        format: interactive-visualization
+        url: "https://heath.cs.illinois.edu/iem/least_squares/svd/"
+        status: selected
+        pedagogical_role: "Make the unit-circle-to-ellipse mapping and left/right singular vectors manipulable."
+        intended_use: "Primary model for an interactive geometric explanation."
+        caveat: "2D visualization; complement with rectangular and rank-deficient cases."
+      - id: tudelft-svd-notes
+        title: "Singular Value Decomposition"
+        creator: "TU Delft Interactive Textbooks"
+        format: university-course-notes
+        url: "https://interactivetextbooks.tudelft.nl/linear-algebra/Chapter8/SingularValueDecomp.html"
+        status: selected
+        pedagogical_role: "Connect the general definition, dimensions, construction, worked example and geometry."
+        intended_use: "Main written-course progression and notation reference."
+        caveat: "The AᵀA construction is conceptual; do not present it as a universally preferred numerical algorithm."
+      - id: eecs245-svd-course-notes
+        title: "Computing and Visualizing the SVD"
+        creator: "EECS 245 course team"
+        format: university-course-notes
+        url: "https://notes.eecs245.org/singular-value-decomposition/computing-svd/"
+        status: selected
+        pedagogical_role: "Explain the orthogonal-transform / stretch / orthogonal-transform sequence with a worked example."
+        intended_use: "Compact bridge between algebraic factors and geometric action."
+        caveat: "Qualify rotation to include reflections; worked example is mainly 2D."
+      - id: gourion-linear-algebra-animations
+        title: "Interactive Linear Algebra Animations"
+        creator: "Andréa Gourion"
+        format: interactive-visualization-collection
+        url: "https://andreagourion.com/animations"
+        status: selected
+        pedagogical_role: "Connect SVD geometry to eigendirections, symmetric matrices and rank-k approximation."
+        intended_use: "Cross-topic inspiration shared with the eigenvalue topic."
+        caveat: "Non-commercial use only is stated; do not adapt assets without permission."
+    format_gaps:
+      flashcards: "No dedicated SVD flashcard deck selected; create original cards after mathematical validation."
+      cheat_sheet: "No standalone SVD cheat sheet selected as a primary teaching resource; build the revision summary from the validated synthesis."
+  pca:
+    status: ingested
+    wiki_concept_id: principal-component-analysis
+    wiki_source_ids:
+      - src-setosa-pca-explained-visually
+      - src-statquest-pca-step-by-step
+      - src-toronto-csc311-pca-notes
+      - src-shlens-pca-tutorial-2014
+      - src-purdue-statistical-consultants-cheat-sheet
+    resources:
+      - id: setosa-pca-explained-visually
+        title: "Principal Component Analysis — Explained Visually"
+        creator: "Victor Powell; text by Lewis Lehe"
+        format: interactive-visualization
+        url: "https://setosa.io/ev/principal-component-analysis/"
+        status: selected
+        pedagogical_role: "Make the rotation of the coordinate system, principal directions and projection tangible through 2D and 3D interaction."
+        intended_use: "Inspiration for an interactive visual in which learners manipulate a point cloud and inspect projected points and residuals."
+        caveat: "Intuition resource; not a full mathematical derivation. Check reuse terms before adapting any asset."
+      - id: statquest-pca-step-by-step
+        title: "Principal Component Analysis (PCA), Step-by-Step"
+        creator: "Josh Starmer / StatQuest"
+        format: video
+        url: "https://www.youtube.com/watch?v=FgakZw6K1QQ"
+        status: selected
+        pedagogical_role: "Progressive worked example from 2D intuition to components, eigen/singular vectors and explained variance."
+        intended_use: "Model pacing and recommend as an optional companion resource."
+        caveat: "Clarify terminology for scores, loadings and component directions; variance is not predictive feature importance."
+      - id: toronto-csc311-pca-notes
+        title: "Principal Component Analysis — CSC311"
+        creator: "University of Toronto teaching team"
+        format: university-course-notes
+        url: "https://www.teach.cs.toronto.edu/~csc311notes/dimensionality_reduction/pca.html"
+        status: selected
+        pedagogical_role: "Connect subspace projection, reconstruction-error minimisation, variance maximisation, algorithm and evaluation."
+        intended_use: "Reference for the written lesson sequence, learning objectives and worked example."
+        caveat: "Check covariance and matrix-dimension conventions; do not reuse course figures or exercises without permission."
+      - id: purdue-statistical-consultants-cheat-sheet
+        title: "A Cheat Sheet for Statistical Consultants — PCA section 6.1"
+        creator: "Chong Gu / Purdue University"
+        format: compact-reference
+        url: "https://www.stat.purdue.edu/~chong/stat582/pdfs/cheat.pdf"
+        status: selected
+        pedagogical_role: "Compact reminder of covariance eigendecomposition, explained variability and scaling sensitivity."
+        intended_use: "Supplementary quick-reference inspiration, not a model for the full synthesis sheet."
+        caveat: "The PCA subsection is brief and embedded in a broader statistical reference; it is not a standalone PCA lesson."
+      - id: shlens-pca-tutorial-2014
+        title: "A Tutorial on Principal Component Analysis"
+        creator: "Jonathon Shlens"
+        format: mathematical-tutorial
+        url: "https://arxiv.org/abs/1404.1100"
+        status: selected
+        pedagogical_role: "Bridge an experimental motivation to change of basis, covariance, eigenvectors and SVD."
+        intended_use: "Reference for the mathematical narrative and PCA–SVD connection."
+        caveat: "Assumes working knowledge of linear algebra; complement with statistical references."
+    format_gaps:
+      flashcards: "No dedicated PCA flashcard deck selected after review; create original cards from the validated ML Lab synthesis."
+    not_selected:
+      - url: "https://www.studley.ai/study-sets/mathematics/principal-component-analysis/flashcards"
+        reason: "Deck title suggests PCA, but much of its content concerns SVD, matrix norms and matrix completion; too mixed for a PCA-specific recommendation."
+      - url: "https://getoncourse.ai/flashcards/cfa/quantitative-methods-level-ii/machine-learning/principal-components-analysis-and-clustering-algorithms/"
+        reason: "The visible cards include numerous unrelated questions; insufficient topical precision."
+
+  bias-variance:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  regularisation-l1-l2:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  cross-validation:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  k-means:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  decision-trees:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  random-forests:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []

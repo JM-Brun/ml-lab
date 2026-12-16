@@ -14,10 +14,35 @@ Factorisation of a matrix into orthogonal directions and singular values; low-ra
 
 This topic should ultimately let the reader explain the motivating problem, derive or interpret its central formulation, identify assumptions and failure modes, and relate it to neighbouring methods.
 
+## Pedagogical source inspirations
+
+These resources guide the teaching design; they are not substitutes for mathematical or numerical-analysis references.
+
+| Resource | Format | Contribution |
+|---|---|---|
+| [University of Illinois — Interactive SVD](https://heath.cs.illinois.edu/iem/least_squares/svd/) | Interactive visualization | Unit circle to ellipse; left/right singular vectors |
+| [TU Delft — Singular Value Decomposition](https://interactivetextbooks.tudelft.nl/linear-algebra/Chapter8/SingularValueDecomp.html) | University course notes | Definition, dimensions, construction and geometric interpretation |
+| [EECS 245 — Computing and Visualizing the SVD](https://notes.eecs245.org/singular-value-decomposition/computing-svd/) | Course notes | Three-stage geometry and worked example |
+| [Andréa Gourion — Interactive Linear Algebra Animations](https://andreagourion.com/animations) | Interactive collection | SVD geometry and rank-k approximation |
+
+Private Wiki Knowledge source IDs: `src-illinois-interactive-svd`, `src-tudelft-svd-notes`, `src-eecs245-svd-course-notes`, `src-gourion-linear-algebra-animations`. Detailed assessments and reading notes remain private. Gourion states non-commercial use only; ML Lab links to the original and does not adapt its assets.
+
+## Proposed pedagogical progression
+
+1. Interpret a matrix as a map from an input space to an output space.
+2. Visualise the unit sphere mapped to an ellipsoid.
+3. Explain (A=U\Sigma V^T) as orthogonal transform, stretch, orthogonal transform.
+4. Interpret (Av_i=\sigma_i u_i) and the dimensions of all factors.
+5. Connect singular values to eigenvalues of (A^TA).
+6. Cover rectangular matrices, rank deficiency and zero singular values.
+7. Connect the SVD to rank-one sums, best rank-k approximation and PCA.
+
+The derivation through (A^TA) is conceptually useful, but numerical stability must be treated separately: explicitly forming (A^TA) can worsen conditioning.
+
 ## Research and review
 
-- Source research: pending in the private Wiki Knowledge repository.
+- Pedagogical shortlist and source notes: proposed in private Wiki Knowledge PR [#788](https://github.com/JM-Brun/wiki-knowledge/pull/788); source records remain draft.
 - Mathematical review: pending.
+- Numerical-analysis references: pending.
 - Pedagogical and visual design: pending.
-- References: to be added with the substantive synthesis.
 

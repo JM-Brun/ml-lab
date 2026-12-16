@@ -16,6 +16,16 @@ A topic has one canonical page and may expose several artefacts: a synthesis she
 
 Do not publish raw research notes or private material here.
 
+## Pedagogical source shortlist
+
+Every topic must have an entry in `registry/source-inspirations.yml` before its page moves from planned to draft. The entry may explicitly record that research has not started or that no suitable resource exists; an empty list must never be mistaken for a completed review.
+
+The shortlist should select the best complementary resources actually available for that topic: for example, an intuitive article, interactive visualization, video, course notes, flashcards, cheat sheet, worked examples or exercises.
+
+For each selected resource, record its public URL, format, specific pedagogical contribution, intended use and important caveat. Do not force every format to appear if no high-quality resource exists.
+
+Source ingestion, source assessment and detailed provenance remain in private Wiki Knowledge. ML Lab contains only the public reference and a private Wiki source ID for traceability. Keep pedagogical inspiration distinct from sources used to substantiate mathematical or empirical claims.
+
 ## Topic contract
 
 Every published topic must state:
