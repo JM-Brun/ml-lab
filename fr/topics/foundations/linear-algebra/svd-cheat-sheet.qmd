@@ -9,7 +9,7 @@ lang: fr
 :::
 
 
-![SVD : rotation d'entrée, dilatation par les valeurs singulières, rotation de sortie.](../../../assets/diagrams/svd-geometry.svg){width=100%}
+![SVD : rotation d'entrée, dilatation par les valeurs singulières, rotation de sortie.](../../../../assets/diagrams/svd-geometry.svg){width=100%}
 
 ## Factorisation
 
