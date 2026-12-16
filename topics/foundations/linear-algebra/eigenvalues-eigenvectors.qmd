@@ -14,10 +14,33 @@ Spectral structure, invariant directions and their role in linear transformation
 
 This topic should ultimately let the reader explain the motivating problem, derive or interpret its central formulation, identify assumptions and failure modes, and relate it to neighbouring methods.
 
+## Pedagogical source inspirations
+
+These resources guide the teaching design; they are not substitutes for mathematical references.
+
+| Resource | Format | Contribution |
+|---|---|---|
+| [3Blue1Brown — Eigenvectors and Eigenvalues](https://www.3blue1brown.com/lessons/eigenvalues/) | Animated visual lesson | Geometric intuition for invariant directions and diagonalization |
+| [University of Nebraska–Lincoln — Eigenvalues and Eigenvectors](https://mathbooks.unl.edu/LinearAlgebra/Section-Describing-Eigenvalues-and-Eigenvectors.html) | Interactive course text | Guided observation of matrix actions before formalisation |
+| [TU Delft — Eigenvalues and Eigenvectors](https://ocw.tudelft.nl/courses/linear-algebra-1/subjects/eigenvalues-and-eigenvectors/) | University course module | Eigenspaces, multiplicities, diagonalization and complex eigenvalues |
+| [Andréa Gourion — Interactive Linear Algebra Animations](https://andreagourion.com/animations) | Interactive collection | Eigendirections and eigenbasis visualisations shared with SVD |
+
+Private Wiki Knowledge source IDs: `src-3blue1brown-eigenvalues-2016`, `src-unl-eigenvalues-interactive-textbook`, `src-tudelft-eigenvalues-course`, `src-gourion-linear-algebra-animations`. Detailed assessments and reading notes remain private. Gourion states non-commercial use only; ML Lab links to the original and does not adapt its assets.
+
+## Proposed pedagogical progression
+
+1. Observe the action of a matrix on vectors.
+2. Identify invariant one-dimensional subspaces.
+3. Formalise (Av=\lambda v), with (v\ne0).
+4. Connect the characteristic equation to eigenspaces.
+5. Distinguish algebraic and geometric multiplicity.
+6. Explain diagonalizability and complex eigenpairs.
+7. Connect symmetric matrices to covariance matrices, Hessians and PCA.
+
 ## Research and review
 
-- Source research: pending in the private Wiki Knowledge repository.
+- Pedagogical shortlist and source notes: proposed in private Wiki Knowledge PR [#788](https://github.com/JM-Brun/wiki-knowledge/pull/788); source records remain draft.
 - Mathematical review: pending.
 - Pedagogical and visual design: pending.
-- References: to be added with the substantive synthesis.
+- Formal references: to be added with the substantive synthesis.
 
