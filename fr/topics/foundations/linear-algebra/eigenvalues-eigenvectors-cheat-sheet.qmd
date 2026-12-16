@@ -18,11 +18,16 @@ flowchart LR
  K --> V["Vecteurs et sous-espaces propres"]
 ```
 
-[
+
+$
 Av=\lambda v,\quad v\ne0
 \qquad\Longleftrightarrow\qquad
 (A-\lambda I)v=0.
-]
+$
+
+## Un exemple calculé
+
+Pour \(A=\begin{bmatrix}3&0\\0&1\end{bmatrix}\), les axes de coordonnées sont invariants : \(Ae_1=3e_1\) et \(Ae_2=e_2\). Les valeurs propres sont 3 et 1. Cet exemple diagonal rend les facteurs d'échelle visibles ; une matrice générale peut avoir des directions propres obliques.
 
 ## Interpréter la valeur propre
 
@@ -47,9 +52,10 @@ Av=\lambda v,\quad v\ne0
 
 Pour une matrice réelle symétrique \(A=A^T\) :
 
-[
+
+$
 A=Q\Lambda Q^T
-]
+$
 
 avec \(Q\) orthogonale et \(\Lambda\) diagonale réelle. Les vecteurs propres peuvent être choisis orthonormés. Si A est semi-définie positive, ses valeurs propres sont non négatives.
 
