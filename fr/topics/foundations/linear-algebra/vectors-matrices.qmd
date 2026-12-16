@@ -97,7 +97,6 @@ Cette matrice définit une application de $\mathbb R^3$ vers $\mathbb R^2$. Son 
 [English version](../../../../topics/foundations/linear-algebra/vectors-matrices.qmd)
 
 
-[English version](../../../../topics/foundations/linear-algebra/vectors-matrices.qmd)
 ## Exercices d'application — raisonner sur les dimensions et les sous-espaces
 
 ::: {.callout-note}
