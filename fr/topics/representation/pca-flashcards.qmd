@@ -70,4 +70,35 @@ Les vecteurs propres individuels peuvent être sensibles aux petites perturbatio
 La projection sur le sous-espace principal de dimension $k$ minimise l'erreur quadratique totale de reconstruction parmi les sous-espaces linéaires de rang $k$ (avec le centrage et le critère euclidien/Frobenius indiqués).
 </details>
 
+
+<details>
+<summary><strong>11 · Pourquoi centrer les données avant une ACP standard ?</strong></summary>
+
+L'ACP décrit la variation autour de la moyenne. Sans centrage, la première direction peut surtout refléter le décalage du nuage de points par rapport à l'origine.
+</details>
+
+<details>
+<summary><strong>12 · Que mesure un ratio de variance expliquée ?</strong></summary>
+
+Pour la composante $i$, il vaut $\lambda_i/\sum_j\lambda_j$ : la fraction de la variance totale représentée par cette composante.
+</details>
+
+<details>
+<summary><strong>13 · Quel est l'effet du blanchiment (whitening) ?</strong></summary>
+
+Il redimensionne les scores des composantes retenues pour leur donner une variance unitaire. Il modifie les distances et peut amplifier le bruit : ce n'est pas un post-traitement neutre.
+</details>
+
+<details>
+<summary><strong>14 · Pourquoi l'ACP change-t-elle lorsque les variables sont remises à l'échelle ?</strong></summary>
+
+L'ACP dépend de la géométrie de covariance. Le changement d'échelle des variables modifie cette géométrie et peut changer les directions principales et l'ordre des variances expliquées.
+</details>
+
+<details>
+<summary><strong>15 · Que se passe-t-il si une valeur propre retenue est répétée ?</strong></summary>
+
+Le sous-espace principal correspondant est défini, mais ses axes individuels ne sont pas uniques ; plusieurs bases orthonormées décrivent le même sous-espace.
+</details>
+
 [Fiche visuelle](pca-cheat-sheet.qmd) · [Explication complète de l'ACP](pca.qmd) · [English](../../../topics/representation/pca-flashcards.qmd)
