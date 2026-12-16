@@ -116,3 +116,22 @@ The cumulative ratio for the first $k$ components is $\sum_{i=1}^k\operatorname{
 [Français — fiche complète](../../fr/topics/representation/pca.qmd)
 
 Private Wiki Knowledge source IDs (ingested in PR #780): `src-setosa-pca-explained-visually`, `src-statquest-pca-step-by-step`, `src-toronto-csc311-pca-notes`, `src-shlens-pca-tutorial-2014`, `src-purdue-statistical-consultants-cheat-sheet`.
+## Applied exercises — variance is not prediction
+
+### Exercise 1 — Explained variance
+
+A centred dataset has covariance eigenvalues $9$ and $1$. What proportion of total variance is retained by the first principal component? State one conclusion this ratio supports and one it does not support.
+
+<details><summary><strong>Worked solution</strong></summary>
+
+The first component explains $9/(9+1)=90\%$ of total variance. This supports a statement about variance retained (and, under the usual Euclidean criterion, reconstruction loss). It does not establish that the component preserves 90% of predictive information or that a downstream model will perform well.
+</details>
+
+### Exercise 2 — Leakage-safe preprocessing
+
+You plan to standardise features and fit PCA before evaluating a classifier with cross-validation. Where should the scaling and PCA be fitted, and why?
+
+<details><summary><strong>Worked solution</strong></summary>
+
+Place scaling and PCA inside the cross-validation pipeline so they are fitted independently on each training fold, then applied to its validation fold. Both steps estimate parameters from data (means, scales and principal directions). Fitting them once on the full dataset allows validation-fold information to influence the representation and causes data leakage.
+</details>
