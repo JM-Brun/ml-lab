@@ -120,4 +120,4 @@ Cette identité explique la théorie ; former explicitement $A^TA$ n'est génér
 **Comparer les notions :** [ACP vs SVD, valeurs propres vs singulières et rang numérique](linear-algebra-comparisons.qmd)
 
 
-[Exercices appliqués](${link})
+[Exercices appliqués](applied-exercises.qmd)
