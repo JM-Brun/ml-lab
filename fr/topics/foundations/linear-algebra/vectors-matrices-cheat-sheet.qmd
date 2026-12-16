@@ -89,12 +89,9 @@ La sortie est une combinaison linéaire des colonnes, pondérées par les coordo
 3. Pourquoi \(BA\) signifie-t-il « A puis B » ? **L'application la plus à droite agit en premier.**
 4. Le rang colonne maximal implique-t-il un noyau trivial ? **Oui, par le théorème du rang.**
 
-## Références mathématiques
+[Explication complète](vectors-matrices.qmd) · [Flashcards](vectors-matrices-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd)
 
-- Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5e éd. : espaces vectoriels, applications linéaires, orthogonalité et quatre sous-espaces fondamentaux.
-- Gilbert Strang, [The Four Fundamental Subspaces: 4 Lines](https://web.mit.edu/~linalg/webpage/Essays/newpaper_ver3.pdf) : énoncé formel et relations géométriques entre les quatre sous-espaces.
-
-[Explication complète](vectors-matrices.qmd) · [Flashcards](vectors-matrices-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd)## Exemple calculé pas à pas
+## Exemple calculé pas à pas
 
 Posons
 \[
@@ -116,6 +113,3 @@ On peut aussi écrire \(Ax=2a_1-a_2\) : une combinaison linéaire des colonnes. 
 
 - Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5e éd. : espaces vectoriels, applications linéaires, orthogonalité et quatre sous-espaces fondamentaux.
 - Gilbert Strang, [The Four Fundamental Subspaces: 4 Lines](https://web.mit.edu/~linalg/webpage/Essays/newpaper_ver3.pdf) : énoncé formel et relations géométriques entre les quatre sous-espaces.
-
-
-
