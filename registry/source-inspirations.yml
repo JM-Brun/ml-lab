@@ -14,17 +14,102 @@ topics:
     wiki_source_ids: []
     resources: []
   eigenvalues-eigenvectors:
-    status: not_started
-    wiki_concept_id: null
-    wiki_source_ids: []
-    resources: []
-  svd:
-    status: not_started
-    wiki_concept_id: null
-    wiki_source_ids: []
-    resources: []
-  pca:
     status: awaiting_wiki_merge
+    wiki_concept_id: null
+    wiki_source_ids:
+      - src-3blue1brown-eigenvalues-2016
+      - src-unl-eigenvalues-interactive-textbook
+      - src-tudelft-eigenvalues-course
+      - src-gourion-linear-algebra-animations
+    resources:
+      - id: 3blue1brown-eigenvalues-2016
+        title: "Eigenvectors and Eigenvalues"
+        creator: "Grant Sanderson / 3Blue1Brown"
+        format: animated-visual-lesson
+        url: "https://www.3blue1brown.com/lessons/eigenvalues/"
+        status: selected
+        pedagogical_role: "Build geometric intuition for invariant directions, signed scaling and diagonalization."
+        intended_use: "Primary intuition reference and model for the visual opening of the sheet."
+        caveat: "Complement with multiplicities, defective matrices and complex eigenvalues; do not copy animations or text."
+      - id: unl-eigenvalues-interactive-textbook
+        title: "Eigenvalues and Eigenvectors"
+        creator: "University of Nebraska–Lincoln"
+        format: interactive-course-text
+        url: "https://mathbooks.unl.edu/LinearAlgebra/Section-Describing-Eigenvalues-and-Eigenvectors.html"
+        status: selected
+        pedagogical_role: "Connect matrix-action animations to the formal definition through guided exploration."
+        intended_use: "Inspiration for prediction prompts and short original exercises."
+        caveat: "Introductory scope; check embedded applet availability and reuse terms."
+      - id: tudelft-eigenvalues-course
+        title: "Eigenvalues and Eigenvectors"
+        creator: "TU Delft OpenCourseWare"
+        format: university-course-module
+        url: "https://ocw.tudelft.nl/courses/linear-algebra-1/subjects/eigenvalues-and-eigenvectors/"
+        status: selected
+        pedagogical_role: "Cover eigenspaces, algebraic/geometric multiplicity, diagonalization and complex eigenvalues."
+        intended_use: "Structure the formal coverage and identify prerequisite exercises."
+        caveat: "Full course module, not a compact revision sheet."
+      - id: gourion-linear-algebra-animations
+        title: "Interactive Linear Algebra Animations"
+        creator: "Andréa Gourion"
+        format: interactive-visualization-collection
+        url: "https://andreagourion.com/animations"
+        status: selected
+        pedagogical_role: "Provide manipulable eigendirection and eigenbasis visualizations shared with the SVD topic."
+        intended_use: "Cross-topic inspiration for a consistent visual language."
+        caveat: "Non-commercial use only is stated; link to the original and do not adapt assets without permission."
+    format_gaps:
+      flashcards: "No dedicated eigenvalue flashcard deck selected; create original cards after mathematical validation."
+  svd:
+    status: awaiting_wiki_merge
+    wiki_concept_id: null
+    wiki_source_ids:
+      - src-illinois-interactive-svd
+      - src-tudelft-svd-notes
+      - src-eecs245-svd-course-notes
+      - src-gourion-linear-algebra-animations
+    resources:
+      - id: illinois-interactive-svd
+        title: "Interactive Educational Modules: Singular Value Decomposition"
+        creator: "University of Illinois"
+        format: interactive-visualization
+        url: "https://heath.cs.illinois.edu/iem/least_squares/svd/"
+        status: selected
+        pedagogical_role: "Make the unit-circle-to-ellipse mapping and left/right singular vectors manipulable."
+        intended_use: "Primary model for an interactive geometric explanation."
+        caveat: "2D visualization; complement with rectangular and rank-deficient cases."
+      - id: tudelft-svd-notes
+        title: "Singular Value Decomposition"
+        creator: "TU Delft Interactive Textbooks"
+        format: university-course-notes
+        url: "https://interactivetextbooks.tudelft.nl/linear-algebra/Chapter8/SingularValueDecomp.html"
+        status: selected
+        pedagogical_role: "Connect the general definition, dimensions, construction, worked example and geometry."
+        intended_use: "Main written-course progression and notation reference."
+        caveat: "The AᵀA construction is conceptual; do not present it as a universally preferred numerical algorithm."
+      - id: eecs245-svd-course-notes
+        title: "Computing and Visualizing the SVD"
+        creator: "EECS 245 course team"
+        format: university-course-notes
+        url: "https://notes.eecs245.org/singular-value-decomposition/computing-svd/"
+        status: selected
+        pedagogical_role: "Explain the orthogonal-transform / stretch / orthogonal-transform sequence with a worked example."
+        intended_use: "Compact bridge between algebraic factors and geometric action."
+        caveat: "Qualify rotation to include reflections; worked example is mainly 2D."
+      - id: gourion-linear-algebra-animations
+        title: "Interactive Linear Algebra Animations"
+        creator: "Andréa Gourion"
+        format: interactive-visualization-collection
+        url: "https://andreagourion.com/animations"
+        status: selected
+        pedagogical_role: "Connect SVD geometry to eigendirections, symmetric matrices and rank-k approximation."
+        intended_use: "Cross-topic inspiration shared with the eigenvalue topic."
+        caveat: "Non-commercial use only is stated; do not adapt assets without permission."
+    format_gaps:
+      flashcards: "No dedicated SVD flashcard deck selected; create original cards after mathematical validation."
+      cheat_sheet: "No standalone SVD cheat sheet selected as a primary teaching resource; build the revision summary from the validated synthesis."
+  pca:
+    status: ingested
     wiki_concept_id: principal-component-analysis
     wiki_source_ids:
       - src-setosa-pca-explained-visually
