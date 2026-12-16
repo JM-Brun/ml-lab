@@ -268,4 +268,4 @@ La matrice de données centrées est de rang un ; sa covariance possède donc un
 
 ---
 
-[Fiches visuelles](../../../../topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd) · [Fiche ACP](../../representation/pca-cheat-sheet.qmd)
+[Fiche vecteurs/matrices](vectors-matrices-cheat-sheet.qmd) · [Valeurs propres](eigenvalues-eigenvectors-cheat-sheet.qmd) · [SVD](svd-cheat-sheet.qmd) · [ACP](../../representation/pca-cheat-sheet.qmd)
