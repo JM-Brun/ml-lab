@@ -40,7 +40,7 @@ La SVD tronquée fournit la meilleure approximation de rang au plus k en normes 
 
 <details><summary><strong>7 · Pourquoi éviter de calculer la SVD via AᵀA ?</strong></summary>
 
-Former $A^TA$ élève au carré le conditionnement et peut dégrader la précision numérique.
+Si $A$ est de rang colonne plein, former $A^TA$ élève au carré le conditionnement en norme 2 : $\kappa_2(A^TA)=\kappa_2(A)^2$. Si $A$ est de rang déficient, $A^TA$ reste singulière. Pour les matrices complexes, on utilise $A^*A$ (transposée conjuguée).
 </details>
 
 <details><summary><strong>8 · Quel est le lien avec l'ACP ?</strong></summary>
