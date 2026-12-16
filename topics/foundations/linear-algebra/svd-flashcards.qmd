@@ -19,17 +19,17 @@ Right singular vectors (columns of V) live in the input space; left singular vec
 
 <details><summary><strong>3 · What equation links singular vectors and singular values?</strong></summary>
 
-\(Av_i=\sigma_i u_i\), with \(\sigma_i\ge0\).
+$Av_i=\sigma_i u_i$, with $\sigma_i\ge0$.
 </details>
 
 <details><summary><strong>4 · What is the relation to eigenvalues?</strong></summary>
 
-\(A^TA v_i=\sigma_i^2v_i\) and \(AA^Tu_i=\sigma_i^2u_i\).
+$A^TA v_i=\sigma_i^2v_i$ and $AA^Tu_i=\sigma_i^2u_i$.
 </details>
 
 <details><summary><strong>5 · Thin/economy vs rank-compact SVD?</strong></summary>
 
-Thin/economy keeps \(q=\min(m,n)\) singular triplets; rank-compact keeps only the \(r\) nonzero triplets for exact rank r. Truncated SVD keeps a chosen leading k subset.
+Thin/economy keeps $q=\min(m,n)$ singular triplets; rank-compact keeps only the $r$ nonzero triplets for exact rank r. Truncated SVD keeps a chosen leading k subset.
 </details>
 
 <details><summary><strong>6 · What does Eckart–Young–Mirsky guarantee?</strong></summary>
@@ -39,12 +39,48 @@ The truncated SVD is a best rank-at-most-k approximation in spectral and Frobeni
 
 <details><summary><strong>7 · Why avoid computing SVD through AᵀA?</strong></summary>
 
-Forming \(A^TA\) squares the condition number and can worsen numerical accuracy.
+Forming $A^TA$ squares the condition number and can worsen numerical accuracy.
 </details>
 
 <details><summary><strong>8 · What is the PCA connection?</strong></summary>
 
-For centred observations-by-features data, right singular vectors are principal directions; covariance eigenvalues equal \(\sigma_i^2/(n-1)\).
+For centred observations-by-features data, right singular vectors are principal directions; covariance eigenvalues equal $\sigma_i^2/(n-1)$.
+</details>
+
+
+<details><summary><strong>9 · How many singular values does an m × n matrix have in its economy SVD?</strong></summary>
+
+There are $q=\min(m,n)$ singular values, including zeros when the matrix is rank-deficient.
+</details>
+
+<details><summary><strong>10 · What does the rank equal in an exact SVD?</strong></summary>
+
+The number of strictly positive singular values (equivalently, the number of nonzero singular triplets).
+</details>
+
+<details><summary><strong>11 · What happens to the null space in the SVD?</strong></summary>
+
+In a full SVD, right singular vectors associated with zero singular values span $\ker(A)$. An economy SVD of a wide matrix may omit some of these null-space directions.
+</details>
+
+<details><summary><strong>12 · What is the spectral norm of A?</strong></summary>
+
+The largest singular value: $\|A\|_2=\sigma_1$.
+</details>
+
+<details><summary><strong>13 · What is the Frobenius norm in terms of singular values?</strong></summary>
+
+$\|A\|_F^2=\sum_i\sigma_i^2$, the total squared singular-value energy.
+</details>
+
+<details><summary><strong>14 · Why are singular vectors not always uniquely determined?</strong></summary>
+
+Signs can flip, and rotations are possible within singular subspaces associated with repeated singular values; the represented subspace is the meaningful object.
+</details>
+
+<details><summary><strong>15 · What changes for a complex-valued matrix?</strong></summary>
+
+The SVD uses unitary factors and conjugate transpose: $A=U\Sigma V^*$, not ordinary transpose.
 </details>
 
 [Visual cheat sheet](svd-cheat-sheet.qmd) · [Full explanation](svd.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/svd-flashcards.qmd)

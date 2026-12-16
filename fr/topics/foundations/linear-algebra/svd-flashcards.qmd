@@ -20,17 +20,17 @@ Les vecteurs droits (colonnes de V) appartiennent à l'espace d'entrée ; les ve
 
 <details><summary><strong>3 · Quelle relation relie vecteurs et valeurs singulières ?</strong></summary>
 
-\(Av_i=\sigma_i u_i\), avec \(\sigma_i\ge0\).
+$Av_i=\sigma_i u_i$, avec $\sigma_i\ge0$.
 </details>
 
 <details><summary><strong>4 · Quel lien avec les valeurs propres ?</strong></summary>
 
-\(A^TA v_i=\sigma_i^2v_i\) et \(AA^Tu_i=\sigma_i^2u_i\).
+$A^TA v_i=\sigma_i^2v_i$ et $AA^Tu_i=\sigma_i^2u_i$.
 </details>
 
 <details><summary><strong>5 · SVD économique ou compacte en rang ?</strong></summary>
 
-La forme économique conserve \(q=\min(m,n)\) triplets singuliers ; la forme compacte en rang ne garde que les \(r\) triplets non nuls si le rang exact vaut r. La SVD tronquée conserve un nombre choisi k de termes dominants.
+La forme économique conserve $q=\min(m,n)$ triplets singuliers ; la forme compacte en rang ne garde que les $r$ triplets non nuls si le rang exact vaut r. La SVD tronquée conserve un nombre choisi k de termes dominants.
 </details>
 
 <details><summary><strong>6 · Que garantit Eckart–Young–Mirsky ?</strong></summary>
@@ -40,12 +40,48 @@ La SVD tronquée fournit la meilleure approximation de rang au plus k en normes 
 
 <details><summary><strong>7 · Pourquoi éviter de calculer la SVD via AᵀA ?</strong></summary>
 
-Former \(A^TA\) élève au carré le conditionnement et peut dégrader la précision numérique.
+Former $A^TA$ élève au carré le conditionnement et peut dégrader la précision numérique.
 </details>
 
 <details><summary><strong>8 · Quel est le lien avec l'ACP ?</strong></summary>
 
-Pour des données centrées avec observations en lignes, les vecteurs singuliers droits sont les directions principales ; les valeurs propres de covariance valent \(\sigma_i^2/(n-1)\).
+Pour des données centrées avec observations en lignes, les vecteurs singuliers droits sont les directions principales ; les valeurs propres de covariance valent $\sigma_i^2/(n-1)$.
+</details>
+
+
+<details><summary><strong>9 · Combien de valeurs singulières possède la SVD économique d'une matrice m × n ?</strong></summary>
+
+Elle en possède $q=\min(m,n)$, y compris les valeurs nulles lorsque la matrice est de rang déficient.
+</details>
+
+<details><summary><strong>10 · À quoi le rang est-il égal dans une SVD exacte ?</strong></summary>
+
+Au nombre de valeurs singulières strictement positives (ou de triplets singuliers non nuls).
+</details>
+
+<details><summary><strong>11 · Que devient le noyau dans la SVD ?</strong></summary>
+
+Dans une SVD complète, les vecteurs singuliers droits associés aux valeurs singulières nulles engendrent $\ker(A)$. Une SVD économique d'une matrice large peut omettre certaines de ces directions du noyau.
+</details>
+
+<details><summary><strong>12 · Quelle est la norme spectrale de A ?</strong></summary>
+
+La plus grande valeur singulière : $\|A\|_2=\sigma_1$.
+</details>
+
+<details><summary><strong>13 · Quelle est la norme de Frobenius en fonction des valeurs singulières ?</strong></summary>
+
+$\|A\|_F^2=\sum_i\sigma_i^2$, l'énergie totale portée par les valeurs singulières au carré.
+</details>
+
+<details><summary><strong>14 · Pourquoi les vecteurs singuliers ne sont-ils pas toujours uniques ?</strong></summary>
+
+Le signe peut changer et des rotations sont possibles dans les sous-espaces associés à des valeurs singulières répétées ; le sous-espace représenté est l'objet pertinent.
+</details>
+
+<details><summary><strong>15 · Qu'est-ce qui change pour une matrice à coefficients complexes ?</strong></summary>
+
+La SVD utilise des facteurs unitaires et la transposée conjuguée : $A=U\Sigma V^*$, et non la simple transposée.
 </details>
 
 [Fiche visuelle](svd-cheat-sheet.qmd) · [Explication complète](svd.qmd) · [English](../../../../topics/foundations/linear-algebra/svd-flashcards.qmd)

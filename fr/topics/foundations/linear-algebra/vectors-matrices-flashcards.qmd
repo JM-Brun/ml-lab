@@ -10,12 +10,12 @@ lang: fr
 
 <details><summary><strong>1 · Que représente une matrice m × n ?</strong></summary>
 
-Une application linéaire de \(\mathbb R^n\) vers \(\mathbb R^m\), une fois les bases choisies.
+Une application linéaire de $\mathbb R^n$ vers $\mathbb R^m$, une fois les bases choisies.
 </details>
 
 <details><summary><strong>2 · Que représentent les colonnes de A ?</strong></summary>
 
-Les images des vecteurs de la base d'entrée. Ainsi, \(Ax\) est la combinaison linéaire des colonnes pondérée par les coordonnées de \(x\).
+Les images des vecteurs de la base d'entrée. Ainsi, $Ax$ est la combinaison linéaire des colonnes pondérée par les coordonnées de $x$.
 </details>
 
 <details><summary><strong>3 · Quelle différence entre un vecteur et ses coordonnées ?</strong></summary>
@@ -25,12 +25,12 @@ Un vecteur est un élément abstrait d'un espace vectoriel ; son tuple de coordo
 
 <details><summary><strong>4 · Que contient le noyau ?</strong></summary>
 
-Tous les vecteurs \(x\) tels que \(Ax=0\). Il décrit les directions annulées par l'application.
+Tous les vecteurs $x$ tels que $Ax=0$. Il décrit les directions annulées par l'application.
 </details>
 
 <details><summary><strong>5 · Énoncer le théorème du rang pour A à n colonnes.</strong></summary>
 
-\(\operatorname{rang}(A)+\dim\ker(A)=n\).
+$\operatorname{rang}(A)+\dim\ker(A)=n$.
 </details>
 
 <details><summary><strong>6 · Pourquoi lit-on BA comme « A puis B » ?</strong></summary>
@@ -40,12 +40,48 @@ Le produit matriciel représente une composition ; l'application la plus à droi
 
 <details><summary><strong>7 · Que conserve une matrice orthogonale ?</strong></summary>
 
-Les produits scalaires, les longueurs euclidiennes et les angles, car \(Q^TQ=I\).
+Les produits scalaires, les longueurs euclidiennes et les angles, car $Q^TQ=I$.
 </details>
 
 <details><summary><strong>8 · Quand Ax + b est-elle linéaire ?</strong></summary>
 
-Seulement si \(b=0\). Un biais non nul donne une application affine.
+Seulement si $b=0$. Un biais non nul donne une application affine.
+</details>
+
+
+<details><summary><strong>9 · Qu'est-ce que l'image (espace colonne) de A ?</strong></summary>
+
+L'ensemble des sorties atteignables, $\operatorname{Im}(A)=\{Ax:x\in\mathbb R^n\}$. Sa dimension est le rang.
+</details>
+
+<details><summary><strong>10 · Que signifie l'indépendance linéaire des colonnes ?</strong></summary>
+
+Aucune colonne n'est combinaison linéaire des autres ; de façon équivalente, $\ker(A)=\{0\}$ et l'application est injective.
+</details>
+
+<details><summary><strong>11 · Quand une matrice carrée est-elle inversible ?</strong></summary>
+
+Exactement lorsque son noyau est réduit à zéro, son rang est maximal, ses colonnes sont indépendantes et son déterminant est non nul.
+</details>
+
+<details><summary><strong>12 · Qu'est-ce que le rang d'une matrice ?</strong></summary>
+
+La dimension de son image : le nombre de directions de sortie indépendantes, pas nécessairement le nombre d'entrées non nulles.
+</details>
+
+<details><summary><strong>13 · Pourquoi les coordonnées dépendent-elles d'une base ?</strong></summary>
+
+Le vecteur abstrait ne change pas, mais son tuple de coordonnées dépend de la base ; une matrice de changement de base convertit les représentations.
+</details>
+
+<details><summary><strong>14 · Quelle différence entre application linéaire et affine ?</strong></summary>
+
+Une application linéaire conserve l'origine et vérifie additivité et homogénéité. Une application affine s'écrit $f(x)=Ax+b$ et peut translater l'origine.
+</details>
+
+<details><summary><strong>15 · Que signifie un déterminant nul ?</strong></summary>
+
+Pour une matrice carrée, au moins une direction est annulée : l'application n'est ni injective ni surjective et n'admet pas d'inverse.
 </details>
 
 [Fiche visuelle](vectors-matrices-cheat-sheet.qmd) · [Explication complète](vectors-matrices.qmd) · [English](../../../../topics/foundations/linear-algebra/vectors-matrices-flashcards.qmd)

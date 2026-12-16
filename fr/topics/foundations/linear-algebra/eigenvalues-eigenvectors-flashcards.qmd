@@ -10,17 +10,17 @@ lang: fr
 
 <details><summary><strong>1 · Quand v est-il un vecteur propre de A ?</strong></summary>
 
-Il est non nul et vérifie \(Av=\lambda v\) pour un scalaire \(\lambda\). La droite qu'il engendre est invariante par A.
+Il est non nul et vérifie $Av=\lambda v$ pour un scalaire $\lambda$. La droite qu'il engendre est invariante par A.
 </details>
 
 <details><summary><strong>2 · Pourquoi apparaît det(A − λI) = 0 ?</strong></summary>
 
-Le système \((A-\lambda I)v=0\) possède une solution non nulle exactement lorsque cette matrice est singulière.
+Le système $(A-\lambda I)v=0$ possède une solution non nulle exactement lorsque cette matrice est singulière.
 </details>
 
 <details><summary><strong>3 · Qu'est-ce qu'un sous-espace propre ?</strong></summary>
 
-\(E_\lambda=\ker(A-\lambda I)\), qui contient zéro et tous les vecteurs propres associés à \(\lambda\).
+$E_\lambda=\ker(A-\lambda I)$, qui contient zéro et tous les vecteurs propres associés à $\lambda$.
 </details>
 
 <details><summary><strong>4 · Multiplicités algébrique et géométrique ?</strong></summary>
@@ -35,17 +35,53 @@ Une base de vecteurs propres sur le corps considéré. Une valeur propre répét
 
 <details><summary><strong>6 · Que garantit le théorème spectral ?</strong></summary>
 
-Une matrice réelle symétrique possède des valeurs propres réelles et une base propre orthonormée : \(A=Q\Lambda Q^T\).
+Une matrice réelle symétrique possède des valeurs propres réelles et une base propre orthonormée : $A=Q\Lambda Q^T$.
 </details>
 
 <details><summary><strong>7 · Pourquoi les valeurs propres d'une covariance sont-elles positives ou nulles ?</strong></summary>
 
-Une covariance est semi-définie positive : \(x^TSx\ge0\) pour tout x.
+Une covariance est semi-définie positive : $x^TSx\ge0$ pour tout x.
 </details>
 
 <details><summary><strong>8 · Que dit une valeur propre sur l'utilité prédictive ?</strong></summary>
 
 Rien à elle seule. Elle mesure une dilatation (ou une variance pour une covariance), pas la pertinence prédictive.
+</details>
+
+
+<details><summary><strong>9 · Pourquoi un vecteur propre doit-il être non nul ?</strong></summary>
+
+Le vecteur nul vérifie $Av=\lambda v$ pour tout scalaire ; il ne renseigne donc sur aucune direction invariante.
+</details>
+
+<details><summary><strong>10 · Quelles sont les bornes de la multiplicité géométrique ?</strong></summary>
+
+Pour une valeur propre, $1\leq \dim E_\lambda\leq$ sa multiplicité algébrique.
+</details>
+
+<details><summary><strong>11 · Une matrice réelle peut-elle avoir des valeurs propres complexes ?</strong></summary>
+
+Oui. Les valeurs propres non réelles d'une matrice réelle apparaissent par paires conjuguées ; l'existence de vecteurs propres réels n'est pas garantie.
+</details>
+
+<details><summary><strong>12 · Quel effet produit une valeur propre réelle négative ?</strong></summary>
+
+Dans la direction propre correspondante, elle inverse le sens et multiplie la norme par $|\lambda|$.
+</details>
+
+<details><summary><strong>13 · Que signifie une valeur propre nulle pour une matrice carrée ?</strong></summary>
+
+La matrice est singulière : son noyau n'est pas réduit à zéro et elle n'est pas inversible.
+</details>
+
+<details><summary><strong>14 · Pourquoi les vecteurs propres peuvent-ils être instables près de valeurs propres répétées ?</strong></summary>
+
+Lorsque des valeurs propres sont proches, de petites perturbations peuvent fortement faire tourner les vecteurs propres individuels ; le sous-espace invariant peut être plus stable.
+</details>
+
+<details><summary><strong>15 · Quelle est la limite essentielle de la diagonalisation ?</strong></summary>
+
+Toute matrice n'est pas diagonalisable sur le corps choisi ; même si elle l'est, une base propre mal conditionnée peut rendre les calculs numériquement sensibles.
 </details>
 
 [Fiche visuelle](eigenvalues-eigenvectors-cheat-sheet.qmd) · [Explication complète](eigenvalues-eigenvectors.qmd) · [English](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors-flashcards.qmd)
