@@ -12,6 +12,8 @@ lang: fr
 **Modèle mental :** la SVD décompose une application en changement orthogonal de coordonnées à l'entrée, dilatations non négatives selon des axes, puis changement orthogonal à la sortie.
 :::
 
+![La SVD sépare les coordonnées d'entrée, les dilatations axiales et les coordonnées de sortie.](../../../../assets/diagrams/svd-geometry-accurate.svg){width=100%}
+
 ## La géométrie en trois étapes
 
 ```{mermaid}
@@ -90,4 +92,32 @@ Cette identité explique la théorie ; former explicitement \(A^TA\) n'est gén�
 4. La SVD économique supprime-t-elle nécessairement des valeurs singulières non nulles ? **Non.**
 5. Qu'optimise la SVD tronquée ? **La meilleure approximation de rang au plus k en normes spectrale et de Frobenius.**
 
-[Explication complète](svd.qmd) · [Flashcards](svd-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/svd-cheat-sheet.qmd)
+## Références mathématiques
+
+- Gene H. Golub et Charles F. Van Loan, *[Matrix Computations](https://www.press.jhu.edu/books/title/10678/matrix-computations)*, 4e éd., chapitres 2 et 8 : transformations orthogonales, SVD et calcul numérique.
+- Carl Eckart et Gale Young (1936), [The Approximation of One Matrix by Another of Lower Rank](https://doi.org/10.1007/BF02288367), *Psychometrika* 1(3), 211–218 : résultat fondateur sur l'approximation de bas rang, à la base du théorème d'Eckart–Young.
+
+[Explication complète](svd.qmd) · [Flashcards](svd-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/svd-cheat-sheet.qmd)## Exemple calculé : lire les facteurs, puis les multiplier
+
+Considérons
+\[
+A=\begin{bmatrix}0&2\\1&0\end{bmatrix}
+=
+\underbrace{\begin{bmatrix}1&0\\0&1\end{bmatrix}}_{U}
+\underbrace{\begin{bmatrix}2&0\\0&1\end{bmatrix}}_{\Sigma}
+\underbrace{\begin{bmatrix}0&1\\1&0\end{bmatrix}}_{V^T}.
+\]
+Les matrices \(U\) et \(V\) sont orthogonales ; les valeurs singulières sont \(\sigma_1=2\) et \(\sigma_2=1\). Les vecteurs singuliers droits sont \(v_1=e_2\), \(v_2=e_1\), et les vecteurs singuliers gauches correspondants sont \(u_1=e_1\), \(u_2=e_2\). Vérifions les relations :
+\[
+Av_1=Ae_2=\begin{bmatrix}2\\0\end{bmatrix}=2u_1,
+\qquad
+Av_2=Ae_1=\begin{bmatrix}0\\1\end{bmatrix}=u_2.
+\]
+L'application échange donc d'abord les axes d'entrée, dilate d'un facteur 2 la première coordonnée obtenue et laisse la seconde inchangée. La plus grande valeur singulière est le facteur maximal de dilatation.
+
+## Références mathématiques
+
+- Gene H. Golub et Charles F. Van Loan, *[Matrix Computations](https://www.press.jhu.edu/books/title/10678/matrix-computations)*, 4e éd., chapitres 2 et 8 : transformations orthogonales, SVD et calcul numérique.
+- Carl Eckart et Gale Young (1936), [The Approximation of One Matrix by Another of Lower Rank](https://doi.org/10.1007/BF02288367), *Psychometrika* 1(3), 211–218 : résultat fondateur sur l'approximation de bas rang, à la base du théorème d'Eckart–Young.
+
+
