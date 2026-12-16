@@ -1,0 +1,112 @@
+---
+title: "Analyse en composantes principales (ACP)"
+subtitle: "Des directions orthogonales qui préservent la variance"
+lang: fr
+---
+
+::: {.callout-warning}
+**Statut : brouillon pédagogique.** Les cinq ressources pédagogiques ont été ingérées dans Wiki Knowledge via la PR #780. La revue mathématique et la comparaison avec le concept canonique restent à effectuer.
+:::
+
+## 1. Le problème
+
+L'ACP construit une représentation linéaire de dimension réduite qui préserve autant que possible la variance totale sous projection orthogonale.
+
+Soit $X\in\mathbb R^{n\times p}$ une matrice de $n$ observations et $p$ variables (observations en lignes). On centre chaque variable :
+$$
+X_c=X-\mathbf 1\mu^T.
+$$
+L'ACP est sensible à l'échelle des variables. Les standardiser à variance unitaire est un choix de modélisation, pas une obligation universelle.
+
+## 2. Première composante principale
+
+Pour une direction unitaire $w\in\mathbb R^p$, les scores projetés sont $z=X_cw$. Leur variance empirique vaut
+$$
+\operatorname{Var}(X_cw)=\frac{1}{n-1}w^TX_c^TX_cw.
+$$
+En posant $S=X_c^TX_c/(n-1)$, la première direction résout
+$$
+\max_{\|w\|_2=1} w^TSw.
+$$
+Le quotient de Rayleigh montre qu'un maximiseur est un vecteur propre associé à la plus grande valeur propre. Les composantes suivantes sont des vecteurs propres orthogonaux, classés par valeurs propres décroissantes.
+
+## 3. Projection et reconstruction
+
+Soit $W_k=[w_1,\ldots,w_k]$ la matrice des $k$ premières directions. Les scores sont
+$$
+Z=X_cW_k.
+$$
+La reconstruction de rang $k$ est
+$$
+\widehat X_c=ZW_k^T=X_cW_kW_k^T.
+$$
+L'ACP minimise également l'erreur quadratique totale de reconstruction parmi les sous-espaces linéaires de dimension $k$. Cela ne garantit pas de bonnes performances prédictives en aval.
+
+## 4. Formulation par SVD
+
+Si $X_c=U\Sigma V^T$, les colonnes de $V$ sont les directions principales et les valeurs propres de covariance sont
+$$
+\lambda_i=\frac{\sigma_i^2}{n-1}.
+$$
+Calculer directement la SVD évite de former explicitement la covariance et est souvent préférable numériquement pour des données denses. Le choix dépend de la taille, de la parcimonie et de la précision recherchée.
+
+## 5. Variance expliquée
+
+Le ratio de variance expliquée est
+$$
+\operatorname{EVR}_i=\frac{\lambda_i}{\sum_j\lambda_j}.
+$$
+Le ratio cumulé des $k$ premières composantes est $\sum_{i=1}^k\operatorname{EVR}_i$. Un seuil de conservation est une convention, pas une loi universelle.
+
+## 6. Hypothèses et limites
+
+- L'ACP est linéaire ; elle peut mal représenter des variétés non linéaires.
+- Elle maximise la variance sans utiliser de variable cible.
+- Une grande variance peut refléter l'échelle, le bruit ou des valeurs aberrantes.
+- Le centrage est essentiel à l'interprétation par covariance.
+- La mise à l'échelle modifie la structure de covariance et les composantes.
+- Les composantes peuvent être instables lorsque des valeurs propres sont proches.
+- Le signe des vecteurs propres est arbitraire : $w$ et $-w$ décrivent le même axe.
+- Scores, loadings et directions principales sont liés mais non interchangeables.
+
+## 7. Démarche fiable
+
+1. Examiner unités, valeurs manquantes et valeurs aberrantes.
+2. Choisir centrage et mise à l'échelle selon le sens des mesures.
+3. En évaluation prédictive, ajuster l'ACP sur les seules données d'entraînement.
+4. Examiner scree plot et variance expliquée cumulée.
+5. Interpréter loadings et scores, pas seulement le pourcentage conservé.
+6. Évaluer séparément stabilité et performance prédictive.
+7. Revenir aux unités initiales pour interpréter les reconstructions.
+
+## 8. Erreurs fréquentes
+
+- Oublier de centrer les données.
+- Standardiser automatiquement sans examiner les unités.
+- Ajuster l'ACP avant la séparation entraînement/test.
+- Interpréter la variance expliquée comme une importance prédictive.
+- Donner un sens au signe d'une composante.
+- Confondre scores, loadings et vecteurs principaux.
+
+## Fiche de révision
+
+| Question | Réponse courte |
+|---|---|
+| Objectif de l'ACP ? | Maximiser la variance capturée par un sous-espace orthogonal |
+| Première composante ? | Vecteur propre dominant de la covariance |
+| Scores ? | $Z=X_cW_k$ |
+| Reconstruction ? | $\widehat X_c=X_cW_kW_k^T$ |
+| Lien SVD ? | Les vecteurs droits de $X_c$ sont les directions principales |
+| Variance expliquée ? | $\lambda_i/\sum_j\lambda_j$ |
+| Variance élevée = pertinence prédictive ? | Non |
+| Ajuster avant le découpage train/test ? | Non, ajuster sur l'entraînement uniquement |
+
+## Inspirations pédagogiques
+
+- [Setosa — PCA, Explained Visually](https://setosa.io/ev/principal-component-analysis/) : intuition géométrique interactive.
+- [StatQuest — PCA, Step-by-Step](https://www.youtube.com/watch?v=FgakZw6K1QQ) : exemple progressif.
+- [University of Toronto — CSC311 PCA](https://www.teach.cs.toronto.edu/~csc311notes/dimensionality_reduction/pca.html) : projection et reconstruction.
+- [Jonathon Shlens — A Tutorial on PCA](https://arxiv.org/abs/1404.1100) : articulation covariance/SVD.
+- [Purdue — A Cheat Sheet for Statistical Consultants](https://www.stat.purdue.edu/~chong/stat582/pdfs/cheat.pdf) : référence compacte.
+
+[English version](../../topics/representation/pca.qmd)
