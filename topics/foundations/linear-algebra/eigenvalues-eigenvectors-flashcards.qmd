@@ -1,0 +1,50 @@
+---
+title: "Eigenvalues & eigenvectors — flashcards"
+subtitle: "Active recall on invariant directions, multiplicity and symmetry"
+---
+
+::: {.callout-warning}
+**Status: pedagogical draft.** Source review is tracked in Wiki Knowledge PR #788.
+:::
+
+<details><summary><strong>1 · What makes v an eigenvector of A?</strong></summary>
+
+It is nonzero and \(Av=\lambda v\) for some scalar \(\lambda\). Its span is invariant under A.
+</details>
+
+<details><summary><strong>2 · Why does det(A − λI) = 0 appear?</strong></summary>
+
+A nonzero solution of \((A-\lambda I)v=0\) exists exactly when that matrix is singular.
+</details>
+
+<details><summary><strong>3 · What is an eigenspace?</strong></summary>
+
+\(E_\lambda=\ker(A-\lambda I)\), including zero and all eigenvectors associated with \(\lambda\).
+</details>
+
+<details><summary><strong>4 · Algebraic vs geometric multiplicity?</strong></summary>
+
+Algebraic multiplicity is the root multiplicity in the characteristic polynomial; geometric multiplicity is the dimension of the eigenspace.
+</details>
+
+<details><summary><strong>5 · What does diagonalizability require?</strong></summary>
+
+A basis of eigenvectors over the field under consideration. Repeated eigenvalues do not automatically prevent it.
+</details>
+
+<details><summary><strong>6 · What does the spectral theorem guarantee?</strong></summary>
+
+A real symmetric matrix has real eigenvalues and an orthonormal eigenbasis: \(A=Q\Lambda Q^T\).
+</details>
+
+<details><summary><strong>7 · Why are covariance eigenvalues nonnegative?</strong></summary>
+
+A covariance matrix is positive semidefinite: \(x^TSx\ge0\) for every x.
+</details>
+
+<details><summary><strong>8 · What does an eigenvalue say about predictive usefulness?</strong></summary>
+
+Nothing by itself. It measures scaling (or variance for covariance matrices), not predictive relevance.
+</details>
+
+[Visual cheat sheet](eigenvalues-eigenvectors-cheat-sheet.qmd) · [Full explanation](eigenvalues-eigenvectors.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors-flashcards.qmd)
