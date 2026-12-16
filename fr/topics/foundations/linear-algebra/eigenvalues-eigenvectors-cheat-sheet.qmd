@@ -115,4 +115,6 @@ Les deux droites invariantes sont perpendiculaires. La première est dilatée d'
 - Gene H. Golub et Charles F. Van Loan, *[Matrix Computations](https://www.press.jhu.edu/books/title/10678/matrix-computations)*, 4e éd., chapitre 8 : problèmes propres symétriques et algorithmes numériques.
 
 **Comparer les notions :** [Valeurs propres vs valeurs singulières et rang exact vs numérique](linear-algebra-comparisons.qmd)
-\n\n[Exercices appliqués](${link})
+
+
+[Exercices appliqués](${link})
