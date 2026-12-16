@@ -122,4 +122,4 @@ Private Wiki Knowledge source IDs (pending PR #788): `src-illinois-interactive-s
 - [LAPACK Users' Guide](https://www.netlib.org/lapack/lug/): numerical linear algebra routines.
 
 
-[Français — version traduite](../../../../fr/topics/foundations/linear-algebra/svd.qmd)
+[Français — version traduite](../../../fr/topics/foundations/linear-algebra/svd.qmd)
