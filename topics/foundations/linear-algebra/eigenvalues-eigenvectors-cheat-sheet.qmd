@@ -115,4 +115,4 @@ The two invariant lines are perpendicular. The first is stretched by 3; the seco
 **Compare the concepts:** [Eigenvalues vs singular values and exact vs numerical rank](linear-algebra-comparisons.qmd)
 
 
-[Applied exercises](${link})
+[Applied exercises](applied-exercises.qmd)
