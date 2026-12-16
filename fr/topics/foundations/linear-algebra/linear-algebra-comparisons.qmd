@@ -32,6 +32,23 @@ L'ACP peut donc être calculée par la SVD des données centrées ou par la déc
 
 **Choix déterminants :** le centrage fait partie de l'ACP usuelle fondée sur la covariance ; réduire chaque variable change la métrique et donc le résultat. La SVD, à elle seule, ne décide pas si les données doivent être centrées ou standardisées.
 
+```{mermaid}
+flowchart LR
+ X["Données centrées Xc"] --> D["SVD : Xc = UΣVᵀ"]
+ D --> V["Colonnes de V : axes de l’ACP"]
+ D --> S["Valeurs singulières σᵢ"]
+ S --> L["Valeurs propres de la covariance : σᵢ² / (n − 1)"]
+ C["Covariance : XcᵀXc / (n − 1)"] --> E["Vecteurs et valeurs propres"]
+ L --> E
+```
+
+```{mermaid}
+flowchart LR
+ A["Matrice A (m × n)"] --> G["A* A (n × n)"]
+ G --> L["Valeurs propres λᵢ ≥ 0"]
+ L --> R["Valeurs singulières σᵢ = √λᵢ"]
+```
+
 ## 2. Valeurs propres et valeurs singulières
 
 | | Valeurs propres \(\lambda_i\) | Valeurs singulières \(\sigma_i\) |
