@@ -12,7 +12,7 @@ lang: fr
 **Modèle mental :** un vecteur est un élément d'un espace vectoriel, souvent visualisé comme un déplacement ou une direction. Une matrice représente une application linéaire dans des bases choisies ; le produit matriciel compose des applications.
 :::
 
-![Une application linéaire transforme une grille carrée en grille de parallélogrammes.](../../../../assets/diagrams/linear-map-geometry-fr.svg){width=100%}
+![Une application linéaire transforme une grille carrée en grille de parallélogrammes.](../../../../assets/diagrams/linear-map-geometry-fr.svg){width=100% fig-alt="Une application linéaire transforme une grille carrée en grille de parallélogrammes."}
 
 ## Une application, trois lectures
 

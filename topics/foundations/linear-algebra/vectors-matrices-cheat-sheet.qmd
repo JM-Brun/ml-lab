@@ -11,7 +11,7 @@ subtitle: "Spaces, maps, dimensions and the geometry behind matrix algebra"
 **Mental model:** vectors are elements of vector spaces, often visualised as displacements or directions. A matrix represents a linear map in chosen bases; matrix multiplication composes maps.
 :::
 
-![A linear map transforms a square grid into a parallelogram grid.](../../../assets/diagrams/linear-map-geometry.svg){width=100%}
+![A linear map transforms a square grid into a parallelogram grid.](../../../assets/diagrams/linear-map-geometry.svg){width=100% fig-alt="A linear map transforms a square grid into a parallelogram grid."}
 
 ## One map, three views
 

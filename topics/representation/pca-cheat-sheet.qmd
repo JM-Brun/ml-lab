@@ -11,7 +11,7 @@ subtitle: "The geometry, objective, computation and interpretation on one page"
 **One-sentence model:** PCA finds orthogonal directions that capture the largest possible variance in centred data, then represents each observation by its coordinates along the selected directions.
 :::
 
-![The principal axes intersect at the centroid; PC1 follows maximum variance.](../../assets/diagrams/pca-axes-geometry.svg){width=100%}
+![The principal axes intersect at the centroid; PC1 follows maximum variance.](../../assets/diagrams/pca-axes-geometry.svg){width=100% fig-alt="The principal axes intersect at the centroid; PC1 follows maximum variance."}
 
 ## The pipeline
 
