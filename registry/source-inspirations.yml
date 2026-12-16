@@ -1,0 +1,118 @@
+version: 1
+policy:
+  purpose: "Public references to pedagogical resources used as inspiration; not a bibliography of scientific evidence."
+  ownership: "Source discovery, ingestion, evaluation and provenance notes live in the private JM-Brun/wiki-knowledge repository."
+  reuse: "References may inform pedagogy; do not copy text, figures, exercises, animations or code without checking their licences and permissions."
+  minimum_per_topic: "Select complementary resources where available; do not fill format categories artificially."
+  status_values: [candidate, selected, recheck, retired]
+  topic_status_values: [not_started, researching, awaiting_wiki_merge, ingested, recheck]
+
+topics:
+  vectors-matrices:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  eigenvalues-eigenvectors:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  svd:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  pca:
+    status: awaiting_wiki_merge
+    wiki_concept_id: principal-component-analysis
+    wiki_source_ids:
+      - src-setosa-pca-explained-visually
+      - src-statquest-pca-step-by-step
+      - src-toronto-csc311-pca-notes
+      - src-shlens-pca-tutorial-2014
+      - src-purdue-statistical-consultants-cheat-sheet
+    resources:
+      - id: setosa-pca-explained-visually
+        title: "Principal Component Analysis — Explained Visually"
+        creator: "Victor Powell; text by Lewis Lehe"
+        format: interactive-visualization
+        url: "https://setosa.io/ev/principal-component-analysis/"
+        status: selected
+        pedagogical_role: "Make the rotation of the coordinate system, principal directions and projection tangible through 2D and 3D interaction."
+        intended_use: "Inspiration for an interactive visual in which learners manipulate a point cloud and inspect projected points and residuals."
+        caveat: "Intuition resource; not a full mathematical derivation. Check reuse terms before adapting any asset."
+      - id: statquest-pca-step-by-step
+        title: "Principal Component Analysis (PCA), Step-by-Step"
+        creator: "Josh Starmer / StatQuest"
+        format: video
+        url: "https://www.youtube.com/watch?v=FgakZw6K1QQ"
+        status: selected
+        pedagogical_role: "Progressive worked example from 2D intuition to components, eigen/singular vectors and explained variance."
+        intended_use: "Model pacing and recommend as an optional companion resource."
+        caveat: "Clarify terminology for scores, loadings and component directions; variance is not predictive feature importance."
+      - id: toronto-csc311-pca-notes
+        title: "Principal Component Analysis — CSC311"
+        creator: "University of Toronto teaching team"
+        format: university-course-notes
+        url: "https://www.teach.cs.toronto.edu/~csc311notes/dimensionality_reduction/pca.html"
+        status: selected
+        pedagogical_role: "Connect subspace projection, reconstruction-error minimisation, variance maximisation, algorithm and evaluation."
+        intended_use: "Reference for the written lesson sequence, learning objectives and worked example."
+        caveat: "Check covariance and matrix-dimension conventions; do not reuse course figures or exercises without permission."
+      - id: purdue-statistical-consultants-cheat-sheet
+        title: "A Cheat Sheet for Statistical Consultants — PCA section 6.1"
+        creator: "Chong Gu / Purdue University"
+        format: compact-reference
+        url: "https://www.stat.purdue.edu/~chong/stat582/pdfs/cheat.pdf"
+        status: selected
+        pedagogical_role: "Compact reminder of covariance eigendecomposition, explained variability and scaling sensitivity."
+        intended_use: "Supplementary quick-reference inspiration, not a model for the full synthesis sheet."
+        caveat: "The PCA subsection is brief and embedded in a broader statistical reference; it is not a standalone PCA lesson."
+      - id: shlens-pca-tutorial-2014
+        title: "A Tutorial on Principal Component Analysis"
+        creator: "Jonathon Shlens"
+        format: mathematical-tutorial
+        url: "https://arxiv.org/abs/1404.1100"
+        status: selected
+        pedagogical_role: "Bridge an experimental motivation to change of basis, covariance, eigenvectors and SVD."
+        intended_use: "Reference for the mathematical narrative and PCA–SVD connection."
+        caveat: "Assumes working knowledge of linear algebra; complement with statistical references."
+    format_gaps:
+      flashcards: "No dedicated PCA flashcard deck selected after review; create original cards from the validated ML Lab synthesis."
+    not_selected:
+      - url: "https://www.studley.ai/study-sets/mathematics/principal-component-analysis/flashcards"
+        reason: "Deck title suggests PCA, but much of its content concerns SVD, matrix norms and matrix completion; too mixed for a PCA-specific recommendation."
+      - url: "https://getoncourse.ai/flashcards/cfa/quantitative-methods-level-ii/machine-learning/principal-components-analysis-and-clustering-algorithms/"
+        reason: "The visible cards include numerous unrelated questions; insufficient topical precision."
+
+  bias-variance:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  regularisation-l1-l2:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  cross-validation:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  k-means:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  decision-trees:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  random-forests:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
