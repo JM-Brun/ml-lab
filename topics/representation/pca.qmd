@@ -3,7 +3,7 @@ title: "Principal component analysis"
 ---
 
 ::: {.callout-warning}
-**Status: planned.** This page is a catalogue placeholder, not a validated learning resource. Research, source comparison and pedagogical synthesis have not yet been completed.
+**Status: planned.** This page is a catalogue placeholder, not a validated learning resource. Research and mathematical review are in progress in the private Wiki Knowledge repository.
 :::
 
 ## Intended scope
@@ -12,12 +12,41 @@ Linear projection onto orthogonal directions of maximal variance, with the centr
 
 ## Planned learning outcomes
 
-This topic should ultimately let the reader explain the motivating problem, derive or interpret its central formulation, identify assumptions and failure modes, and relate it to neighbouring methods.
+The final page should enable the reader to:
+- explain the geometric and statistical objectives of PCA;
+- derive the covariance/eigenvector and SVD formulations;
+- distinguish component directions, scores and loadings;
+- interpret explained variance and reconstruction error;
+- identify sensitivity to scaling, outliers and sample variability;
+- explain why high explained variance does not guarantee predictive usefulness.
+
+## Pedagogical source inspirations
+
+The following resources were selected and reviewed as pedagogical inspirations. They are not substitutes for scientific references or independent mathematical validation.
+
+| Resource | Format | What it contributes |
+|---|---|---|
+| [Setosa — PCA, Explained Visually](https://setosa.io/ev/principal-component-analysis/) | Interactive visualization | Manipulable 2D/3D geometry and projection |
+| [StatQuest — PCA, Step-by-Step](https://www.youtube.com/watch?v=FgakZw6K1QQ) | Video | Progressive worked example and pacing |
+| [University of Toronto — CSC311 PCA](https://www.teach.cs.toronto.edu/~csc311notes/dimensionality_reduction/pca.html) | Course notes and interactive figures | Projection, reconstruction error, variance maximisation and exercises |
+| [Jonathon Shlens — A Tutorial on PCA](https://arxiv.org/abs/1404.1100) | Mathematical tutorial | Intuition, change of basis, covariance and SVD |
+
+Internal provenance keys in private Wiki Knowledge: `src-setosa-pca-explained-visually`, `src-statquest-pca-step-by-step`, `src-toronto-csc311-pca-notes`, `src-shlens-pca-tutorial-2014`. The selection rationale and source assessments remain in that private repository.
+
+## Planned visual artefact
+
+A local interactive visual should let the learner:
+1. inspect a centred point cloud and change a candidate projection direction;
+2. see projected points and residuals at the same time;
+3. compare captured variance across directions;
+4. switch between 2D and 3D examples;
+5. connect the geometric result to the covariance/eigenvector and SVD formulations.
+
+It must not imply that maximising variance is equivalent to maximising predictive relevance.
 
 ## Research and review
 
-- Source research: pending in the private Wiki Knowledge repository.
+- Pedagogical source comparison: recorded in private Wiki Knowledge.
 - Mathematical review: pending.
 - Pedagogical and visual design: pending.
-- References: to be added with the substantive synthesis.
-
+- References supporting formal claims: to be added with the substantive synthesis.
