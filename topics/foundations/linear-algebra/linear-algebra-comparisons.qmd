@@ -31,6 +31,23 @@ Thus PCA can be computed through the SVD of centred data, or through the eigende
 
 **Important choices:** centring is part of ordinary covariance PCA; scaling each feature changes the metric and therefore the result. The SVD itself does not decide whether data should be centred or standardised.
 
+```{mermaid}
+flowchart LR
+ X["Centred data Xc"] --> D["SVD: Xc = UΣVᵀ"]
+ D --> V["Columns of V: PCA directions"]
+ D --> S["Singular values σᵢ"]
+ S --> L["Covariance eigenvalues: σᵢ² / (n − 1)"]
+ C["Covariance: XcᵀXc / (n − 1)"] --> E["Eigenvectors and eigenvalues"]
+ L --> E
+```
+
+```{mermaid}
+flowchart LR
+ A["Matrix A (m × n)"] --> G["A* A (n × n)"]
+ G --> L["Eigenvalues λᵢ ≥ 0"]
+ L --> R["Singular values σᵢ = √λᵢ"]
+```
+
 ## 2. Eigenvalues and singular values
 
 | | Eigenvalues \(\lambda_i\) | Singular values \(\sigma_i\) |
