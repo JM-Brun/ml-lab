@@ -9,12 +9,12 @@ subtitle: "Active recall on spaces, maps, rank and dimensions"
 
 <details><summary><strong>1 · What does an m × n matrix represent?</strong></summary>
 
-A linear map from \(\mathbb R^n\) to \(\mathbb R^m\), once bases are chosen.
+A linear map from $\mathbb R^n$ to $\mathbb R^m$, once bases are chosen.
 </details>
 
 <details><summary><strong>2 · What do the columns of A represent?</strong></summary>
 
-The images of the input basis vectors. Consequently, \(Ax\) is the linear combination of columns weighted by coordinates of \(x\).
+The images of the input basis vectors. Consequently, $Ax$ is the linear combination of columns weighted by coordinates of $x$.
 </details>
 
 <details><summary><strong>3 · What is the difference between a vector and its coordinates?</strong></summary>
@@ -24,12 +24,12 @@ A vector is an abstract element of a vector space; its coordinate tuple depends 
 
 <details><summary><strong>4 · What does the null space contain?</strong></summary>
 
-All inputs \(x\) such that \(Ax=0\). It measures directions collapsed by the map.
+All inputs $x$ such that $Ax=0$. It measures directions collapsed by the map.
 </details>
 
 <details><summary><strong>5 · State rank–nullity for A with n columns.</strong></summary>
 
-\(\operatorname{rank}(A)+\dim\ker(A)=n\).
+$\operatorname{rank}(A)+\dim\ker(A)=n$.
 </details>
 
 <details><summary><strong>6 · Why is BA read as “A, then B”?</strong></summary>
@@ -39,12 +39,48 @@ Matrix products represent composition; the rightmost map acts first.
 
 <details><summary><strong>7 · What does an orthogonal matrix preserve?</strong></summary>
 
-Inner products, Euclidean lengths and angles, since \(Q^TQ=I\).
+Inner products, Euclidean lengths and angles, since $Q^TQ=I$.
 </details>
 
 <details><summary><strong>8 · When is Ax + b linear?</strong></summary>
 
-Only when \(b=0\). A nonzero bias makes the map affine.
+Only when $b=0$. A nonzero bias makes the map affine.
+</details>
+
+
+<details><summary><strong>9 · What is the image (column space) of A?</strong></summary>
+
+The set of reachable outputs, $\operatorname{im}(A)=\{Ax:x\in\mathbb R^n\}$. Its dimension is the rank.
+</details>
+
+<details><summary><strong>10 · What does linear independence of the columns mean?</strong></summary>
+
+No column is a linear combination of the others; equivalently, $\ker(A)=\{0\}$ and the map is injective.
+</details>
+
+<details><summary><strong>11 · When is a square matrix invertible?</strong></summary>
+
+Exactly when its kernel is trivial, its rank is full, its columns are independent, and its determinant is nonzero.
+</details>
+
+<details><summary><strong>12 · What is the rank of a matrix?</strong></summary>
+
+The dimension of its image: the number of independent output directions, not necessarily the number of nonzero entries.
+</details>
+
+<details><summary><strong>13 · Why do coordinates depend on a basis?</strong></summary>
+
+The abstract vector is unchanged, but its coordinate tuple changes with the basis; a change-of-basis matrix converts between coordinate descriptions.
+</details>
+
+<details><summary><strong>14 · What is the difference between linear and affine maps?</strong></summary>
+
+A linear map preserves the origin and satisfies additivity and homogeneity. An affine map has the form $f(x)=Ax+b$ and may translate the origin.
+</details>
+
+<details><summary><strong>15 · What does a zero determinant tell you?</strong></summary>
+
+For a square matrix, at least one direction is collapsed: the map is not injective or surjective, and no inverse exists.
 </details>
 
 [Visual cheat sheet](vectors-matrices-cheat-sheet.qmd) · [Full explanation](vectors-matrices.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/vectors-matrices-flashcards.qmd)
