@@ -120,3 +120,22 @@ La relation avec $A^TA$ explique la théorie, mais les bibliothèques numérique
 
 
 [English version](../../../../topics/foundations/linear-algebra/svd.qmd)
+## Exercices d'application — valeurs singulières et approximation
+
+### Exercice 1 — Lire une SVD diagonale
+
+Soit $A=\operatorname{diag}(3,1)$. Donner ses valeurs singulières et son rang. Quelle est l'erreur de Frobenius de sa meilleure approximation de rang 1 ?
+
+<details><summary><strong>Corrigé détaillé</strong></summary>
+
+Les valeurs singulières sont 3 et 1 ; le rang exact vaut donc 2. La meilleure approximation de rang 1 conserve le terme associé à 3. La formule d'erreur de la SVD tronquée donne $\|A-A_1\|_F=\sqrt{1^2}=1$. Dans cet exemple, l'erreur est la valeur singulière écartée.
+</details>
+
+### Exercice 2 — Rang exact et rang numérique
+
+Une matrice calculée possède les valeurs singulières $5$, $0{,}02$ et $10^{-8}$. Expliquer pourquoi le rang numérique exige un seuil et pourquoi ce seuil dépend de l'échelle et de la précision des mesures.
+
+<details><summary><strong>Corrigé détaillé</strong></summary>
+
+En arithmétique exacte, le rang compte les valeurs singulières strictement non nulles. En calcul flottant, de petites valeurs peuvent provenir des arrondis ou du bruit : le rang numérique compte celles qui dépassent un seuil choisi. Ce seuil doit tenir compte de l'échelle de la matrice, des erreurs algorithmiques et de l'incertitude des données ; un changement d'échelle modifie les valeurs singulières absolues. Aucun seuil absolu n'est universel.
+</details>
