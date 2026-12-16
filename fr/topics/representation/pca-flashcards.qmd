@@ -70,4 +70,37 @@ Les vecteurs propres individuels peuvent être sensibles aux petites perturbatio
 La projection sur le sous-espace principal de dimension $k$ minimise l'erreur quadratique totale de reconstruction parmi les sous-espaces linéaires de rang $k$ (avec le centrage et le critère euclidien/Frobenius indiqués).
 </details>
 
+
+## Cartes de raisonnement appliqué
+
+<details>
+<summary><strong>11 · Deux variables utilisent des unités très différentes. Que faut-il décider avant l'ACP ?</strong></summary>
+
+Si une mise à l'échelle est justifiée par le sens des mesures. La standardisation modifie la géométrie et la contribution relative de chaque variable ; ce n'est pas un prétraitement neutre.
+</details>
+
+<details>
+<summary><strong>12 · L'ACP conserve 98 % de la variance, mais un classifieur devient moins performant. Est-ce contradictoire ?</strong></summary>
+
+Non. L'ACP optimise la reconstruction non supervisée, pas la conservation de l'information cible. Une direction de faible variance peut porter un signal discriminant ; évaluer la performance dans un pipeline sans fuite de données.
+</details>
+
+<details>
+<summary><strong>13 · Deux valeurs propres dominantes sont presque égales. Comment interpréter les axes associés ?</strong></summary>
+
+Éviter de surinterpréter chaque axe séparément. De petites perturbations peuvent faire tourner fortement les vecteurs propres individuels ; examiner le sous-espace commun et sa stabilité.
+</details>
+
+<details>
+<summary><strong>14 · Le graphique ACP change après l'ajout d'une observation extrême. Qu'est-ce que cela indique ?</strong></summary>
+
+L'ACP dépend de la variance et peut être sensible aux valeurs aberrantes. Examiner la qualité des données et les alternatives robustes ; ne pas supprimer automatiquement l'observation sans comprendre son origine.
+</details>
+
+<details>
+<summary><strong>15 · Pourquoi ajuster la standardisation et l'ACP dans chaque fold d'entraînement ?</strong></summary>
+
+Leurs paramètres sont appris à partir des données. Les ajuster avant le découpage transmet des informations des observations de validation/test à la représentation.
+</details>
+
 [Fiche visuelle](pca-cheat-sheet.qmd) · [Explication complète de l'ACP](pca.qmd) · [English](../../../topics/representation/pca-flashcards.qmd)
