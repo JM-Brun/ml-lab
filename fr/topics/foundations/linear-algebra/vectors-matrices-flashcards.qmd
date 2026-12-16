@@ -1,0 +1,51 @@
+---
+title: "Vecteurs et matrices — flashcards"
+subtitle: "Rappel actif sur les espaces, applications, rang et dimensions"
+lang: fr
+---
+
+::: {.callout-warning}
+**Statut : brouillon pédagogique.** Ces cartes complètent l'explication détaillée ; les sources sont suivies dans Wiki Knowledge PR #789.
+:::
+
+<details><summary><strong>1 · Que représente une matrice m × n ?</strong></summary>
+
+Une application linéaire de \(\mathbb R^n\) vers \(\mathbb R^m\), une fois les bases choisies.
+</details>
+
+<details><summary><strong>2 · Que représentent les colonnes de A ?</strong></summary>
+
+Les images des vecteurs de la base d'entrée. Ainsi, \(Ax\) est la combinaison linéaire des colonnes pondérée par les coordonnées de \(x\).
+</details>
+
+<details><summary><strong>3 · Quelle différence entre un vecteur et ses coordonnées ?</strong></summary>
+
+Un vecteur est un élément abstrait d'un espace vectoriel ; son tuple de coordonnées dépend de la base choisie.
+</details>
+
+<details><summary><strong>4 · Que contient le noyau ?</strong></summary>
+
+Tous les vecteurs \(x\) tels que \(Ax=0\). Il décrit les directions annulées par l'application.
+</details>
+
+<details><summary><strong>5 · Énoncer le théorème du rang pour A à n colonnes.</strong></summary>
+
+\(\operatorname{rang}(A)+\dim\ker(A)=n\).
+</details>
+
+<details><summary><strong>6 · Pourquoi lit-on BA comme « A puis B » ?</strong></summary>
+
+Le produit matriciel représente une composition ; l'application la plus à droite agit en premier.
+</details>
+
+<details><summary><strong>7 · Que conserve une matrice orthogonale ?</strong></summary>
+
+Les produits scalaires, les longueurs euclidiennes et les angles, car \(Q^TQ=I\).
+</details>
+
+<details><summary><strong>8 · Quand Ax + b est-elle linéaire ?</strong></summary>
+
+Seulement si \(b=0\). Un biais non nul donne une application affine.
+</details>
+
+[Fiche visuelle](vectors-matrices-cheat-sheet.qmd) · [Explication complète](vectors-matrices.qmd) · [English](../../../../topics/foundations/linear-algebra/vectors-matrices-flashcards.qmd)
