@@ -9,6 +9,8 @@ subtitle: "Retrieval practice: explain the mechanism, not just the acronym"
 
 Use each prompt before opening its answer. The cards prioritise conceptual distinctions and common failure modes over trivia.
 
+::: {.flashcard-deck}
+
 <details>
 <summary><strong>1 · What optimisation problem defines the first principal component?</strong></summary>
 
@@ -101,5 +103,9 @@ PCA is variance-driven and sensitive to outliers. Inspect data quality and robus
 
 Their parameters are learned from data. Fitting them before splitting leaks information from validation/test observations into the representation.
 </details>
+
+:::
+
+
 
 [Visual cheat sheet](pca-cheat-sheet.qmd) · [Full PCA explanation](pca.qmd) · [Français](../../fr/topics/representation/pca-flashcards.qmd)
