@@ -60,18 +60,18 @@ La SVD évite de former explicitement $X_c^TX_c$ et est souvent préférable num
 ## Un exemple calculé compact
 
 Considérons quatre observations centrées sur deux variables :
-$
+$$
 X_c=\begin{bmatrix}
 -1&0\\
 1&0\\
 0&-2\\
 0&2
 \end{bmatrix}.
-$
+$$
 Avec la convention de covariance empirique \(S=X_c^TX_c/(n-1)\) :
-$
+$$
 S=\begin{bmatrix}2/3&0\\0&8/3\end{bmatrix}.
-$
+$$
 La première direction principale est \(e_2\), associée à la valeur propre \(8/3\) ; la seconde est \(e_1\), associée à \(2/3\). Garder une composante conserve \((8/3)/(10/3)=80\%\) de la variance totale. C'est une propriété de reconstruction, pas une garantie d'utilité prédictive.
 
 ## Variance expliquée
