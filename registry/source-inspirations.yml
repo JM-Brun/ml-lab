@@ -7,6 +7,44 @@ policy:
   status_values: [candidate, selected, recheck, retired]
   topic_status_values: [not_started, researching, awaiting_wiki_merge, ingested, recheck]
 
+cross_topic_resources:
+  - id: insper-machine-learning-study-cards
+    title: "Study Cards — Machine Learning"
+    creator: "Insper"
+    format: interactive-flashcard-deck
+    url: "https://insper.github.io/ML/2026.2/support/flashcards/"
+    status: selected
+    pedagogical_role: "Reference implementation for topic and lesson filters, self-grading, missed-card prioritisation, challenge mode and links back to lesson sections."
+    intended_use: "Model the future ML Lab revision experience; keep cards tied to canonical topic sections and distinguish recall from applied diagnosis."
+    caveat: "Use as a design reference; do not copy card wording or implementation. The published deck is course-specific."
+  - id: afshine-shervine-cs229-cheatsheets
+    title: "Stanford CS229 — Machine Learning Cheat Sheets"
+    creator: "Afshine Amidi and Shervine Amidi"
+    format: illustrated-multilingual-cheat-sheet-collection
+    url: "https://github.com/afshinea/stanford-cs-229-machine-learning"
+    status: selected
+    pedagogical_role: "Reference for visual hierarchy, compact mathematical summaries, cross-topic coverage and bilingual/multilingual presentation."
+    intended_use: "Benchmark layout and density for ML Lab cheat sheets, especially foundations, evaluation and algorithm families."
+    caveat: "The repository declares an MIT licence; retain attribution and verify licence terms for any reused material. ML Lab should create original explanations and diagrams."
+  - id: chris-albon-ai-flashcards
+    title: "AI Flashcards — Visual Machine Learning Concepts"
+    creator: "Chris Albon"
+    format: visual-flashcard-deck
+    url: "https://aiflashcards.com/"
+    status: selected
+    pedagogical_role: "Reference for one-concept-per-card visual explanation, compact diagrams and print/digital/Anki delivery."
+    intended_use: "Benchmark visual clarity and card composition; do not treat as an open dataset."
+    caveat: "Commercial product; no open reuse licence is stated. Do not copy or redistribute cards, diagrams or source files."
+  - id: the-handbook-ml-interview-anki
+    title: "The ML Handbook — ML Interview Anki Deck"
+    creator: "The ML Handbook"
+    format: anki-flashcard-deck
+    url: "https://themlhandbook.com/"
+    status: candidate
+    pedagogical_role: "Potential reference for spaced-repetition deck organisation and interview-oriented coverage."
+    intended_use: "Evaluate later for import/export and topic coverage."
+    caveat: "Verify current deck availability, card quality and reuse terms before adoption."
+
 topics:
   vectors-matrices:
     status: awaiting_wiki_merge
@@ -44,8 +82,8 @@ topics:
         intended_use: "Model the central visual explanation of matrix-vector multiplication."
         caveat: "Main exposition uses 2D examples; complement with rectangular maps and abstract spaces."
     format_gaps:
-      flashcards: "No independent deck selected; create original cards after mathematical validation."
-      cheat_sheet: "No single external reference covers the full foundations scope; create a compact in-repository revision card."
+      flashcards: "Original bilingual deck created in ML Lab; external decks inform interaction design only."
+      cheat_sheet: "Original bilingual visual cheat sheet created in ML Lab; Stanford CS229 informs visual hierarchy and compactness."
   eigenvalues-eigenvectors:
     status: awaiting_wiki_merge
     wiki_concept_id: null
@@ -92,7 +130,7 @@ topics:
         intended_use: "Cross-topic inspiration for a consistent visual language."
         caveat: "Non-commercial use only is stated; link to the original and do not adapt assets without permission."
     format_gaps:
-      flashcards: "No dedicated eigenvalue flashcard deck selected; create original cards after mathematical validation."
+      flashcards: "Original bilingual deck created in ML Lab; external decks inform interaction design only."
   svd:
     status: awaiting_wiki_merge
     wiki_concept_id: null
@@ -139,8 +177,8 @@ topics:
         intended_use: "Cross-topic inspiration shared with the eigenvalue topic."
         caveat: "Non-commercial use only is stated; do not adapt assets without permission."
     format_gaps:
-      flashcards: "No dedicated SVD flashcard deck selected; create original cards after mathematical validation."
-      cheat_sheet: "No standalone SVD cheat sheet selected as a primary teaching resource; build the revision summary from the validated synthesis."
+      flashcards: "Original bilingual deck created in ML Lab; external decks inform interaction design only."
+      cheat_sheet: "Original bilingual visual cheat sheet created in ML Lab; Stanford CS229 informs visual hierarchy and compactness."
   pca:
     status: ingested
     wiki_concept_id: principal-component-analysis
