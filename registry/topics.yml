@@ -1,0 +1,74 @@
+version: 1
+statuses: [planned, researching, draft, review, published]
+
+topics:
+  - id: vectors-matrices
+    title: Vectors and matrices
+    category: foundations
+    path: topics/foundations/linear-algebra/vectors-matrices.qmd
+    status: planned
+    formats: [synthesis, cheat-sheet]
+    tags: [linear-algebra, notation]
+  - id: eigenvalues-eigenvectors
+    title: Eigenvalues and eigenvectors
+    category: foundations
+    path: topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd
+    status: planned
+    formats: [synthesis, cheat-sheet]
+    tags: [linear-algebra, spectral-methods]
+  - id: svd
+    title: Singular value decomposition
+    category: foundations
+    path: topics/foundations/linear-algebra/svd.qmd
+    status: planned
+    formats: [synthesis, cheat-sheet, comparison]
+    tags: [linear-algebra, matrix-decomposition, low-rank-approximation]
+  - id: pca
+    title: Principal component analysis
+    category: representation
+    path: topics/representation/pca.qmd
+    status: planned
+    formats: [synthesis, cheat-sheet, comparison, interactive]
+    tags: [dimensionality-reduction, projection, covariance]
+  - id: bias-variance
+    title: Bias–variance trade-off
+    category: model-evaluation
+    path: topics/model-evaluation/bias-variance.qmd
+    status: planned
+    formats: [synthesis, cheat-sheet, flashcards]
+    tags: [generalisation, model-complexity]
+  - id: regularisation-l1-l2
+    title: L1 and L2 regularisation
+    category: supervised-learning
+    path: topics/supervised-learning/regularisation-l1-l2.qmd
+    status: planned
+    formats: [synthesis, cheat-sheet, comparison]
+    tags: [regularisation, optimisation, sparsity]
+  - id: cross-validation
+    title: Cross-validation
+    category: model-evaluation
+    path: topics/model-evaluation/cross-validation.qmd
+    status: planned
+    formats: [synthesis, cheat-sheet, flashcards]
+    tags: [validation, resampling, leakage]
+  - id: k-means
+    title: K-means
+    category: unsupervised-learning
+    path: topics/unsupervised-learning/k-means.qmd
+    status: planned
+    formats: [synthesis, cheat-sheet, interactive]
+    tags: [clustering, distance, optimisation]
+  - id: decision-trees
+    title: Decision trees
+    category: supervised-learning
+    path: topics/supervised-learning/decision-trees.qmd
+    status: planned
+    formats: [synthesis, cheat-sheet, interactive]
+    tags: [classification, regression, interpretability]
+  - id: random-forests
+    title: Random forests
+    category: ensemble-learning
+    path: topics/ensemble-learning/random-forests.qmd
+    status: planned
+    formats: [synthesis, cheat-sheet, comparison]
+    tags: [bagging, trees, variance-reduction]

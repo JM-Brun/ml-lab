@@ -1,0 +1,32 @@
+---
+title: "Comparison — topic A vs topic B"
+---
+
+## Shared problem
+
+What do the methods have in common, and what decision are they intended to support?
+
+## Side-by-side comparison
+
+| Dimension | Method A | Method B |
+|---|---|---|
+| Objective | | |
+| Core mechanism | | |
+| Assumptions | | |
+| Main strengths | | |
+| Main limitations | | |
+| Computational profile | | |
+| Interpretability | | |
+| Typical failure modes | | |
+
+## The decisive distinction
+
+Explain the differences that most affect method choice.
+
+## When to choose which
+
+Use conditional guidance, not a universal ranking.
+
+## Sources and qualifications
+
+Trace substantive comparisons to sources and identify context-dependent claims.

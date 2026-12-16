@@ -1,0 +1,47 @@
+---
+title: "Learning map"
+---
+
+# A map of concepts and dependencies
+
+This map is not a rigid course sequence. It distinguishes prerequisites, conceptual links, method relations and evaluation links.
+
+## First conceptual path
+
+```text
+Vectors and matrices
+        |
+        +----> Eigenvalues and eigenvectors
+        |                 |
+        +----> Singular value decomposition
+                          |
+                          +----> Principal component analysis
+
+Probability and statistics
+        |
+        +----> Estimation and loss functions
+                          |
+                          +----> Supervised learning
+                          |        |
+                          |        +----> Regularisation
+                          |        +----> Decision trees
+                          |                    |
+                          |                    +----> Random forests
+                          |
+                          +----> Model evaluation
+                                   |
+                                   +----> Bias–variance
+                                   +----> Cross-validation
+```
+
+This is a conceptual orientation, not a claim that every method requires every preceding topic. PCA can be introduced geometrically before a full spectral derivation; the route through SVD provides a deeper mathematical account.
+
+## Relation types
+
+- **prerequisite**: a genuine learning dependency;
+- **builds_on**: extends or applies a concept;
+- **alternative_to**: addresses a related problem through another method;
+- **compared_with**: a useful contrast for learning;
+- **part_of**: belongs to a broader family.
+
+Do not encode every association as a prerequisite. That would make the learning map unnecessarily restrictive.

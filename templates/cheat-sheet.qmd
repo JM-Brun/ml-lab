@@ -1,0 +1,47 @@
+---
+title: "Cheat sheet — topic title"
+---
+
+# At a glance
+
+**Purpose:**  
+**Core idea:**  
+**Use when:**  
+**Avoid or qualify when:**
+
+## Essential notation
+
+| Symbol | Meaning | Dimensions / domain |
+|---|---|---|
+
+## Core equations
+
+State each equation with its assumptions and define every symbol.
+
+## Mechanism in one diagram
+
+One compact visual with a caption explaining what it encodes.
+
+## Procedure
+
+1. 
+2. 
+3. 
+
+## Assumptions and limits
+
+- 
+- 
+
+## Common confusions
+
+| Do not confuse | Distinction |
+|---|---|
+
+## Related concepts
+
+Link prerequisites, alternatives and extensions.
+
+## Sources
+
+Link the references supporting the key statements.
