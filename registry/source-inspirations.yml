@@ -14,6 +14,7 @@ topics:
       - src-statquest-pca-step-by-step
       - src-toronto-csc311-pca-notes
       - src-shlens-pca-tutorial-2014
+      - src-purdue-statistical-consultants-cheat-sheet
     resources:
       - id: setosa-pca-explained-visually
         title: "Principal Component Analysis — Explained Visually"
