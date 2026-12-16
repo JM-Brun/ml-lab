@@ -110,3 +110,22 @@ Le résultat dépend du centrage et de l'échelle des variables. Une variance é
 
 
 [English version](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
+## Exercices d'application — multiplicité et dimension ne se confondent pas
+
+### Exercice 1 — Une valeur propre répétée sans base propre complète
+
+Pour $A=\begin{bmatrix}2&1\\0&2\end{bmatrix}$, déterminer le polynôme caractéristique, la valeur propre et le sous-espace propre. La matrice est-elle diagonalisable ? Justifier avec les multiplicités algébrique et géométrique.
+
+<details><summary><strong>Corrigé détaillé</strong></summary>
+
+Le polynôme caractéristique est $(2-\lambda)^2$. L'unique valeur propre est 2, de multiplicité algébrique 2. Résoudre $(A-2I)v=0$ donne $v_2=0$ : le sous-espace propre est $\operatorname{Vect}\{(1,0)^T\}$, de dimension 1. La multiplicité géométrique étant inférieure à la multiplicité algébrique, il n'existe pas de base de vecteurs propres : la matrice n'est pas diagonalisable.
+</details>
+
+### Exercice 2 — Interpréter une valeur propre négative
+
+Si $Av=-0{,}4v$ pour un vecteur réel non nul $v$, décrire l'action sur ce vecteur. Peut-on en déduire le comportement de tous les vecteurs ?
+
+<details><summary><strong>Corrigé détaillé</strong></summary>
+
+Le vecteur reste sur la même droite, change de sens et sa norme devient 40 % de la norme initiale : $\|Av\|=0{,}4\|v\|$. Cette conclusion ne concerne que cette direction propre. Elle ne signifie pas que toutes les directions sont inversées ou contractées dans la même proportion.
+</details>
