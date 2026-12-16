@@ -5,7 +5,7 @@ lang: fr
 ---
 
 ::: {.callout-tip .key-takeaway}
-**Choisir le bon objet selon la question.** L'ACP est un objectif statistique de projection ; la SVD est une factorisation matricielle. Les valeurs propres décrivent les directions invariantes d'un opérateur carré ; les valeurs singulières décrivent l'action de toute matrice entre espaces d'entrée et de sortie. Le rang numérique est un jugement dépendant d'une tolérance, pas une propriété algébrique exacte.
+**Choisir le bon objet selon la question.** L'ACP est un objectif statistique de projection ; la SVD est une factorisation matricielle. Les valeurs propres et les vecteurs propres décrivent des directions ou sous-espaces invariants d'un opérateur carré sur le corps considéré ; les valeurs singulières décrivent l'action de toute matrice entre espaces d'entrée et de sortie. Le rang numérique est un jugement dépendant d'une tolérance, pas une propriété algébrique exacte.
 :::
 
 ## 1. ACP et SVD : liées, mais différentes
@@ -18,11 +18,11 @@ lang: fr
 | Sorties | Axes principaux, scores, variance expliquée | Valeurs singulières et vecteurs singuliers gauches/droits |
 | Rôle de \(k\) | Nombre de composantes conservées | Niveau de troncature d'une approximation de bas rang |
 
-Pour une matrice centrée observations × variables \(X_c\in\mathbb R^{n\times p}\), la SVD réduite s'écrit
+Pour une matrice centrée observations × variables \(X_c\in\mathbb R^{n\times p}\), avec \(n>1\), la SVD réduite s'écrit
 \[
 X_c=U\Sigma V^T.
 \]
-Les colonnes de (V) sont les directions principales. Avec la convention de covariance empirique,
+Les colonnes de \(V\) sont les directions principales. Avec la convention de covariance empirique,
 \[
 S=\frac{X_c^TX_c}{n-1},
 \qquad
@@ -44,12 +44,12 @@ flowchart LR
 
 ## 2. Valeurs propres et valeurs singulières
 
-| | Valeurs propres \\(\lambda_i\\) | Valeurs singulières \\(\sigma_i\\) |
+| | Valeurs propres \(\lambda_i\) | Valeurs singulières \(\sigma_i\) |
 |---|---|---|
 | Forme de la matrice | Définies pour les matrices carrées | Définies pour toute matrice rectangulaire ou carrée |
 | Signe / domaine | Peuvent être négatives ou complexes | Réelles et positives ou nulles |
 | Sens | Facteur d'échelle sur un vecteur propre : \(Av=\lambda v\) | Dilatation entre directions singulières appariées : \(Av_i=\sigma_i u_i\) |
-| Relation définitoire | Polynôme caractéristique / problème propre | Racines carrées des valeurs propres de (A^*A) |
+| Relation définitoire | Polynôme caractéristique / problème propre | Racines carrées des valeurs propres strictement positives de \(A^*A\) |
 | Stabilité | Les vecteurs propres individuels peuvent être sensibles, notamment près de valeurs propres regroupées | Les sous-espaces singuliers peuvent aussi être sensibles si les valeurs singulières sont regroupées |
 
 ```{mermaid}
@@ -63,9 +63,9 @@ Pour toute matrice \(A\in\mathbb C^{m\times n}\),
 \[
 \sigma_i(A)=\sqrt{\lambda_i(A^*A)}
 \]
-pour les valeurs singulières non nulles, où (A^*) désigne la transposée conjuguée. Pour une matrice réelle, (A^*=A^T).
+pour chaque valeur singulière non nulle, associée à la valeur propre strictement positive correspondante de \(A^*A\), où \(A^*\) désigne la transposée conjuguée. Pour une matrice réelle, \(A^*=A^T\).
 
-Ne pas assimiler valeurs propres et valeurs singulières en général. Si (A) est réelle symétrique, ses valeurs singulières sont (|\lambda_i(A)|). Elles ne sont égales aux valeurs propres que si (A) est également semi-définie positive.
+Ne pas assimiler valeurs propres et valeurs singulières en général. Si \(A\) est réelle symétrique, ses valeurs singulières sont \(|\lambda_i(A)|\). Elles ne sont égales aux valeurs propres que si \(A\) est également semi-définie positive.
 
 ## 3. Rang exact et rang numérique
 
