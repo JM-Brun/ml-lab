@@ -1,0 +1,41 @@
+version: 1
+relation_types:
+  - prerequisite
+  - builds_on
+  - alternative_to
+  - compared_with
+  - part_of
+
+relations:
+  - from: eigenvalues-eigenvectors
+    to: vectors-matrices
+    type: prerequisite
+    rationale: Spectral concepts require matrix and vector operations.
+  - from: svd
+    to: vectors-matrices
+    type: prerequisite
+    rationale: SVD is a matrix factorisation expressed through orthogonal vector bases.
+  - from: pca
+    to: vectors-matrices
+    type: prerequisite
+    rationale: PCA uses centring, covariance or equivalent matrix operations and projections.
+  - from: pca
+    to: eigenvalues-eigenvectors
+    type: builds_on
+    rationale: The covariance-matrix formulation uses eigenvectors and eigenvalues.
+  - from: pca
+    to: svd
+    type: builds_on
+    rationale: PCA can be computed through SVD of the centred data matrix.
+  - from: random-forests
+    to: decision-trees
+    type: builds_on
+    rationale: Random forests aggregate decorrelated decision trees.
+  - from: regularisation-l1-l2
+    to: bias-variance
+    type: compared_with
+    rationale: Regularisation controls effective model complexity and its generalisation trade-offs.
+  - from: cross-validation
+    to: bias-variance
+    type: builds_on
+    rationale: Resampling helps estimate predictive performance and assess model stability.
