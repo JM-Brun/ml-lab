@@ -9,10 +9,43 @@ policy:
 
 topics:
   vectors-matrices:
-    status: not_started
+    status: awaiting_wiki_merge
     wiki_concept_id: null
-    wiki_source_ids: []
-    resources: []
+    wiki_source_ids:
+      - src-3blue1brown-linear-algebra-foundations
+      - src-mit-ocw-1806-linear-algebra
+      - src-3blue1brown-linear-transformations
+    resources:
+      - id: 3blue1brown-linear-algebra-foundations
+        title: "Essence of Linear Algebra"
+        creator: "Grant Sanderson / 3Blue1Brown"
+        format: animated-lesson-series
+        url: "https://www.3blue1brown.com/topics/linear-algebra"
+        status: selected
+        pedagogical_role: "Build geometric intuition from vectors and span to transformations and subspaces."
+        intended_use: "Primary visual-intuition pathway for the foundation sheet."
+        caveat: "Complements rather than replaces formal definitions and proofs in arbitrary dimensions."
+      - id: mit-ocw-1806-linear-algebra
+        title: "18.06 Linear Algebra"
+        creator: "Gilbert Strang / MIT OpenCourseWare"
+        format: open-university-course
+        url: "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/"
+        status: selected
+        pedagogical_role: "Provide structured coverage, notes, exercises and problem-solving resources for subspaces, rank and basis."
+        intended_use: "Course-level reference for scope and mathematical progression."
+        caveat: "A full course, not a concise revision sheet; recommend selected modules."
+      - id: 3blue1brown-linear-transformations
+        title: "Linear Transformations and Matrices"
+        creator: "Grant Sanderson / 3Blue1Brown"
+        format: animated-visual-lesson
+        url: "https://www.3blue1brown.com/lessons/linear-transformations/"
+        status: selected
+        pedagogical_role: "Explain why matrix columns encode the images of basis vectors."
+        intended_use: "Model the central visual explanation of matrix-vector multiplication."
+        caveat: "Main exposition uses 2D examples; complement with rectangular maps and abstract spaces."
+    format_gaps:
+      flashcards: "No independent deck selected; create original cards after mathematical validation."
+      cheat_sheet: "No single external reference covers the full foundations scope; create a compact in-repository revision card."
   eigenvalues-eigenvectors:
     status: awaiting_wiki_merge
     wiki_concept_id: null
