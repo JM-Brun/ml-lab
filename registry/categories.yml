@@ -1,0 +1,34 @@
+version: 1
+categories:
+  - id: foundations
+    title: Mathematical foundations
+    description: Linear algebra, probability, statistics and optimisation.
+    path: topics/foundations
+  - id: representation
+    title: Representation and dimensionality reduction
+    description: Feature representations, projections, embeddings and manifold methods.
+    path: topics/representation
+  - id: supervised-learning
+    title: Supervised learning
+    description: Regression, classification, kernels and tree-based predictors.
+    path: topics/supervised-learning
+  - id: ensemble-learning
+    title: Ensemble learning
+    description: Combining estimators through bagging, boosting and stacking.
+    path: topics/ensemble-learning
+  - id: unsupervised-learning
+    title: Unsupervised learning
+    description: Clustering, density modelling and anomaly detection.
+    path: topics/unsupervised-learning
+  - id: deep-learning
+    title: Deep learning
+    description: Neural network models, architectures and training.
+    path: topics/deep-learning
+  - id: model-evaluation
+    title: Model evaluation
+    description: Generalisation, validation, metrics, calibration and leakage.
+    path: topics/model-evaluation
+  - id: advanced-paradigms
+    title: Advanced paradigms
+    description: Transfer, semi/self-supervised, causal and reinforcement learning.
+    path: topics/advanced-paradigms
