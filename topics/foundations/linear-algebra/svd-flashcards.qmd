@@ -39,7 +39,7 @@ The truncated SVD is a best rank-at-most-k approximation in spectral and Frobeni
 
 <details><summary><strong>7 · Why avoid computing SVD through AᵀA?</strong></summary>
 
-Forming $A^TA$ squares the condition number and can worsen numerical accuracy.
+For full-column-rank $A$, forming $A^TA$ squares the 2-norm condition number: $\kappa_2(A^TA)=\kappa_2(A)^2$. If $A$ is rank-deficient, $A^TA$ remains singular. For complex matrices, use $A^*A$ (conjugate transpose).
 </details>
 
 <details><summary><strong>8 · What is the PCA connection?</strong></summary>
