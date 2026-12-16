@@ -104,12 +104,9 @@ $$
 4. Projeter sur les $k$ premières directions.
 5. Examiner séparément reconstruction, variance, stabilité et performance aval.
 
-## Références mathématiques
+[Explication complète de l'ACP](pca.qmd) · [Flashcards](pca-flashcards.qmd) · [English](../../../topics/representation/pca-cheat-sheet.qmd)
 
-- Ian T. Jolliffe et Jorge Cadima (2016), [Principal component analysis: a review and recent developments](https://doi.org/10.1098/rsta.2015.0202), *Philosophical Transactions of the Royal Society A* 374:20150202 : objectif de l'ACP, interprétation, mise à l'échelle et limites.
-- Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5e éd. : formulation par valeurs propres et lien avec la SVD.
-
-[Explication complète de l'ACP](pca.qmd) · [Flashcards](pca-flashcards.qmd) · [English](../../../topics/representation/pca-cheat-sheet.qmd)## Exemple calculé : covariance, valeurs propres et variance conservée
+## Exemple calculé : covariance, valeurs propres et variance conservée
 
 Prenons quatre observations (en lignes) et deux variables, déjà centrées :
 \[
@@ -132,4 +129,7 @@ La variance totale vaut \(2/3+8/3=10/3\). En ne gardant que PC1, on conserve
 \]
 de la variance empirique. Il s'agit d'une propriété de variance/reconstruction, pas d'une garantie d'utilité prédictive.
 
+## Références mathématiques
 
+- Ian T. Jolliffe et Jorge Cadima (2016), [Principal component analysis: a review and recent developments](https://doi.org/10.1098/rsta.2015.0202), *Philosophical Transactions of the Royal Society A* 374:20150202 : objectif de l'ACP, interprétation, mise à l'échelle et limites.
+- Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5e éd. : formulation par valeurs propres et lien avec la SVD.
