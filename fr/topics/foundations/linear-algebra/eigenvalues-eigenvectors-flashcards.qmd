@@ -76,7 +76,7 @@ La matrice est singulière : son noyau n'est pas réduit à zéro et elle n'est 
 
 <details><summary><strong>14 · Pourquoi les vecteurs propres peuvent-ils être instables près de valeurs propres répétées ?</strong></summary>
 
-Lorsque des valeurs propres sont proches, de petites perturbations peuvent fortement faire tourner les vecteurs propres individuels ; le sous-espace invariant peut être plus stable.
+Lorsque plusieurs valeurs propres forment un groupe séparé du reste du spectre, de petites perturbations peuvent fortement faire tourner les vecteurs propres individuels, tandis que le sous-espace invariant associé est souvent plus stable.
 </details>
 
 <details><summary><strong>15 · Quelle est la limite essentielle de la diagonalisation ?</strong></summary>

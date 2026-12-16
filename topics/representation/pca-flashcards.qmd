@@ -60,7 +60,7 @@ Nothing substantive: $w$ and $-w$ span the same axis. Scores flip sign too, whil
 <details>
 <summary><strong>9 · What can happen when two eigenvalues are close?</strong></summary>
 
-Individual eigenvectors can be sensitive to small perturbations. Interpret the associated subspace and assess stability rather than over-interpreting a single axis.
+Individual eigenvectors can be sensitive to small perturbations. When the close eigenvalues form a cluster separated from the rest of the spectrum, the associated subspace is often more stable; assess that subspace rather than over-interpreting a single axis.
 </details>
 
 <details>

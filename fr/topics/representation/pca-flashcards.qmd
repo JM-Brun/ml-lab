@@ -61,7 +61,7 @@ Rien de substantiel : $w$ et $-w$ engendrent le même axe. Les scores changent a
 <details>
 <summary><strong>9 · Que peut-il se passer lorsque deux valeurs propres sont proches ?</strong></summary>
 
-Les vecteurs propres individuels peuvent être sensibles aux petites perturbations. Il faut interpréter le sous-espace associé et examiner sa stabilité plutôt que surinterpréter un axe.
+Les vecteurs propres individuels peuvent être sensibles aux petites perturbations. Lorsque les valeurs propres proches forment un groupe séparé du reste du spectre, le sous-espace associé est souvent plus stable ; il faut évaluer ce sous-espace plutôt que surinterpréter un axe.
 </details>
 
 <details>
