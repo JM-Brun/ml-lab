@@ -1,0 +1,82 @@
+---
+title: "Singular value decomposition — visual cheat sheet"
+subtitle: "Every matrix as orthogonal alignment, stretching and reorientation"
+---
+
+::: {.callout-tip .key-takeaway}
+**Mental model:** SVD separates a matrix action into input alignment, nonnegative axis-wise scaling, and output reorientation.
+:::
+
+## Factorisation
+
+```{mermaid}
+flowchart LR
+ x["Input x"] --> V["Vᵀ: align"]
+ V --> S["Σ: stretch"]
+ S --> U["U: reorient"]
+ U --> y["Output Ax"]
+```
+
+For \(A\in\mathbb R^{m\times n}\):
+
+[
+A=U\Sigma V^T.
+]
+
+- \(U\): orthonormal output directions (left singular vectors).
+- \(V\): orthonormal input directions (right singular vectors).
+- \(\Sigma\): nonnegative singular values, sorted descending.
+
+## Dimensions
+
+| Form | U | Σ | V |
+|---|---:|---:|---:|
+| Full | \(m\times m\) | \(m\times n\) | \(n\times n\) |
+| Compact (rank r) | \(m\times r\) | \(r\times r\) | \(n\times r\) |
+
+## Core relations
+
+[
+Av_i=\sigma_i u_i,\qquad
+A^TAv_i=\sigma_i^2v_i.
+]
+
+- Singular values are square roots of eigenvalues of \(A^TA\).
+- Rank equals the number of nonzero singular values (exact arithmetic).
+- For a real matrix, \(A^TA\) and \(AA^T\) are symmetric positive semidefinite.
+
+## Low-rank approximation
+
+[
+A_k=\sum_{i=1}^{k}\sigma_i u_iv_i^T,
+\qquad
+\|A-A_k\|_F^2=\sum_{i=k+1}^{r}\sigma_i^2.
+]
+
+Truncated SVD is a best rank-at-most-k approximation in both spectral and Frobenius norms (Eckart–Young–Mirsky).
+
+## PCA connection
+
+For centred data \(X_c=U\Sigma V^T\):
+
+[
+S=\frac{X_c^TX_c}{n-1}
+=V\frac{\Sigma^T\Sigma}{n-1}V^T,
+\qquad
+\lambda_i=\frac{\sigma_i^2}{n-1}.
+]
+
+The right singular vectors are PCA directions.
+
+## Numerical caution
+
+The identity involving \(A^TA\) explains the theory; explicitly forming \(A^TA\) is generally not the preferred way to compute an SVD because it squares the condition number. Use a stable SVD algorithm; choose truncated or randomized variants when scale warrants it.
+
+## Do not confuse
+
+- Left singular vectors (output space) with right singular vectors (input space).
+- Singular values (nonnegative) with signed eigenvalues.
+- Full, compact and truncated SVD.
+- Best low-rank reconstruction with best downstream predictive model.
+
+[Full explanation](svd.qmd) · [Flashcards](svd-flashcards.qmd) · [Français](../../../../fr/topics/foundations/linear-algebra/svd-cheat-sheet.qmd)
