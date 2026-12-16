@@ -85,3 +85,5 @@ En calcul flottant, de petites valeurs singulières peuvent provenir des arrondi
 3. **« Une matrice a un rang numérique unique. »** Le rang numérique rapporté dépend de la tolérance et de la précision des données.
 
 [Vecteurs et matrices](vectors-matrices-cheat-sheet.qmd) · [Valeurs propres](eigenvalues-eigenvectors-cheat-sheet.qmd) · [SVD](svd-cheat-sheet.qmd) · [ACP](../../representation/pca-cheat-sheet.qmd)
+
+[English version](../../../topics/foundations/linear-algebra/linear-algebra-comparisons.qmd)
