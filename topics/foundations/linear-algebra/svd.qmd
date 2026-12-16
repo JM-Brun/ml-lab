@@ -20,6 +20,18 @@ $$
 A=U_r\Sigma_rV_r^T.
 $$
 
+::: {.callout-tip .key-takeaway}
+**Core idea:** every matrix acts as an orthogonal change of input coordinates, a nonnegative stretch, then an orthogonal change of output coordinates.
+:::
+
+```{mermaid}
+flowchart LR
+  x["Input x"] --> V["Vᵀ · align"]
+  V --> S["Σ · stretch"]
+  S --> U["U · reorient"]
+  U --> y["Output Ax"]
+```
+
 ## 2. Geometric interpretation
 
 The map $x\mapsto Ax$ is three operations:
@@ -108,3 +120,6 @@ Private Wiki Knowledge source IDs (pending PR #788): `src-illinois-interactive-s
 
 - [Cambridge University Press — The Singular Value Decomposition](https://doi.org/10.1017/9781108942607.005): existence, uniqueness properties and low-rank approximation.
 - [LAPACK Users' Guide](https://www.netlib.org/lapack/lug/): numerical linear algebra routines.
+
+
+[Français — version traduite](../../../../fr/topics/foundations/linear-algebra/svd.qmd)
