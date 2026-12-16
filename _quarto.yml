@@ -1,0 +1,54 @@
+project:
+  type: website
+  title: "ML Lab"
+  output-dir: _site
+
+website:
+  title: "ML Lab"
+  description: "Visual, rigorous and traceable learning resources for machine learning."
+  site-url: "https://jm-brun.github.io/ml-lab/"
+  repo-url: "https://github.com/JM-Brun/ml-lab"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: catalog.qmd
+        text: Topics
+      - href: learning-map.qmd
+        text: Learning map
+    right:
+      - icon: github
+        href: "https://github.com/JM-Brun/ml-lab"
+  sidebar:
+    style: floating
+    search: true
+    contents:
+      - index.qmd
+      - catalog.qmd
+      - learning-map.qmd
+      - section: Foundations
+        contents:
+          - auto: topics/foundations
+      - section: Learning methods
+        contents:
+          - auto: topics/supervised-learning
+          - auto: topics/unsupervised-learning
+          - auto: topics/ensemble-learning
+          - auto: topics/deep-learning
+      - section: Evaluation
+        contents:
+          - auto: topics/model-evaluation
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    toc: true
+    toc-depth: 3
+    number-sections: false
+    code-copy: true
+    link-external-newwindow: true
+
+execute:
+  freeze: auto
