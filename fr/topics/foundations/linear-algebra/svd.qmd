@@ -8,6 +8,11 @@ lang: fr
 **Statut : brouillon pédagogique.** Les sources sont proposées dans [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788). La revue d'analyse numérique reste ouverte.
 :::
 
+## Ressources de révision
+
+- [Fiche visuelle](svd-cheat-sheet.qmd)
+- [Flashcards — rappel actif](svd-flashcards.qmd)
+
 ## 1. Pourquoi la SVD ?
 
 La diagonalisation spectrale ne fournit pas une diagonalisation orthogonale pour toute matrice. La décomposition en valeurs singulières (SVD) existe pour toute matrice réelle ou complexe, y compris rectangulaire ou de rang déficient.
