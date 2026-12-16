@@ -5,9 +5,26 @@ policy:
   reuse: "References may inform pedagogy; do not copy text, figures, exercises, animations or code without checking their licences and permissions."
   minimum_per_topic: "Select complementary resources where available; do not fill format categories artificially."
   status_values: [candidate, selected, recheck, retired]
+  topic_status_values: [not_started, researching, ingested, recheck]
 
 topics:
+  vectors-matrices:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  eigenvalues-eigenvectors:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  svd:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
   pca:
+    status: ingested
     wiki_concept_id: principal-component-analysis
     wiki_source_ids:
       - src-setosa-pca-explained-visually
@@ -68,3 +85,34 @@ topics:
         reason: "Deck title suggests PCA, but much of its content concerns SVD, matrix norms and matrix completion; too mixed for a PCA-specific recommendation."
       - url: "https://getoncourse.ai/flashcards/cfa/quantitative-methods-level-ii/machine-learning/principal-components-analysis-and-clustering-algorithms/"
         reason: "The visible cards include numerous unrelated questions; insufficient topical precision."
+
+  bias-variance:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  regularisation-l1-l2:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  cross-validation:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  k-means:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  decision-trees:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
+  random-forests:
+    status: not_started
+    wiki_concept_id: null
+    wiki_source_ids: []
+    resources: []
