@@ -18,11 +18,11 @@ flowchart LR
 ```
 
 
-$
+$$
 Av=\lambda v,\quad v\ne0
 \qquad\Longleftrightarrow\qquad
 (A-\lambda I)v=0.
-$
+$$
 
 ## A minimal worked example
 
@@ -52,9 +52,9 @@ For \(A=\begin{bmatrix}3&0\\0&1\end{bmatrix}\), the coordinate axes are invarian
 For real symmetric \(A=A^T\):
 
 
-$
+$$
 A=Q\Lambda Q^T
-$
+$$
 
 with orthogonal \(Q\) and real diagonal \(\Lambda\). Eigenvectors can be chosen orthonormal. If A is positive semidefinite, all eigenvalues are nonnegative.
 
