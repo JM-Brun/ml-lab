@@ -8,6 +8,8 @@ lang: fr
 **Utilisation :** répondre avant d'ouvrir chaque carte. S'autoévaluer : *manqué*, *presque* ou *acquis*. Ces cartes testent le rappel conceptuel et mathématique ; elles ne remplacent pas les exercices de démonstration.
 :::
 
+::: {.flashcard-deck}
+
 <details><summary><strong>1 · Quelle application représente une matrice m × n ?</strong></summary>
 
 Une application linéaire de \(\mathbb R^n\) vers \(\mathbb R^m\).
@@ -67,5 +69,25 @@ Pour \(x\in\mathbb R^3\), \(Ax\in\mathbb R^5\) ; \(A^TA\) est de taille \(3\time
 
 La dimension de l'image (ou de l'espace ligne), et non simplement le nombre de lignes ou de colonnes.
 </details>
+
+
+<details><summary><strong>13 · A est de taille 4 × 3 et de rang 2. Quelles sont les dimensions de son noyau et de son noyau à gauche ?</strong></summary>
+
+Le théorème du rang donne nullité(A) = 3 − 2 = 1 et nullité(Aᵀ) = 4 − 2 = 2. Ces deux noyaux appartiennent à des espaces ambiants différents.
+</details>
+
+<details><summary><strong>14 · Une matrice représente une application de ℝ³ vers ℝ². Peut-elle être inversible ?</strong></summary>
+
+Non. Elle n'est pas carrée et ne peut donc pas établir une bijection entre ces espaces de dimension finie. Son rang est au plus 2 et son noyau est non trivial.
+</details>
+
+<details><summary><strong>15 · Pourquoi AB peut-il être défini alors que BA ne l'est pas ?</strong></summary>
+
+Le produit matriciel représente une composition. Les dimensions internes doivent correspondre dans chaque ordre ; la compatibilité est directionnelle, comme pour la composition de fonctions.
+</details>
+
+:::
+
+
 
 [Explication complète](vectors-matrices.qmd) · [Fiche visuelle](vectors-matrices-cheat-sheet.qmd) · [English](../../../../topics/foundations/linear-algebra/vectors-matrices-flashcards.qmd)
