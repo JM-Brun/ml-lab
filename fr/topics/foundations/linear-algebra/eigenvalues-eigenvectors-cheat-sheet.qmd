@@ -8,6 +8,9 @@ lang: fr
 **Modèle mental :** un vecteur propre indique une direction préservée par une application linéaire carrée ; sa valeur propre est le facteur d'échelle signé.
 :::
 
+
+![Les directions propres restent invariantes ; leur échelle peut changer.](../../../assets/diagrams/eigendirections.svg){width=100%}
+
 ## Définition et calcul
 
 ```{mermaid}
