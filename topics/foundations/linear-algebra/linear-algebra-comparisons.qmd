@@ -84,3 +84,5 @@ In floating-point computation, tiny singular values may reflect rounding, measur
 3. **“A matrix has one numerical rank.”** Its reported numerical rank depends on the tolerance and data precision.
 
 [Vectors and matrices](vectors-matrices-cheat-sheet.qmd) · [Eigenvalues](eigenvalues-eigenvectors-cheat-sheet.qmd) · [SVD](svd-cheat-sheet.qmd) · [PCA](../../representation/pca-cheat-sheet.qmd)
+
+[Français](../../../fr/topics/foundations/linear-algebra/linear-algebra-comparisons.qmd)
