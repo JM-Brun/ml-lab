@@ -1,0 +1,62 @@
+---
+title: "Vectors and matrices — visual cheat sheet"
+subtitle: "Spaces, maps, subspaces and dimensions at a glance"
+---
+
+::: {.callout-tip .key-takeaway}
+**Mental model:** a matrix is a coordinate representation of a linear map. Its columns are the images of the input basis vectors.
+:::
+
+## The map
+
+```{mermaid}
+flowchart LR
+ x["Input x ∈ ℝⁿ"] --> A["A: linear map"]
+ A --> y["Output Ax ∈ ℝᵐ"]
+ A --> c["Columns: images of basis vectors"]
+```
+
+For (A\in\mathbb R^{m\times n}), (A: \mathbb R^n\to\mathbb R^m).
+
+## The four fundamental subspaces
+
+| Subspace | Definition | Lives in | Meaning |
+|---|---|---|---|
+| Column space | \(\mathcal C(A)\) | \(\mathbb R^m\) | Reachable outputs |
+| Null space | \(\mathcal N(A)\) | \(\mathbb R^n\) | Inputs mapped to zero |
+| Row space | \(\mathcal C(A^T)\) | \(\mathbb R^n\) | Independent input constraints |
+| Left null space | \(\mathcal N(A^T)\) | \(\mathbb R^m\) | Vectors orthogonal to every column |
+
+## Essential identities
+
+- **Rank–nullity:** \(\operatorname{rank}(A)+\dim\mathcal N(A)=n\).
+- **Orthogonal complements:** \(\mathcal N(A)=\mathcal C(A^T)^\perp\), and \(\mathcal N(A^T)=\mathcal C(A)^\perp\).
+- **Composition:** if dimensions match, \(BAx=B(Ax)\); multiplication acts right to left.
+- **Orthogonal matrix:** \(Q^TQ=I\); preserves inner products, lengths and angles.
+
+## Dimension check
+
+| Expression | Dimensions |
+|---|---|
+| \(A\) | \(m\times n\) |
+| \(x\) | \(n\times1\) |
+| \(Ax\) | \(m\times1\) |
+| \(A^T\) | \(n\times m\) |
+| \(A^TA\) | \(n\times n\) |
+
+## Do not confuse
+
+- A vector with its coordinates in a chosen basis.
+- The null space with the left null space.
+- Linear maps with affine maps (x\mapsto Ax+b), when (b\ne0).
+- Rank with the number of rows or columns: rank is the dimension of the image.
+
+## 20-second recall
+
+1. Check the domain and codomain from matrix dimensions.
+2. Read columns as images of input basis vectors.
+3. Identify image, kernel and rank.
+4. Check dimensions before multiplying.
+5. Interpret products as compositions.
+
+[Full explanation](vectors-matrices.qmd) · [Flashcards](vectors-matrices-flashcards.qmd) · [Français](../../../../fr/topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd)
