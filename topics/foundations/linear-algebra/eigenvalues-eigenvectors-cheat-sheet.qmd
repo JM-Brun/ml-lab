@@ -1,0 +1,92 @@
+---
+title: "Eigenvalues & eigenvectors — visual cheat sheet"
+subtitle: "Invariant directions, spectral structure and what eigenvalues actually tell you"
+---
+
+::: {.callout-warning}
+**Status: pedagogical draft.** Original synthesis; the source shortlist remains under review in [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788).
+:::
+
+::: {.callout-tip .key-takeaway}
+**Mental model:** an eigenvector identifies an invariant direction of a square linear map; its eigenvalue is the signed scaling on that direction.
+:::
+
+## The defining relation
+
+```{mermaid}
+flowchart LR
+ v["v ≠ 0"] --> A["Apply A"]
+ A --> av["Av = λv"]
+ av --> line["Same one-dimensional subspace"]
+ av --> scale["λ: signed scaling"]
+```
+
+\[
+Av=\lambda v
+\qquad\Longleftrightarrow\qquad
+(A-\lambda I)v=0.
+\]
+A nonzero solution exists exactly when \(\det(A-\lambda I)=0\).
+
+## From matrix to eigenspaces
+
+1. Find roots of the characteristic polynomial \(p_A(\lambda)=\det(A-\lambda I)\).
+2. For each eigenvalue, solve \((A-\lambda I)v=0\).
+3. The full solution space is the eigenspace \(E_\lambda=\ker(A-\lambda I)\).
+
+An eigenvector is never zero and is not unique: all its nonzero scalar multiples represent the same direction.
+
+## Multiplicity is not one concept
+
+| Notion | Definition | What it tells you |
+|---|---|---|
+| Algebraic multiplicity | Multiplicity as a root of \(p_A\) | How often the eigenvalue occurs in the characteristic polynomial |
+| Geometric multiplicity | \(\dim E_\lambda\) | Number of independent eigenvectors for that eigenvalue |
+
+\[
+1\le m_g(\lambda)\le m_a(\lambda).
+\]
+A matrix is diagonalizable over a field iff it has a basis of eigenvectors over that field. A repeated eigenvalue does not by itself imply failure of diagonalization.
+
+## The special power of symmetry
+
+```{mermaid}
+flowchart TB
+ S["A = Aᵀ (real symmetric)"] --> T["Spectral theorem"]
+ T --> Q["A = QΛQᵀ"]
+ Q --> O["Q orthogonal: QᵀQ = I"]
+ Q --> D["Real eigenvalues + orthonormal eigenbasis"]
+```
+
+For arbitrary matrices, eigenvalues may be complex and eigenvectors need not form a basis. For real symmetric matrices, all eigenvalues are real and an orthonormal eigenbasis exists. If the matrix is also positive semidefinite, eigenvalues are nonnegative.
+
+## Worked example
+
+\[
+A=\begin{bmatrix}3&0\\0&1\end{bmatrix}.
+\]
+The coordinate axes are invariant: \(e_1\) is scaled by 3 and \(e_2\) by 1. The eigenvalues are 3 and 1.
+
+## Where it appears in ML
+
+- Covariance matrices: eigenvectors are principal directions; eigenvalues are variances along them.
+- Quadratic forms and Hessians: eigenvalues describe curvature along orthogonal directions when the Hessian is symmetric.
+- Dynamical systems: eigenvalues help characterise local growth, decay and oscillation.
+- Numerical conditioning: spectral information helps diagnose sensitivity for suitable matrix classes.
+
+## Do not confuse
+
+- An eigenvector with a unique vector: it represents a direction / eigenspace.
+- Algebraic with geometric multiplicity.
+- Real matrices with matrices having only real eigenvalues.
+- The spectral theorem for symmetric matrices with a theorem for every square matrix.
+- Large eigenvalue with predictive importance.
+
+## Check yourself
+
+1. Can the zero vector be an eigenvector? **No.**
+2. What is the eigenspace? **\(\ker(A-\lambda I)\).**
+3. What extra property guarantees an orthonormal eigenbasis for a real matrix? **Symmetry.**
+4. Does a repeated eigenvalue imply non-diagonalizability? **No.**
+
+[Full explanation](eigenvalues-eigenvectors.qmd) · [Flashcards](eigenvalues-eigenvectors-flashcards.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd)

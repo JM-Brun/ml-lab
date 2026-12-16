@@ -1,0 +1,51 @@
+---
+title: "SVD — flashcards"
+subtitle: "Rappel actif sur la géométrie, les valeurs singulières, le rang et l'approximation"
+lang: fr
+---
+
+::: {.callout-warning}
+**Statut : brouillon pédagogique.** La revue des sources est suivie dans Wiki Knowledge PR #788.
+:::
+
+<details><summary><strong>1 · Quel est le sens géométrique de A = UΣVᵀ ?</strong></summary>
+
+Changer de coordonnées orthogonales à l'entrée, dilater selon des axes orthogonaux, puis exprimer la sortie dans des coordonnées orthogonales.
+</details>
+
+<details><summary><strong>2 · Où vivent les vecteurs singuliers droits et gauches ?</strong></summary>
+
+Les vecteurs droits (colonnes de V) appartiennent à l'espace d'entrée ; les vecteurs gauches (colonnes de U) à l'espace de sortie.
+</details>
+
+<details><summary><strong>3 · Quelle relation relie vecteurs et valeurs singulières ?</strong></summary>
+
+\(Av_i=\sigma_i u_i\), avec \(\sigma_i\ge0\).
+</details>
+
+<details><summary><strong>4 · Quel lien avec les valeurs propres ?</strong></summary>
+
+\(A^TA v_i=\sigma_i^2v_i\) et \(AA^Tu_i=\sigma_i^2u_i\).
+</details>
+
+<details><summary><strong>5 · SVD économique ou compacte en rang ?</strong></summary>
+
+La forme économique conserve \(q=\min(m,n)\) triplets singuliers ; la forme compacte en rang ne garde que les \(r\) triplets non nuls si le rang exact vaut r. La SVD tronquée conserve un nombre choisi k de termes dominants.
+</details>
+
+<details><summary><strong>6 · Que garantit Eckart–Young–Mirsky ?</strong></summary>
+
+La SVD tronquée fournit la meilleure approximation de rang au plus k en normes spectrale et de Frobenius.
+</details>
+
+<details><summary><strong>7 · Pourquoi éviter de calculer la SVD via AᵀA ?</strong></summary>
+
+Former \(A^TA\) élève au carré le conditionnement et peut dégrader la précision numérique.
+</details>
+
+<details><summary><strong>8 · Quel est le lien avec l'ACP ?</strong></summary>
+
+Pour des données centrées avec observations en lignes, les vecteurs singuliers droits sont les directions principales ; les valeurs propres de covariance valent \(\sigma_i^2/(n-1)\).
+</details>
+
+[Fiche visuelle](svd-cheat-sheet.qmd) · [Explication complète](svd.qmd) · [English](../../../../topics/foundations/linear-algebra/svd-flashcards.qmd)

@@ -1,0 +1,93 @@
+---
+title: "SVD — fiche visuelle"
+subtitle: "Toute matrice comme changements orthogonaux de coordonnées, dilatation et structure de bas rang"
+lang: fr
+---
+
+::: {.callout-warning}
+**Statut : brouillon pédagogique.** Synthèse originale ; la sélection de sources reste en revue dans [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788).
+:::
+
+::: {.callout-tip .key-takeaway}
+**Modèle mental :** la SVD décompose une application en changement orthogonal de coordonnées à l'entrée, dilatations non négatives selon des axes, puis changement orthogonal à la sortie.
+:::
+
+## La géométrie en trois étapes
+
+```{mermaid}
+flowchart LR
+ x["x ∈ ℝⁿ"] --> V["Vᵀ : coordonnées d'entrée"]
+ V --> S["Σ : dilater les axes"]
+ S --> U["U : coordonnées de sortie"]
+ U --> y["Ax ∈ ℝᵐ"]
+```
+
+\[
+A=U\Sigma V^T.
+\]
+Pour une matrice réelle, \(U\) et \(V\) sont orthogonales ; les valeurs singulières de \(\Sigma\) sont positives ou nulles. Pour une matrice complexe, la transposée est remplacée par l'adjointe.
+
+## Trois objets, trois rôles
+
+| Objet | Espace | Interprétation |
+|---|---|---|
+| Vecteurs singuliers droits \(v_i\) | Entrée | Directions testées par l'application |
+| Valeurs singulières \(\sigma_i\ge0\) | — | Facteurs de dilatation, ordonnés décroissants |
+| Vecteurs singuliers gauches \(u_i\) | Sortie | Directions des images correspondantes |
+
+\[
+Av_i=\sigma_i u_i.
+\]
+
+## SVD complète, économique et compacte en rang : trois conventions
+
+| Forme | Dimensions (\(m\times n\), rang \(r\)) | Objectif |
+|---|---|---|
+| SVD complète | \(U:m\times m,\;V:n\times n\) | Bases orthogonales complètes |
+| SVD mince / économique | Conserver \(q=\min(m,n)\) colonnes | Réduire le stockage sans supprimer le spectre singulier complet |
+| SVD compacte de rang | Conserver les \(r\) directions singulières non nulles | Factorisation exacte minimale si le rang exact vaut \(r\) |
+
+En calcul flottant, le rang exact est souvent remplacé par un **rang numérique**, défini avec une tolérance. La SVD tronquée ne conserve que les \(k\) premières directions : elle approxime volontairement la matrice.
+
+## Approximation de bas rang
+
+\[
+A=\sum_{i=1}^{r}\sigma_i u_iv_i^T,
+\qquad
+A_k=\sum_{i=1}^{k}\sigma_i u_iv_i^T.
+\]
+
+Le théorème d'Eckart–Young–Mirsky garantit que \(A_k\) minimise l'erreur parmi les matrices de rang au plus \(k\), en normes spectrale et de Frobenius. En norme de Frobenius :
+\[
+\|A-A_k\|_F^2=\sum_{i=k+1}^{r}\sigma_i^2.
+\]
+
+```{mermaid}
+flowchart TB
+ A["Matrice A"] --> D["SVD : σ₁ ≥ σ₂ ≥ …"]
+ D --> K["Garder les k premiers termes"]
+ K --> Ak["Aₖ : rang ≤ k"]
+ D --> E["Queue écartée"]
+ E --> Err["Erreur de reconstruction"]
+```
+
+## Lien avec valeurs propres et ACP
+
+\[
+A^TAv_i=\sigma_i^2v_i,
+\qquad
+AA^Tu_i=\sigma_i^2u_i.
+\]
+Pour des données centrées \(X_c\) (observations en lignes), les vecteurs singuliers droits sont les directions de l'ACP et les valeurs propres de covariance empirique valent \(\sigma_i^2/(n-1)\).
+
+Cette identité explique la théorie ; former explicitement \(A^TA\) n'est généralement pas la meilleure méthode numérique, car cela élève au carré le conditionnement.
+
+## Vérification rapide
+
+1. La SVD exige-t-elle une matrice carrée ? **Non.**
+2. Quels vecteurs appartiennent à l'espace d'entrée ? **Les vecteurs singuliers droits (colonnes de V).**
+3. Les valeurs singulières sont-elles signées ? **Non, elles sont non négatives.**
+4. La SVD économique supprime-t-elle nécessairement des valeurs singulières non nulles ? **Non.**
+5. Qu'optimise la SVD tronquée ? **La meilleure approximation de rang au plus k en normes spectrale et de Frobenius.**
+
+[Explication complète](svd.qmd) · [Flashcards](svd-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/svd-cheat-sheet.qmd)

@@ -7,6 +7,11 @@ subtitle: "A universal orthogonal factorisation of a matrix"
 **Status: pedagogical draft.** The source shortlist is proposed in [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788). Numerical-analysis review remains open.
 :::
 
+## Revision artefacts
+
+- [Visual cheat sheet](svd-cheat-sheet.qmd)
+- [Flashcards — active recall](svd-flashcards.qmd)
+
 ## 1. Why SVD?
 
 Eigen-decomposition does not provide an orthogonal diagonalisation for every matrix. The singular value decomposition exists for every real or complex matrix, including rectangular and rank-deficient matrices.

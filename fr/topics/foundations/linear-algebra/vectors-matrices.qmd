@@ -8,6 +8,11 @@ lang: fr
 **Statut : brouillon pédagogique.** La sélection de sources est proposée dans [Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789). La revue mathématique reste à effectuer.
 :::
 
+## Supports de révision
+
+- [Fiche visuelle](vectors-matrices-cheat-sheet.qmd)
+- [Flashcards — rappel actif](vectors-matrices-flashcards.qmd)
+
 ## 1. L'idée centrale
 
 Un vecteur représente un élément d'un espace vectoriel. Une matrice représente une application linéaire entre espaces de coordonnées. Pour $A\in\mathbb R^{m\times n}$, l'application $x\mapsto Ax$ transforme un vecteur de $\mathbb R^n$ en un vecteur de $\mathbb R^m$.

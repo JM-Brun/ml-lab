@@ -1,0 +1,80 @@
+---
+title: "Vecteurs et matrices — fiche visuelle"
+subtitle: "Espaces, applications, dimensions et géométrie de l'algèbre matricielle"
+lang: fr
+---
+
+::: {.callout-warning}
+**Statut : brouillon pédagogique.** Synthèse originale ; la sélection de sources est encore en revue dans [Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789).
+:::
+
+::: {.callout-tip .key-takeaway}
+**Modèle mental :** les vecteurs appartiennent à des espaces ; une matrice représente une application linéaire dans des bases choisies. Le produit matriciel compose des applications.
+:::
+
+## Une application, trois lectures
+
+```{mermaid}
+flowchart LR
+ x["Entrée x ∈ ℝⁿ"] --> A["A : ℝⁿ → ℝᵐ"]
+ A --> y["Sortie Ax ∈ ℝᵐ"]
+ A --> c["Colonne j = A eⱼ"]
+ c --> v["Image du vecteur de base eⱼ"]
+```
+
+Pour \(A\in\mathbb R^{m\times n}\), l'entrée possède (n) coordonnées et la sortie (m). Les colonnes de (A) sont les images des vecteurs de la base d'entrée.
+
+## Les quatre sous-espaces fondamentaux
+
+| Sous-espace | Appartient à | Interprétation |
+|---|---:|---|
+| Espace colonne \(\mathcal C(A)\) | \(\mathbb R^m\) | Sorties atteignables |
+| Noyau \(\mathcal N(A)\) | \(\mathbb R^n\) | Entrées envoyées sur zéro |
+| Espace ligne \(\mathcal C(A^T)\) | \(\mathbb R^n\) | Directions d'entrée détectées |
+| Noyau à gauche \(\mathcal N(A^T)\) | \(\mathbb R^m\) | Directions orthogonales à toutes les colonnes |
+
+```{mermaid}
+flowchart TB
+ A["A : ℝⁿ → ℝᵐ"] --> R["rang r"]
+ R --> C["dim Im(A) = r"]
+ R --> N["dim Ker(A) = n − r"]
+ R --> L["dim Ker(Aᵀ) = m − r"]
+```
+
+Théorème du rang : \(\operatorname{rang}(A)+\operatorname{nullité}(A)=n\).
+
+## Les dimensions comme système de types
+
+| Expression | Dimensions requises | Résultat |
+|---|---|---|
+| \(Ax\) | \((m\times n)(n\times1)\) | \(m\times1\) |
+| \(BA\) | \((p\times m)(m\times n)\) | \(p\times n\) |
+| \(A^T\) | \(m\times n\) | \(n\times m\) |
+| \(A^TA\) | \((n\times m)(m\times n)\) | \(n\times n\) |
+
+Si \(A:U\to V\) et \(B:V\to W\), alors \(BA:U\to W\) : on lit la composition de droite à gauche. En général, \(AB\ne BA\).
+
+## Géométrie à retenir
+
+- **Engendré :** ensemble des combinaisons linéaires d'une famille.
+- **Base :** famille libre et génératrice ; les coordonnées dépendent de la base choisie.
+- **Rang :** nombre de directions indépendantes dans l'image.
+- **Matrice orthogonale :** \(Q^TQ=I\) ; conserve longueurs et angles.
+- **Affine ou linéaire :** \(Ax+b\) est linéaire seulement si \(b=0\).
+
+## Mini-exemple
+
+Pour \(A=\begin{bmatrix}1&2\\0&1\\1&1\end{bmatrix}\) et \(x=(2,-1)^T\),
+\[
+Ax=2(1,0,1)^T-(2,1,1)^T=(0,-1,1)^T.
+\]
+La sortie est une combinaison linéaire des colonnes, pondérées par les coordonnées de l'entrée.
+
+## Vérification rapide
+
+1. Une matrice \(m\times n\) agit de quel espace vers quel espace ? **De \(\mathbb R^n\) vers \(\mathbb R^m\).**
+2. Quel sous-espace contient les entrées envoyées sur zéro ? **Le noyau.**
+3. Pourquoi \(BA\) signifie-t-il « A puis B » ? **L'application la plus à droite agit en premier.**
+4. Le rang colonne maximal implique-t-il un noyau trivial ? **Oui, par le théorème du rang.**
+
+[Explication complète](vectors-matrices.qmd) · [Flashcards](vectors-matrices-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd)

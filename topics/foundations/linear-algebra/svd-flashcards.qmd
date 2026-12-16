@@ -1,0 +1,50 @@
+---
+title: "SVD — flashcards"
+subtitle: "Active recall on geometry, singular values, rank and approximation"
+---
+
+::: {.callout-warning}
+**Status: pedagogical draft.** Source review is tracked in Wiki Knowledge PR #788.
+:::
+
+<details><summary><strong>1 · What is the geometric meaning of A = UΣVᵀ?</strong></summary>
+
+Change to orthogonal input coordinates, scale along orthogonal axes, then express the output in orthogonal output coordinates.
+</details>
+
+<details><summary><strong>2 · Where do right and left singular vectors live?</strong></summary>
+
+Right singular vectors (columns of V) live in the input space; left singular vectors (columns of U) live in the output space.
+</details>
+
+<details><summary><strong>3 · What equation links singular vectors and singular values?</strong></summary>
+
+\(Av_i=\sigma_i u_i\), with \(\sigma_i\ge0\).
+</details>
+
+<details><summary><strong>4 · What is the relation to eigenvalues?</strong></summary>
+
+\(A^TA v_i=\sigma_i^2v_i\) and \(AA^Tu_i=\sigma_i^2u_i\).
+</details>
+
+<details><summary><strong>5 · Thin/economy vs rank-compact SVD?</strong></summary>
+
+Thin/economy keeps \(q=\min(m,n)\) singular triplets; rank-compact keeps only the \(r\) nonzero triplets for exact rank r. Truncated SVD keeps a chosen leading k subset.
+</details>
+
+<details><summary><strong>6 · What does Eckart–Young–Mirsky guarantee?</strong></summary>
+
+The truncated SVD is a best rank-at-most-k approximation in spectral and Frobenius norms.
+</details>
+
+<details><summary><strong>7 · Why avoid computing SVD through AᵀA?</strong></summary>
+
+Forming \(A^TA\) squares the condition number and can worsen numerical accuracy.
+</details>
+
+<details><summary><strong>8 · What is the PCA connection?</strong></summary>
+
+For centred observations-by-features data, right singular vectors are principal directions; covariance eigenvalues equal \(\sigma_i^2/(n-1)\).
+</details>
+
+[Visual cheat sheet](svd-cheat-sheet.qmd) · [Full explanation](svd.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/svd-flashcards.qmd)

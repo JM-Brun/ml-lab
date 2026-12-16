@@ -1,0 +1,50 @@
+---
+title: "Vectors & matrices — flashcards"
+subtitle: "Active recall on spaces, maps, rank and dimensions"
+---
+
+::: {.callout-warning}
+**Status: pedagogical draft.** Cards complement the full explanation; source review is tracked in Wiki Knowledge PR #789.
+:::
+
+<details><summary><strong>1 · What does an m × n matrix represent?</strong></summary>
+
+A linear map from \(\mathbb R^n\) to \(\mathbb R^m\), once bases are chosen.
+</details>
+
+<details><summary><strong>2 · What do the columns of A represent?</strong></summary>
+
+The images of the input basis vectors. Consequently, \(Ax\) is the linear combination of columns weighted by coordinates of \(x\).
+</details>
+
+<details><summary><strong>3 · What is the difference between a vector and its coordinates?</strong></summary>
+
+A vector is an abstract element of a vector space; its coordinate tuple depends on the selected basis.
+</details>
+
+<details><summary><strong>4 · What does the null space contain?</strong></summary>
+
+All inputs \(x\) such that \(Ax=0\). It measures directions collapsed by the map.
+</details>
+
+<details><summary><strong>5 · State rank–nullity for A with n columns.</strong></summary>
+
+\(\operatorname{rank}(A)+\dim\ker(A)=n\).
+</details>
+
+<details><summary><strong>6 · Why is BA read as “A, then B”?</strong></summary>
+
+Matrix products represent composition; the rightmost map acts first.
+</details>
+
+<details><summary><strong>7 · What does an orthogonal matrix preserve?</strong></summary>
+
+Inner products, Euclidean lengths and angles, since \(Q^TQ=I\).
+</details>
+
+<details><summary><strong>8 · When is Ax + b linear?</strong></summary>
+
+Only when \(b=0\). A nonzero bias makes the map affine.
+</details>
+
+[Visual cheat sheet](vectors-matrices-cheat-sheet.qmd) · [Full explanation](vectors-matrices.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/vectors-matrices-flashcards.qmd)
