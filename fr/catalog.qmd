@@ -31,4 +31,6 @@ lang: fr
 | Arbres de décision | Supervisé | Critères de séparation |
 | Forêts aléatoires | Ensembles | Bagging et réduction de variance |
 
+Les quatre sujets de fondations et de représentation disposent désormais de fiches d'apprentissage, de fiches visuelles et de flashcards en français et en anglais. Ces ressources originales restent des brouillons en attente de revue mathématique, pédagogique et documentaire.
+
 [English version](../catalog.qmd)
