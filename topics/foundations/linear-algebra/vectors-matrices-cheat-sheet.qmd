@@ -8,7 +8,7 @@ subtitle: "Spaces, maps, dimensions and the geometry behind matrix algebra"
 :::
 
 ::: {.callout-tip .key-takeaway}
-**Mental model:** vectors are points/directions in spaces; a matrix is the coordinate representation of a linear map. Matrix multiplication composes maps.
+**Mental model:** vectors are elements of vector spaces, often visualised as displacements or directions. A matrix represents a linear map in chosen bases; matrix multiplication composes maps.
 :::
 
 ## One map, three views
@@ -21,7 +21,7 @@ flowchart LR
  c --> v["Image of basis vector eⱼ"]
 ```
 
-For (A\in\mathbb R^{m\times n}), the input has (n) coordinates and the output has (m). The columns of (A) are the images of the input basis vectors.
+For \(A\in\mathbb R^{m\times n}\), the input has \(n\) coordinates and the output has \(m\). The columns of \(A\) are the images of the input basis vectors.
 
 ## The four fundamental subspaces
 
@@ -41,6 +41,16 @@ flowchart TB
 ```
 
 Rank–nullity: \(\operatorname{rank}(A)+\operatorname{nullity}(A)=n\).
+
+The four spaces are linked by orthogonality:
+
+\[
+\operatorname{Row}(A)=\ker(A)^\perp,
+\qquad
+\operatorname{Col}(A)=\ker(A^T)^\perp.
+\]
+
+Thus the input space splits into directions the map can detect and directions it annihilates; the output space splits into reachable outputs and directions orthogonal to every reachable output.
 
 ## Dimensions are a type system
 
