@@ -267,4 +267,4 @@ The centred data matrix has rank one, so its covariance has exactly one positive
 
 ---
 
-[Visual cheat sheets](../../foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd) · [PCA cheat sheet](../pca-cheat-sheet.qmd)
+[Visual cheat sheets](../../foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd) · [PCA cheat sheet](../../representation/pca-cheat-sheet.qmd)
