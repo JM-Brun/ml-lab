@@ -75,7 +75,7 @@ The matrix is singular: it has a nontrivial kernel and is not invertible.
 
 <details><summary><strong>14 · Why can eigenvectors be unstable near repeated eigenvalues?</strong></summary>
 
-When eigenvalues are clustered, small perturbations can rotate individual eigenvectors substantially; the invariant subspace may be the more stable object.
+When eigenvalues form a cluster separated from the rest of the spectrum, small perturbations can still rotate individual eigenvectors substantially, while the associated invariant subspace is often more stable.
 </details>
 
 <details><summary><strong>15 · What is the key limitation of diagonalisation?</strong></summary>
