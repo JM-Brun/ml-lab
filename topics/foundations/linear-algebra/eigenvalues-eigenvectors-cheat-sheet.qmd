@@ -7,6 +7,9 @@ subtitle: "Invariant directions, eigenspaces, multiplicity and the spectral theo
 **Mental model:** an eigenvector identifies a direction preserved by a square linear map; its eigenvalue is the signed scaling along that direction.
 :::
 
+
+![Eigenvector directions stay invariant; their scale may change.](../../../assets/diagrams/eigendirections.svg){width=100%}
+
 ## Definition and computation
 
 ```{mermaid}
