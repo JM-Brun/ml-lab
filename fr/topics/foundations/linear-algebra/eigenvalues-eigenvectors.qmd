@@ -8,6 +8,11 @@ lang: fr
 **Statut : brouillon pédagogique.** Les sources sont proposées dans [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788). La revue mathématique reste ouverte.
 :::
 
+## Ressources de révision
+
+- [Fiche visuelle](eigenvalues-eigenvectors-cheat-sheet.qmd)
+- [Flashcards — rappel actif](eigenvalues-eigenvectors-flashcards.qmd)
+
 ## 1. La question
 
 Pour une matrice carrée $A\in\mathbb R^{n\times n}$, un vecteur propre est un vecteur non nul dont l'image reste sur la même droite vectorielle :
