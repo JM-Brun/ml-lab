@@ -59,18 +59,18 @@ The SVD route avoids explicitly forming $X_c^TX_c$ and is often preferable numer
 ## A compact worked example
 
 Consider four centred observations in two features:
-$
+$$
 X_c=\begin{bmatrix}
 -1&0\\
 1&0\\
 0&-2\\
 0&2
 \end{bmatrix}.
-$
+$$
 With the sample covariance convention \(S=X_c^TX_c/(n-1)\):
-$
+$$
 S=\begin{bmatrix}2/3&0\\0&8/3\end{bmatrix}.
-$
+$$
 The first principal direction is \(e_2\), with eigenvalue \(8/3\); the second is \(e_1\), with eigenvalue \(2/3\). Keeping one component retains \((8/3)/(10/3)=80\%\) of the total variance. This is a reconstruction statement, not a guarantee of predictive usefulness.
 
 ## Explained variance
