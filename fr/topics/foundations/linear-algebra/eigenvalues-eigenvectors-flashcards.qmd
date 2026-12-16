@@ -1,0 +1,51 @@
+---
+title: "Valeurs propres et vecteurs propres — flashcards"
+subtitle: "Rappel actif sur les directions invariantes, multiplicités et symétrie"
+lang: fr
+---
+
+::: {.callout-warning}
+**Statut : brouillon pédagogique.** La revue des sources est suivie dans Wiki Knowledge PR #788.
+:::
+
+<details><summary><strong>1 · Quand v est-il un vecteur propre de A ?</strong></summary>
+
+Il est non nul et vérifie \(Av=\lambda v\) pour un scalaire \(\lambda\). La droite qu'il engendre est invariante par A.
+</details>
+
+<details><summary><strong>2 · Pourquoi apparaît det(A − λI) = 0 ?</strong></summary>
+
+Le système \((A-\lambda I)v=0\) possède une solution non nulle exactement lorsque cette matrice est singulière.
+</details>
+
+<details><summary><strong>3 · Qu'est-ce qu'un sous-espace propre ?</strong></summary>
+
+\(E_\lambda=\ker(A-\lambda I)\), qui contient zéro et tous les vecteurs propres associés à \(\lambda\).
+</details>
+
+<details><summary><strong>4 · Multiplicités algébrique et géométrique ?</strong></summary>
+
+La multiplicité algébrique est celle de la racine dans le polynôme caractéristique ; la multiplicité géométrique est la dimension du sous-espace propre.
+</details>
+
+<details><summary><strong>5 · Que faut-il pour être diagonalisable ?</strong></summary>
+
+Une base de vecteurs propres sur le corps considéré. Une valeur propre répétée n'empêche pas automatiquement la diagonalisation.
+</details>
+
+<details><summary><strong>6 · Que garantit le théorème spectral ?</strong></summary>
+
+Une matrice réelle symétrique possède des valeurs propres réelles et une base propre orthonormée : \(A=Q\Lambda Q^T\).
+</details>
+
+<details><summary><strong>7 · Pourquoi les valeurs propres d'une covariance sont-elles positives ou nulles ?</strong></summary>
+
+Une covariance est semi-définie positive : \(x^TSx\ge0\) pour tout x.
+</details>
+
+<details><summary><strong>8 · Que dit une valeur propre sur l'utilité prédictive ?</strong></summary>
+
+Rien à elle seule. Elle mesure une dilatation (ou une variance pour une covariance), pas la pertinence prédictive.
+</details>
+
+[Fiche visuelle](eigenvalues-eigenvectors-cheat-sheet.qmd) · [Explication complète](eigenvalues-eigenvectors.qmd) · [English](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors-flashcards.qmd)
