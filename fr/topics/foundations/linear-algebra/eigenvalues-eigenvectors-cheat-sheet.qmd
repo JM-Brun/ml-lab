@@ -12,7 +12,7 @@ lang: fr
 **Modèle mental :** un vecteur propre engendre un sous-espace invariant de dimension 1 pour une application linéaire carrée. Pour un couple propre réel, la valeur propre réelle donne le facteur d'échelle signé ; une valeur propre non réelle nécessite des vecteurs complexes (ou correspond à un plan réel invariant pour une paire conjuguée).
 :::
 
-![Les vecteurs propres restent sur leurs droites invariantes, tandis que leur longueur change.](../../../../assets/diagrams/eigendirections-geometry.svg){width=100%}
+![Les vecteurs propres restent sur leurs droites invariantes, tandis que leur longueur change.](../../../../assets/diagrams/eigendirections-geometry-fr.svg){width=100%}
 
 ## Relation fondamentale
 
@@ -63,30 +63,6 @@ flowchart TB
 
 Pour une matrice quelconque, les valeurs propres peuvent être complexes et les vecteurs propres ne forment pas nécessairement une base. Pour une matrice réelle symétrique, les valeurs propres sont réelles et une base orthonormée de vecteurs propres existe. Si elle est aussi semi-définie positive, ses valeurs propres sont non négatives.
 
-
-## Applications en ML
-
-- Matrices de covariance : vecteurs propres = directions principales ; valeurs propres = variances associées.
-- Formes quadratiques et hessiennes : les valeurs propres décrivent la courbure selon des directions orthogonales lorsque la hessienne est symétrique.
-- Systèmes dynamiques : elles aident à caractériser croissance, décroissance et oscillations locales.
-- Conditionnement numérique : l'information spectrale aide à diagnostiquer la sensibilité de certaines classes de matrices.
-
-## Ne pas confondre
-
-- Un vecteur propre et un vecteur unique : il représente une direction / un sous-espace.
-- Multiplicité algébrique et géométrique.
-- Matrice réelle et matrice dont toutes les valeurs propres sont réelles.
-- Théorème spectral des matrices symétriques et résultat valable pour toute matrice carrée.
-- Grande valeur propre et importance prédictive.
-
-## Vérification rapide
-
-1. Le vecteur nul peut-il être un vecteur propre ? **Non.**
-2. Quel est le sous-espace propre ? **\(\ker(A-\lambda I)\).**
-3. Quelle propriété garantit une base propre orthonormée dans le cas réel ? **La symétrie.**
-4. Une valeur propre répétée implique-t-elle une non-diagonalisabilité ? **Non.**
-
-
 ## Exemple calculé : deux directions non alignées sur les axes
 
 Prenons la matrice symétrique
@@ -110,6 +86,28 @@ Les deux droites invariantes sont perpendiculaires. La première est dilatée d'
 
 
 [Explication complète](eigenvalues-eigenvectors.qmd) · [Flashcards](eigenvalues-eigenvectors-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd)
+
+## Applications en ML
+
+- Matrices de covariance : vecteurs propres = directions principales ; valeurs propres = variances associées.
+- Formes quadratiques et hessiennes : les valeurs propres décrivent la courbure selon des directions orthogonales lorsque la hessienne est symétrique.
+- Systèmes dynamiques : elles aident à caractériser croissance, décroissance et oscillations locales.
+- Conditionnement numérique : l'information spectrale aide à diagnostiquer la sensibilité de certaines classes de matrices.
+
+## Ne pas confondre
+
+- Un vecteur propre et un vecteur unique : il représente une direction / un sous-espace.
+- Multiplicité algébrique et géométrique.
+- Matrice réelle et matrice dont toutes les valeurs propres sont réelles.
+- Théorème spectral des matrices symétriques et résultat valable pour toute matrice carrée.
+- Grande valeur propre et importance prédictive.
+
+## Vérification rapide
+
+1. Le vecteur nul peut-il être un vecteur propre ? **Non.**
+2. Quel est le sous-espace propre ? **\(\ker(A-\lambda I)\).**
+3. Quelle propriété garantit une base propre orthonormée dans le cas réel ? **La symétrie.**
+4. Une valeur propre répétée implique-t-elle une non-diagonalisabilité ? **Non.**
 
 ## Références mathématiques
 

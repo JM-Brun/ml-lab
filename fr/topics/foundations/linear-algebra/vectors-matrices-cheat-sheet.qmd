@@ -12,7 +12,7 @@ lang: fr
 **Modèle mental :** un vecteur est un élément d'un espace vectoriel, souvent visualisé comme un déplacement ou une direction. Une matrice représente une application linéaire dans des bases choisies ; le produit matriciel compose des applications.
 :::
 
-![Une application linéaire transforme une grille carrée en grille de parallélogrammes.](../../../../assets/diagrams/linear-map-geometry.svg){width=100%}
+![Une application linéaire transforme une grille carrée en grille de parallélogrammes.](../../../../assets/diagrams/linear-map-geometry-fr.svg){width=100%}
 
 ## Une application, trois lectures
 
@@ -74,15 +74,6 @@ Si \(A:U\to V\) et \(B:V\to W\), alors \(BA:U\to W\) : on lit la composition de 
 - **Matrice orthogonale :** \(Q^TQ=I\) ; conserve longueurs et angles.
 - **Affine ou linéaire :** \(Ax+b\) est linéaire seulement si \(b=0\).
 
-
-## Vérification rapide
-
-1. Une matrice \(m\times n\) agit de quel espace vers quel espace ? **De \(\mathbb R^n\) vers \(\mathbb R^m\).**
-2. Quel sous-espace contient les entrées envoyées sur zéro ? **Le noyau.**
-3. Pourquoi \(BA\) signifie-t-il « A puis B » ? **L'application la plus à droite agit en premier.**
-4. Le rang colonne maximal implique-t-il un noyau trivial ? **Oui, par le théorème du rang.**
-
-
 ## Exemple calculé pas à pas
 
 Posons
@@ -103,6 +94,13 @@ On peut aussi écrire \(Ax=2a_1-a_2\) : une combinaison linéaire des colonnes. 
 
 
 [Explication complète](vectors-matrices.qmd) · [Flashcards](vectors-matrices-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd)
+
+## Vérification rapide
+
+1. Une matrice \(m\times n\) agit de quel espace vers quel espace ? **De \(\mathbb R^n\) vers \(\mathbb R^m\).**
+2. Quel sous-espace contient les entrées envoyées sur zéro ? **Le noyau.**
+3. Pourquoi \(BA\) signifie-t-il « A puis B » ? **L'application la plus à droite agit en premier.**
+4. Le rang colonne maximal implique-t-il un noyau trivial ? **Oui, par le théorème du rang.**
 
 ## Références mathématiques
 
