@@ -37,7 +37,7 @@ Aligner les coordonnées d'entrée avec V, dilater selon des axes orthogonaux av
 
 <details><summary><strong>6 · Quel lien entre valeurs singulières et valeurs propres ?</strong></summary>
 
-\(\sigma_i=\sqrt{\lambda_i(A^TA)}\) ; les valeurs singulières sont non négatives.
+Les valeurs singulières non nulles sont les racines des valeurs propres non nulles de \(A^TA\) ; la complétion par des zéros dépend des dimensions. Elles sont non négatives.
 </details>
 
 <details><summary><strong>7 · Comment exprimer le rang avec les valeurs singulières ?</strong></summary>
