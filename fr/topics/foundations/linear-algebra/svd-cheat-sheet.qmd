@@ -1,0 +1,83 @@
+---
+title: "Décomposition en valeurs singulières — fiche visuelle"
+subtitle: "Toute matrice comme alignement, dilatation et réorientation orthogonales"
+lang: fr
+---
+
+::: {.callout-tip .key-takeaway}
+**Modèle mental :** la SVD décompose l'action d'une matrice en alignement des coordonnées d'entrée, dilatations non négatives par axe, puis réorientation de sortie.
+:::
+
+## Factorisation
+
+```{mermaid}
+flowchart LR
+ x["Entrée x"] --> V["Vᵀ : aligner"]
+ V --> S["Σ : dilater"]
+ S --> U["U : réorienter"]
+ U --> y["Sortie Ax"]
+```
+
+Pour \(A\in\mathbb R^{m\times n}\) :
+
+[
+A=U\Sigma V^T.
+]
+
+- \(U\) : directions orthonormées de sortie (vecteurs singuliers gauches).
+- \(V\) : directions orthonormées d'entrée (vecteurs singuliers droits).
+- \(\Sigma\) : valeurs singulières non négatives, triées par ordre décroissant.
+
+## Dimensions
+
+| Forme | U | Σ | V |
+|---|---:|---:|---:|
+| Complète | \(m\times m\) | \(m\times n\) | \(n\times n\) |
+| Compacte (rang r) | \(m\times r\) | \(r\times r\) | \(n\times r\) |
+
+## Relations essentielles
+
+[
+Av_i=\sigma_i u_i,\qquad
+A^TAv_i=\sigma_i^2v_i.
+]
+
+- Les valeurs singulières sont les racines des valeurs propres de \(A^TA\).
+- Le rang est le nombre de valeurs singulières non nulles (en arithmétique exacte).
+- Pour une matrice réelle, \(A^TA\) et \(AA^T\) sont symétriques semi-définies positives.
+
+## Approximation de faible rang
+
+[
+A_k=\sum_{i=1}^{k}\sigma_i u_iv_i^T,
+\qquad
+\|A-A_k\|_F^2=\sum_{i=k+1}^{r}\sigma_i^2.
+]
+
+La SVD tronquée fournit la meilleure approximation de rang au plus k en normes spectrale et de Frobenius (Eckart–Young–Mirsky).
+
+## Lien avec l'ACP
+
+Pour des données centrées \(X_c=U\Sigma V^T\) :
+
+[
+S=\frac{X_c^TX_c}{n-1}
+=V\frac{\Sigma^T\Sigma}{n-1}V^T,
+\qquad
+\lambda_i=\frac{\sigma_i^2}{n-1}.
+]
+
+Les vecteurs singuliers droits sont les directions principales de l'ACP.
+
+## Précaution numérique
+
+L'identité avec \(A^TA\) explique la théorie ; former explicitement \(A^TA\) n'est généralement pas la méthode recommandée pour calculer une SVD, car cela met le carré du conditionnement. Utiliser un algorithme SVD stable ; envisager des variantes tronquées ou randomisées si la taille le justifie.
+
+## Ne pas confondre
+
+- Vecteurs singuliers gauches (espace de sortie) et droits (espace d'entrée).
+- Valeurs singulières (non négatives) et valeurs propres signées.
+- SVD complète, compacte et tronquée.
+- Meilleure reconstruction de faible rang et meilleur modèle prédictif aval.
+
+[Explication complète](svd.qmd) · [Flashcards](svd-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/svd-cheat-sheet.qmd)
