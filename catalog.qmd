@@ -34,4 +34,4 @@ The first set is deliberately small. It tests the editorial model across mathema
 | [Decision trees](topics/supervised-learning/decision-trees.qmd) | Supervised | Interpretable model with explicit splitting criteria |
 | [Random forests](topics/ensemble-learning/random-forests.qmd) | Ensemble | Introduces bagging and variance reduction |
 
-The four linear-algebra and PCA pages now contain substantive pedagogical drafts and compact revision tables. They remain explicitly marked as drafts pending mathematical and documentary review; the remaining pilot links are planned locations.
+The four foundations and representation topics now pair their learning sheets with bilingual visual cheat sheets and active-recall flashcards. These revision artefacts are original ML Lab material and remain drafts pending mathematical, pedagogical and documentary review. The remaining pilot links are planned locations.
