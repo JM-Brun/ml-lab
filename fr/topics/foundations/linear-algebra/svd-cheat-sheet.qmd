@@ -8,6 +8,9 @@ lang: fr
 **Modèle mental :** la SVD décompose l'action d'une matrice en alignement des coordonnées d'entrée, dilatations non négatives par axe, puis réorientation de sortie.
 :::
 
+
+![SVD : rotation d'entrée, dilatation par les valeurs singulières, rotation de sortie.](../../../assets/diagrams/svd-geometry.svg){width=100%}
+
 ## Factorisation
 
 ```{mermaid}
