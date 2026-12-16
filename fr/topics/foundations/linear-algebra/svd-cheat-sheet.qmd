@@ -20,13 +20,18 @@ flowchart LR
 
 Pour \(A\in\mathbb R^{m\times n}\) :
 
-[
+
+$
 A=U\Sigma V^T.
-]
+$
 
 - \(U\) : directions orthonormées de sortie (vecteurs singuliers gauches).
 - \(V\) : directions orthonormées d'entrée (vecteurs singuliers droits).
 - \(\Sigma\) : valeurs singulières non négatives, triées par ordre décroissant.
+
+## Un exemple calculé
+
+Prenons \(A=\begin{bmatrix}3&0\\0&1\end{bmatrix}\). Une SVD valide est \(U=V=I\), \(\Sigma=\operatorname{diag}(3,1)\). Le cercle unité devient une ellipse : le premier axe est dilaté par 3, le second par 1. Pour une matrice générale, les bases orthogonales d'entrée et de sortie diffèrent.
 
 ## Dimensions
 
@@ -37,10 +42,11 @@ A=U\Sigma V^T.
 
 ## Relations essentielles
 
-[
+
+$
 Av_i=\sigma_i u_i,\qquad
 A^TAv_i=\sigma_i^2v_i.
-]
+$
 
 - Les valeurs singulières sont les racines des valeurs propres de \(A^TA\).
 - Le rang est le nombre de valeurs singulières non nulles (en arithmétique exacte).
@@ -48,11 +54,12 @@ A^TAv_i=\sigma_i^2v_i.
 
 ## Approximation de faible rang
 
-[
+
+$
 A_k=\sum_{i=1}^{k}\sigma_i u_iv_i^T,
 \qquad
 \|A-A_k\|_F^2=\sum_{i=k+1}^{r}\sigma_i^2.
-]
+$
 
 La SVD tronquée fournit la meilleure approximation de rang au plus k en normes spectrale et de Frobenius (Eckart–Young–Mirsky).
 
@@ -60,12 +67,13 @@ La SVD tronquée fournit la meilleure approximation de rang au plus k en normes 
 
 Pour des données centrées \(X_c=U\Sigma V^T\) :
 
-[
+
+$
 S=\frac{X_c^TX_c}{n-1}
 =V\frac{\Sigma^T\Sigma}{n-1}V^T,
 \qquad
 \lambda_i=\frac{\sigma_i^2}{n-1}.
-]
+$
 
 Les vecteurs singuliers droits sont les directions principales de l'ACP.
 
