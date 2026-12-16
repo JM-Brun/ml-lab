@@ -36,7 +36,7 @@ Align input coordinates with V, stretch along orthogonal axes with Σ, then expr
 
 <details><summary><strong>6 · How are singular values related to eigenvalues?</strong></summary>
 
-\(\sigma_i=\sqrt{\lambda_i(A^TA)}\); singular values are nonnegative.
+The nonzero singular values are square roots of the nonzero eigenvalues of \(A^TA\); zero-padding depends on dimensions. Singular values are nonnegative.
 </details>
 
 <details><summary><strong>7 · What is the rank in terms of singular values?</strong></summary>
