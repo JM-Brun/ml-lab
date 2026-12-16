@@ -61,7 +61,7 @@ Au nombre de valeurs singulières strictement positives (ou de triplets singulie
 
 <details><summary><strong>11 · Que devient le noyau dans la SVD ?</strong></summary>
 
-Les vecteurs singuliers droits associés aux valeurs singulières nulles engendrent le noyau de $A$.
+Dans une SVD complète, les vecteurs singuliers droits associés aux valeurs singulières nulles engendrent $\ker(A)$. Une SVD économique d'une matrice large peut omettre certaines de ces directions du noyau.
 </details>
 
 <details><summary><strong>12 · Quelle est la norme spectrale de A ?</strong></summary>
