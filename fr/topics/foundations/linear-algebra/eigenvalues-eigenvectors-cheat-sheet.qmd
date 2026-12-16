@@ -1,0 +1,93 @@
+---
+title: "Valeurs propres et vecteurs propres — fiche visuelle"
+subtitle: "Directions invariantes, structure spectrale et interprétation des valeurs propres"
+lang: fr
+---
+
+::: {.callout-warning}
+**Statut : brouillon pédagogique.** Synthèse originale ; la sélection de sources reste en revue dans [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788).
+:::
+
+::: {.callout-tip .key-takeaway}
+**Modèle mental :** un vecteur propre identifie une direction invariante d'une application linéaire carrée ; sa valeur propre est le facteur d'échelle signé sur cette direction.
+:::
+
+## Relation fondamentale
+
+```{mermaid}
+flowchart LR
+ v["v ≠ 0"] --> A["Appliquer A"]
+ A --> av["Av = λv"]
+ av --> line["Même droite vectorielle"]
+ av --> scale["λ : facteur signé"]
+```
+
+\[
+Av=\lambda v
+\qquad\Longleftrightarrow\qquad
+(A-\lambda I)v=0.
+\]
+Une solution non nulle existe exactement lorsque \(\det(A-\lambda I)=0\).
+
+## De la matrice aux sous-espaces propres
+
+1. Trouver les racines du polynôme caractéristique \(p_A(\lambda)=\det(A-\lambda I)\).
+2. Pour chaque valeur propre, résoudre \((A-\lambda I)v=0\).
+3. L'ensemble des solutions forme le sous-espace propre \(E_\lambda=\ker(A-\lambda I)\).
+
+Un vecteur propre est non nul et n'est pas unique : tous ses multiples non nuls représentent la même direction.
+
+## La multiplicité a deux sens
+
+| Notion | Définition | Interprétation |
+|---|---|---|
+| Multiplicité algébrique | Multiplicité comme racine de \(p_A\) | Nombre d'occurrences dans le polynôme caractéristique |
+| Multiplicité géométrique | \(\dim E_\lambda\) | Nombre de vecteurs propres indépendants associés |
+
+\[
+1\le m_g(\lambda)\le m_a(\lambda).
+\]
+Une matrice est diagonalisable sur un corps si et seulement si elle possède une base de vecteurs propres sur ce corps. Une valeur propre répétée n'implique pas à elle seule une non-diagonalisabilité.
+
+## Le cas privilégié des matrices symétriques
+
+```{mermaid}
+flowchart TB
+ S["A = Aᵀ (réelle symétrique)"] --> T["Théorème spectral"]
+ T --> Q["A = QΛQᵀ"]
+ Q --> O["Q orthogonale : QᵀQ = I"]
+ Q --> D["Valeurs propres réelles + base orthonormée"]
+```
+
+Pour une matrice quelconque, les valeurs propres peuvent être complexes et les vecteurs propres ne forment pas nécessairement une base. Pour une matrice réelle symétrique, les valeurs propres sont réelles et une base orthonormée de vecteurs propres existe. Si elle est aussi semi-définie positive, ses valeurs propres sont non négatives.
+
+## Exemple
+
+\[
+A=\begin{bmatrix}3&0\\0&1\end{bmatrix}.
+\]
+Les axes de coordonnées sont invariants : \(e_1\) est multiplié par 3 et \(e_2\) par 1. Les valeurs propres sont 3 et 1.
+
+## Applications en ML
+
+- Matrices de covariance : vecteurs propres = directions principales ; valeurs propres = variances associées.
+- Formes quadratiques et hessiennes : les valeurs propres décrivent la courbure selon des directions orthogonales lorsque la hessienne est symétrique.
+- Systèmes dynamiques : elles aident à caractériser croissance, décroissance et oscillations locales.
+- Conditionnement numérique : l'information spectrale aide à diagnostiquer la sensibilité de certaines classes de matrices.
+
+## Ne pas confondre
+
+- Un vecteur propre et un vecteur unique : il représente une direction / un sous-espace.
+- Multiplicité algébrique et géométrique.
+- Matrice réelle et matrice dont toutes les valeurs propres sont réelles.
+- Théorème spectral des matrices symétriques et résultat valable pour toute matrice carrée.
+- Grande valeur propre et importance prédictive.
+
+## Vérification rapide
+
+1. Le vecteur nul peut-il être un vecteur propre ? **Non.**
+2. Quel est le sous-espace propre ? **\(\ker(A-\lambda I)\).**
+3. Quelle propriété garantit une base propre orthonormée dans le cas réel ? **La symétrie.**
+4. Une valeur propre répétée implique-t-elle une non-diagonalisabilité ? **Non.**
+
+[Explication complète](eigenvalues-eigenvectors.qmd) · [Flashcards](eigenvalues-eigenvectors-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd)
