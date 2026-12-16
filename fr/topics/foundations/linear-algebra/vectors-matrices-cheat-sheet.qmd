@@ -17,7 +17,11 @@ flowchart LR
  A --> c["Colonnes : images des vecteurs de base"]
 ```
 
-Pour (A\in\mathbb R^{m\times n}), (A: \mathbb R^n\to\mathbb R^m).
+Pour \(A\in\mathbb R^{m\times n}\), l'application est \(A:\mathbb R^n\to\mathbb R^m\).
+
+## Un exemple en deux lignes
+
+Soit \(A=\begin{bmatrix}1&0\\0&2\\0&0\end{bmatrix}\) et \(x=(3,4)^T\). Alors \(Ax=(3,8,0)^T\) : l'entrée a deux coordonnées, la sortie trois. L'image est un plan de \(\mathbb R^3\) et le noyau est \(\{0\}\).
 
 ## Les quatre sous-espaces fondamentaux
 
