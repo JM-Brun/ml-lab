@@ -83,12 +83,6 @@ Av_2=\begin{bmatrix}1\\-1\end{bmatrix}=v_2.
 \]
 The two invariant lines are perpendicular. The first is stretched by 3; the second is unchanged. Normalising the vectors gives an orthonormal eigenbasis, as guaranteed by the spectral theorem for real symmetric matrices.
 
-## Mathematical references
-
-- Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5th ed.: eigenvalues, eigenvectors and the spectral theorem.
-- Gene H. Golub and Charles F. Van Loan, *[Matrix Computations](https://www.press.jhu.edu/books/title/10678/matrix-computations)*, 4th ed., Chapter 8: symmetric eigenvalue problems and numerical algorithms.
-
-
 ## Where it appears in ML
 
 - Covariance matrices: eigenvectors are principal directions; eigenvalues are variances along them.
