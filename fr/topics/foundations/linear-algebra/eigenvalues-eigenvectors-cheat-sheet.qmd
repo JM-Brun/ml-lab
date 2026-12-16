@@ -19,11 +19,11 @@ flowchart LR
 ```
 
 
-$
+$$
 Av=\lambda v,\quad v\ne0
 \qquad\Longleftrightarrow\qquad
 (A-\lambda I)v=0.
-$
+$$
 
 ## Un exemple calculé
 
@@ -53,9 +53,9 @@ Pour \(A=\begin{bmatrix}3&0\\0&1\end{bmatrix}\), les axes de coordonnées sont i
 Pour une matrice réelle symétrique \(A=A^T\) :
 
 
-$
+$$
 A=Q\Lambda Q^T
-$
+$$
 
 avec \(Q\) orthogonale et \(\Lambda\) diagonale réelle. Les vecteurs propres peuvent être choisis orthonormés. Si A est semi-définie positive, ses valeurs propres sont non négatives.
 
