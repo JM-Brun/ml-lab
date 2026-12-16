@@ -92,12 +92,9 @@ Les axes de coordonnées sont invariants : \(e_1\) est multiplié par 3 et \(e_2
 3. Quelle propriété garantit une base propre orthonormée dans le cas réel ? **La symétrie.**
 4. Une valeur propre répétée implique-t-elle une non-diagonalisabilité ? **Non.**
 
-## Références mathématiques
+[Explication complète](eigenvalues-eigenvectors.qmd) · [Flashcards](eigenvalues-eigenvectors-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd)
 
-- Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5e éd. : valeurs propres, vecteurs propres et théorème spectral.
-- Gene H. Golub et Charles F. Van Loan, *[Matrix Computations](https://www.press.jhu.edu/books/title/10678/matrix-computations)*, 4e éd., chapitre 8 : problèmes propres symétriques et algorithmes numériques.
-
-[Explication complète](eigenvalues-eigenvectors.qmd) · [Flashcards](eigenvalues-eigenvectors-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd)## Exemple calculé : deux directions non alignées sur les axes
+## Exemple calculé : deux directions non alignées sur les axes
 
 Prenons la matrice symétrique
 \[
@@ -122,6 +119,3 @@ Les deux droites invariantes sont perpendiculaires. La première est dilatée d'
 
 - Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5e éd. : valeurs propres, vecteurs propres et théorème spectral.
 - Gene H. Golub et Charles F. Van Loan, *[Matrix Computations](https://www.press.jhu.edu/books/title/10678/matrix-computations)*, 4e éd., chapitre 8 : problèmes propres symétriques et algorithmes numériques.
-
-
-
