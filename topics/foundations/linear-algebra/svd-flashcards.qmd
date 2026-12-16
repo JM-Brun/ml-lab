@@ -7,6 +7,8 @@ subtitle: "Active recall: factorisation, geometry, rank and approximation"
 Answer before opening each card. Pay attention to dimensions and the distinction between input and output spaces.
 :::
 
+::: {.flashcard-deck}
+
 <details><summary><strong>1 · Does every real matrix have an SVD?</strong></summary>
 
 Yes, including rectangular and rank-deficient matrices.
@@ -66,5 +68,25 @@ Forming AᵀA squares the condition number and can worsen numerical accuracy. Us
 
 No. They act in different spaces and generally differ; even their dimensions may differ.
 </details>
+
+
+<details><summary><strong>13 · If a singular value is tiny but nonzero, is the matrix rank unambiguously one larger?</strong></summary>
+
+In exact arithmetic yes; in floating-point computation, numerical rank depends on a tolerance relative to scale and conditioning. State the threshold convention.
+</details>
+
+<details><summary><strong>14 · Does the best rank-k reconstruction necessarily give the best classifier?</strong></summary>
+
+No. SVD optimises reconstruction error, not target-aware predictive performance. Evaluate downstream utility with a leakage-safe validation design.
+</details>
+
+<details><summary><strong>15 · Are singular vectors unique?</strong></summary>
+
+Not always. Signs can flip without changing the factorisation; repeated singular values allow rotations within the corresponding singular subspaces.
+</details>
+
+:::
+
+
 
 [Full explanation](svd.qmd) · [Visual cheat sheet](svd-cheat-sheet.qmd) · [Français](../../../../fr/topics/foundations/linear-algebra/svd-flashcards.qmd)
