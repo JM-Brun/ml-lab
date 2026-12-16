@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" role="img" aria-labelledby="title desc">
+<title id="title">Les vecteurs propres conservent leurs droites invariantes</title>
+<desc id="desc">Deux directions propres perpendiculaires passant par l'origine restent sur les mêmes droites après transformation. L'une est dilatée d'un facteur deux et l'autre contractée d'un facteur deux.</desc>
+<defs><marker id="blue" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#176b87" stroke-width="1.2"/></marker><marker id="orange" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#b06a28" stroke-width="1.2"/></marker></defs>
+<g stroke="#d3dde2" stroke-width="1"><path d="M55 180H705M380 30V330"/></g>
+<g stroke="#758a96" stroke-width="2" fill="none"><path d="M200 0L560 360M200 360L560 0"/></g>
+<g stroke="#176b87" stroke-width="3" fill="none"><path d="M380 180L450 110" stroke-dasharray="7 6"/><path d="M380 180L520 40" marker-end="url(#blue)"/></g>
+<g stroke="#b06a28" stroke-width="3" fill="none"><path d="M380 180L450 250" stroke-dasharray="7 6"/><path d="M380 180L422 222" marker-end="url(#orange)"/></g>
+<circle cx="380" cy="180" r="4" fill="#344b59"/>
+<g fill="#344b59" font-family="sans-serif" font-size="16"><text x="535" y="35" fill="#176b87">v₁ → 2v₁</text><text x="435" y="245" fill="#b06a28">v₂ → ½v₂</text><text x="55" y="28">Mêmes droites invariantes ; seul le facteur d'échelle signé change</text><text x="55" y="340" font-size="13">Pointillés : vecteur initial · trait plein : vecteur transformé</text></g>
+</svg>
