@@ -127,3 +127,22 @@ Le ratio cumulé des $k$ premières composantes est $\sum_{i=1}^k\operatorname{E
 
 
 [English — full explanation](../../../topics/representation/pca.qmd)
+## Exercices d'application — variance et prédiction
+
+### Exercice 1 — Variance expliquée
+
+Un jeu de données centré possède une matrice de covariance dont les valeurs propres sont 9 et 1. Quelle proportion de la variance totale est conservée par la première composante principale ? Donner une conclusion permise par ce ratio et une conclusion qu'il ne permet pas.
+
+<details><summary><strong>Corrigé détaillé</strong></summary>
+
+La première composante explique $9/(9+1)=90\%$ de la variance totale. Cela renseigne sur la variance conservée et, avec le critère euclidien usuel, sur l'erreur de reconstruction. Cela ne démontre pas que 90 % de l'information prédictive est conservée ni qu'un modèle supervisé sera performant.
+</details>
+
+### Exercice 2 — Prétraitement sans fuite de données
+
+Vous souhaitez standardiser les variables puis ajuster une ACP avant d'évaluer un classifieur par validation croisée. Où faut-il ajuster la standardisation et l'ACP, et pourquoi ?
+
+<details><summary><strong>Corrigé détaillé</strong></summary>
+
+La standardisation et l'ACP doivent être intégrées au pipeline de validation croisée : elles sont ajustées séparément sur chaque pli d'entraînement, puis appliquées au pli de validation correspondant. Ces étapes estiment des paramètres à partir des données (moyennes, échelles et directions principales). Les ajuster une seule fois sur tout le jeu de données introduirait de l'information du pli de validation dans la représentation : c'est une fuite de données.
+</details>
