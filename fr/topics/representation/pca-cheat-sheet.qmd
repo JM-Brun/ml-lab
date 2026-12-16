@@ -8,6 +8,9 @@ lang: fr
 **Statut : brouillon pédagogique.** Cette synthèse originale et compacte s'appuie sur la fiche du sujet et le dossier de ressources pédagogiques de Wiki Knowledge. Elle ne remplace pas la dérivation complète.
 :::
 
+
+![ACP : les deux premières directions orthogonales maximisent successivement la variance.](../../assets/diagrams/pca-axes.svg){width=100%}
+
 ::: {.callout-tip .key-takeaway}
 **En une phrase :** l'ACP recherche des directions orthogonales qui capturent le maximum de variance dans les données centrées, puis représente chaque observation par ses coordonnées sur les directions retenues.
 :::
