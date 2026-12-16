@@ -83,7 +83,7 @@ Non. Ses directions invariantes peuvent n'exister que sur le corps complexe. Une
 
 <details><summary><strong>15 · Deux valeurs propres sont presque égales. Qu'est-ce qui est le plus stable : chaque vecteur propre ou leur sous-espace conjoint ?</strong></summary>
 
-Souvent, le sous-espace invariant conjoint est plus stable. De petites perturbations peuvent fortement faire tourner les vecteurs propres individuels lorsque les valeurs propres sont proches ; éviter de surinterpréter chaque axe.
+Souvent, le sous-espace invariant conjoint est plus stable. De petites perturbations peuvent fortement faire tourner les vecteurs propres individuels lorsque les valeurs propres sont proches. Le sous-espace conjoint est plus stable si ce groupe reste séparé du reste du spectre ; éviter de surinterpréter chaque axe.
 </details>
 
 :::
