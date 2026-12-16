@@ -5,5 +5,5 @@
 <g fill="#8ca7b5" opacity=".85"><circle cx="425" cy="170" r="6"/><circle cx="335" cy="210" r="6"/><circle cx="470" cy="150" r="6"/><circle cx="290" cy="230" r="6"/><circle cx="515" cy="130" r="6"/><circle cx="245" cy="250" r="6"/><circle cx="560" cy="110" r="6"/><circle cx="200" cy="270" r="6"/><circle cx="400" cy="235" r="6"/><circle cx="360" cy="145" r="6"/><circle cx="420" cy="280" r="6"/><circle cx="340" cy="100" r="6"/></g>
 <g stroke-width="4" fill="none"><path d="M155 290L605 90" stroke="#176b87"/><path d="M312 37L448 343" stroke="#b06a28"/></g>
 <circle cx="380" cy="190" r="5" fill="#344b59"/>
-<g fill="#344b59" font-family="sans-serif" font-size="17"><text x="490" y="75" fill="#176b87">PC1 · maximum variance</text><text x="450" y="345" fill="#b06a28">PC2</text><text x="95" y="28">Centred observations</text><text x="85" y="375" font-size="13">PC1 ⟂ PC2 · both axes pass through the centroid (0, 0)</text></g>
+<g fill="#344b59" font-family="sans-serif" font-size="17"><text x="490" y="75" fill="#176b87">PC1 · maximum variance</text><text x="450" y="345" fill="#b06a28">PC2</text><text x="95" y="28">Centred observations</text><text x="380" y="375" font-size="13" text-anchor="middle">PC1 and PC2 are orthogonal · both axes pass through the centroid (0, 0)</text></g>
 </svg>
