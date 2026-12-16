@@ -109,7 +109,6 @@ Le résultat dépend du centrage et de l'échelle des variables. Une variance é
 [English version](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
 
 
-[English version](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
 ## Exercices d'application — multiplicité et dimension ne se confondent pas
 
 ### Exercice 1 — Une valeur propre répétée sans base propre complète
