@@ -1,0 +1,71 @@
+---
+title: "Valeurs propres et vecteurs propres — flashcards"
+subtitle: "Rappel actif : directions invariantes et structure spectrale"
+lang: fr
+---
+
+::: {.callout-note}
+Répondre avant d'ouvrir. Ces cartes testent définitions, conditions et interprétations, pas seulement le vocabulaire.
+:::
+
+<details><summary><strong>1 · Qu'est-ce qu'un couple propre ?</strong></summary>
+
+Un scalaire \(\lambda\) et un vecteur non nul \(v\) tels que \(Av=\lambda v\).
+</details>
+
+<details><summary><strong>2 · Pourquoi le vecteur propre doit-il être non nul ?</strong></summary>
+
+Le vecteur nul vérifie l'équation pour toute valeur scalaire et ne renseigne sur aucune direction invariante.
+</details>
+
+<details><summary><strong>3 · Comment trouver les valeurs propres ?</strong></summary>
+
+Résoudre l'équation caractéristique \(\det(A-\lambda I)=0\).
+</details>
+
+<details><summary><strong>4 · Comment trouver le sous-espace propre associé à λ ?</strong></summary>
+
+Calculer \(\ker(A-\lambda I)\), l'ensemble des solutions de \((A-\lambda I)v=0\).
+</details>
+
+<details><summary><strong>5 · Qu'est-ce que la multiplicité géométrique ?</strong></summary>
+
+La dimension du sous-espace propre : le nombre de vecteurs propres linéairement indépendants associés à λ.
+</details>
+
+<details><summary><strong>6 · Qu'est-ce que la multiplicité algébrique ?</strong></summary>
+
+La multiplicité de λ comme racine du polynôme caractéristique.
+</details>
+
+<details><summary><strong>7 · Une valeur propre répétée implique-t-elle la non-diagonalisabilité ?</strong></summary>
+
+Non. Tout dépend de l'existence d'une base complète de vecteurs propres.
+</details>
+
+<details><summary><strong>8 · Que garantit le théorème spectral ?</strong></summary>
+
+Une matrice réelle symétrique possède une base orthonormée de vecteurs propres et s'écrit \(A=Q\Lambda Q^T\).
+</details>
+
+<details><summary><strong>9 · Pourquoi les valeurs propres d'une covariance sont-elles positives ou nulles ?</strong></summary>
+
+La covariance est semi-définie positive : pour tout x, \(x^TSx\ge0\). Ses valeurs propres sont donc non négatives.
+</details>
+
+<details><summary><strong>10 · Quel est le lien avec l'ACP ?</strong></summary>
+
+Les vecteurs propres de la covariance des variables sont les directions principales ; les valeurs propres mesurent la variance correspondante.
+</details>
+
+<details><summary><strong>11 · Une matrice réelle peut-elle avoir des valeurs propres complexes ?</strong></summary>
+
+Oui. Des coefficients réels ne garantissent pas des racines réelles du polynôme caractéristique.
+</details>
+
+<details><summary><strong>12 · Un vecteur propre est-il unique ?</strong></summary>
+
+Non. Tout multiple non nul convient ; l'objet invariant est le sous-espace propre.
+</details>
+
+[Explication complète](eigenvalues-eigenvectors.qmd) · [Fiche visuelle](eigenvalues-eigenvectors-cheat-sheet.qmd) · [English](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors-flashcards.qmd)
