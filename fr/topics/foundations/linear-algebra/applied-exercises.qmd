@@ -1,0 +1,271 @@
+---
+title: "Exercices appliqués — algèbre linéaire et ACP"
+subtitle: "Huit problèmes courts avec corrigés détaillés"
+lang: fr
+---
+
+Essayer chaque exercice avant d'ouvrir son corrigé. L'objectif est de mobiliser les notions et les calculs, pas de réciter des définitions.
+
+## 1. Vecteurs et matrices
+
+### Exercice 1 — Une application capteurs-vers-état
+
+Un modèle linéaire transforme deux mesures de capteurs en trois indicateurs d'état :
+
+$$
+A=\begin{bmatrix}1&0\\0&1\\1&1\end{bmatrix},
+\qquad
+x=\begin{bmatrix}2\\-1\end{bmatrix}.
+$$
+
+1. Calculer la sortie $Ax$.
+2. Déterminer le rang et la nullité de $A$.
+3. Décrire l'ensemble des sorties atteignables dans $\mathbb R^3$.
+
+<details>
+<summary><strong>Corrigé détaillé</strong></summary>
+
+La sortie vaut
+
+$$
+Ax=\begin{bmatrix}2\\-1\\1\end{bmatrix}.
+$$
+
+Les deux colonnes $(1,0,1)^T$ et $(0,1,1)^T$ sont indépendantes, donc $\operatorname{rang}(A)=2$. Comme $A$ possède deux colonnes, le théorème du rang donne $\dim\ker(A)=2-2=0$.
+
+Pour une entrée quelconque $(a,b)^T$, la sortie est $(a,b,a+b)^T$. L'image est donc le plan
+
+$$
+\operatorname{im}(A)=\{(y_1,y_2,y_3)\in\mathbb R^3:
+y_3=y_1+y_2\}.
+$$
+
+L'application est injective, mais elle n'est pas surjective vers $\mathbb R^3$.
+</details>
+
+### Exercice 2 — Composer deux transformations
+
+Une première transformation envoie trois mesures vers deux caractéristiques intermédiaires ; une seconde transforme ces caractéristiques en quatre scores. Soient $A\in\mathbb R^{2\times3}$ et $B\in\mathbb R^{4\times2}$.
+
+1. Quel produit représente « appliquer d'abord A, puis B » ?
+2. Quelles sont les dimensions de la matrice composée ?
+3. Le produit $AB$ est-il défini ?
+
+<details>
+<summary><strong>Corrigé détaillé</strong></summary>
+
+La composition est $BA$, car l'application la plus à droite agit en premier :
+
+$$
+\mathbb R^3\xrightarrow{A}\mathbb R^2
+\xrightarrow{B}\mathbb R^4,
+\qquad BA\in\mathbb R^{4\times3}.
+$$
+
+Le produit $AB$ n'est pas défini : les dimensions intérieures seraient $3$ et $4$, qui ne coïncident pas. Cette vérification dimensionnelle évite de commencer un calcul matriciel impossible.
+</details>
+
+## 2. Valeurs propres et vecteurs propres
+
+### Exercice 3 — Séparer deux modes
+
+Un système symétrique est représenté par
+
+$$
+A=\begin{bmatrix}4&1\\1&4\end{bmatrix}.
+$$
+
+1. Déterminer ses valeurs propres et un vecteur propre associé à chacune.
+2. Décomposer $x=(3,1)^T$ selon les deux directions propres.
+3. Calculer $Ax$ à partir de cette décomposition.
+
+<details>
+<summary><strong>Corrigé détaillé</strong></summary>
+
+L'équation caractéristique est
+
+$$
+(4-\lambda)^2-1=0,
+$$
+
+d'où $\lambda_1=5$ avec le vecteur propre $v_1=(1,1)^T$, et $\lambda_2=3$ avec $v_2=(1,-1)^T$.
+
+On écrit
+
+$$
+(3,1)^T=2(1,1)^T+1(1,-1)^T.
+$$
+
+L'application multiplie chaque direction propre par sa valeur propre :
+
+$$
+Ax=2\cdot5(1,1)^T+1\cdot3(1,-1)^T
+=(13,7)^T.
+$$
+
+Le produit matriciel direct donne le même résultat. La décomposition rend explicite l'amplification différente des deux modes.
+</details>
+
+### Exercice 4 — Une valeur propre répétée ne suffit pas
+
+Considérons
+
+$$
+C=\begin{bmatrix}2&1\\0&2\end{bmatrix}.
+$$
+
+1. Déterminer sa valeur propre et son sous-espace propre.
+2. La matrice $C$ est-elle diagonalisable sur $\mathbb R$ ?
+3. Expliquer pourquoi la seule répétition de la valeur propre ne permet pas de répondre.
+
+<details>
+<summary><strong>Corrigé détaillé</strong></summary>
+
+Le polynôme caractéristique est $(2-\lambda)^2$. L'unique valeur propre est donc $2$, de multiplicité algébrique $2$.
+
+La résolution de $(C-2I)v=0$ donne
+
+$$
+\begin{bmatrix}0&1\\0&0\end{bmatrix}
+\begin{bmatrix}v_1\\v_2\end{bmatrix}=0
+\quad\Longrightarrow\quad v_2=0.
+$$
+
+Le sous-espace propre est $\operatorname{span}\{(1,0)^T\}$ et sa dimension vaut $1$. Une matrice $2\times2$ doit posséder deux vecteurs propres indépendants pour être diagonalisable : $C$ ne l'est donc pas.
+
+La multiplicité géométrique est ici inférieure à la multiplicité algébrique. À l'inverse, une matrice symétrique ayant une valeur propre répétée possède toujours une base propre orthonormée complète.
+</details>
+
+## 3. Décomposition en valeurs singulières
+
+### Exercice 5 — Lire les directions singulières
+
+Soit
+
+$$
+A=\begin{bmatrix}0&3\\2&0\end{bmatrix}.
+$$
+
+Trouver une SVD $A=U\Sigma V^T$ et vérifier les deux relations entre vecteurs singuliers.
+
+<details>
+<summary><strong>Corrigé détaillé</strong></summary>
+
+Un choix valide est
+
+$$
+U=I,\qquad
+\Sigma=\begin{bmatrix}3&0\\0&2\end{bmatrix},
+\qquad
+V^T=\begin{bmatrix}0&1\\1&0\end{bmatrix}.
+$$
+
+Les matrices $U$ et $V$ sont orthogonales. Les vecteurs singuliers droits sont $v_1=e_2$ et $v_2=e_1$ ; les vecteurs gauches correspondants sont $u_1=e_1$ et $u_2=e_2$.
+
+En effet,
+
+$$
+Av_1=Ae_2=3e_1=3u_1,
+\qquad
+Av_2=Ae_1=2e_2=2u_2.
+$$
+
+Les valeurs singulières sont $3$ et $2$, dans l'ordre décroissant. L'application échange les axes d'entrée, puis dilate les directions obtenues selon ces facteurs.
+</details>
+
+### Exercice 6 — Quantifier une approximation de rang un
+
+Une matrice possède les valeurs singulières $\sigma_1=4$ et $\sigma_2=1$.
+
+1. Quelle est l'erreur de reconstruction en norme de Frobenius si l'on ne conserve que le premier triplet singulier ?
+2. Quelle est l'erreur en norme spectrale ?
+3. Pourquoi s'agit-il de la meilleure approximation de rang un dans ces deux normes ?
+
+<details>
+<summary><strong>Corrigé détaillé</strong></summary>
+
+Pour la SVD tronquée $A_1$, la valeur singulière écartée vaut $1$. Ainsi,
+
+$$
+\|A-A_1\|_F=\sqrt{1^2}=1,
+\qquad
+\|A-A_1\|_2=1.
+$$
+
+Le théorème d'Eckart–Young–Mirsky établit que la SVD tronquée minimise l'erreur parmi toutes les matrices de rang au plus un, en normes spectrale et de Frobenius. Ce résultat porte sur la reconstruction de la matrice, pas sur la performance prédictive vis-à-vis d'une cible distincte.
+</details>
+
+## 4. Analyse en composantes principales
+
+### Exercice 7 — Trouver les axes principaux à partir de la covariance
+
+Un jeu de données centré à deux variables possède la covariance empirique
+
+$$
+S=\begin{bmatrix}5&2\\2&2\end{bmatrix}.
+$$
+
+1. Déterminer ses valeurs propres.
+2. Identifier une direction de la première composante principale.
+3. Calculer le ratio de variance expliquée par cette première composante.
+
+<details>
+<summary><strong>Corrigé détaillé</strong></summary>
+
+Le polynôme caractéristique vaut
+
+$$
+(5-\lambda)(2-\lambda)-4
+=\lambda^2-7\lambda+6
+=(\lambda-6)(\lambda-1).
+$$
+
+Les valeurs propres sont $6$ et $1$. Pour $\lambda_1=6$, un vecteur propre est $(2,1)^T$ ; une direction principale unitaire est donc
+
+$$
+w_1=\frac{1}{\sqrt5}(2,1)^T.
+$$
+
+La variance totale vaut $6+1=7$, donc
+
+$$
+\operatorname{EVR}_1=\frac67\approx85{,}7\%.
+$$
+
+Le signe de la direction principale est arbitraire. Ce ratio mesure la variance capturée, pas l'utilité prédictive.
+</details>
+
+### Exercice 8 — Projeter les observations et interpréter les scores
+
+Trois observations centrées sont données par
+
+$$
+X_c=\begin{bmatrix}-1&-1\\0&0\\1&1\end{bmatrix}.
+$$
+
+1. Déterminer une direction principale unitaire.
+2. Calculer les scores unidimensionnels.
+3. Quelle proportion de la variance totale cette composante conserve-t-elle ?
+
+<details>
+<summary><strong>Corrigé détaillé</strong></summary>
+
+Toutes les lignes sont sur la droite engendrée par $(1,1)^T$. Une direction principale unitaire est
+
+$$
+w_1=\frac1{\sqrt2}(1,1)^T.
+$$
+
+Les scores valent
+
+$$
+Z=X_cw_1
+=\begin{bmatrix}-\sqrt2\\0\\\sqrt2\end{bmatrix}.
+$$
+
+La matrice de données centrées est de rang un ; sa covariance possède donc une seule valeur propre strictement positive. La première composante conserve ainsi $100\%$ de la variance totale et reconstruit exactement ces observations (en arithmétique exacte).
+</details>
+
+---
+
+[Fiches visuelles](../../../../topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd) · [Fiche ACP](../../../../topics/representation/pca-cheat-sheet.qmd)
