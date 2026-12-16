@@ -10,6 +10,17 @@ ML Lab is a structured collection of visual learning resources for machine learn
 **Editorial standard.** A formula without its assumptions is incomplete; a visual without an explanatory purpose is decoration; a summary without traceable references is not a reliable learning resource.
 :::
 
+## Start with the mathematical foundations
+
+The first learning sequence is now available as pedagogical drafts:
+
+- [Vectors and matrices](topics/foundations/linear-algebra/vectors-matrices.qmd)
+- [Eigenvalues and eigenvectors](topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
+- [Singular value decomposition](topics/foundations/linear-algebra/svd.qmd)
+- [Principal component analysis](topics/representation/pca.qmd)
+
+Each page includes a synthesis, a compact revision table, limitations and a curated list of pedagogical inspirations. Draft status is visible on each page.
+
 ## Explore the library
 
 - [Browse topics](catalog.qmd) by domain and maturity.
