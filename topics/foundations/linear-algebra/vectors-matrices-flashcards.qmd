@@ -7,6 +7,8 @@ subtitle: "Active recall: explain the map, its spaces and its dimensions"
 **How to use:** answer before opening each card. Grade yourself as *missed*, *almost* or *got it*. These are conceptual and mathematical recall cards, not a substitute for proof exercises.
 :::
 
+::: {.flashcard-deck}
+
 <details><summary><strong>1 · What does an m × n matrix map?</strong></summary>
 
 It represents a linear map from \(\mathbb R^n\) to \(\mathbb R^m\).
@@ -66,5 +68,25 @@ For \(x\in\mathbb R^3\), \(Ax\in\mathbb R^5\); \(A^TA\) is \(3\times3\).
 
 The dimension of the image (equivalently, the row space), not simply the number of rows or columns.
 </details>
+
+
+<details><summary><strong>13 · A is 4 × 3 and has rank 2. What are the dimensions of its null space and left null space?</strong></summary>
+
+Rank–nullity gives nullity(A) = 3 − 2 = 1 and nullity(Aᵀ) = 4 − 2 = 2. The two null spaces live in different ambient spaces.
+</details>
+
+<details><summary><strong>14 · A maps ℝ³ to ℝ². Can it be invertible?</strong></summary>
+
+No. It is not square, so it cannot be a bijection between these finite-dimensional spaces. Its rank is at most 2 and its kernel is nontrivial.
+</details>
+
+<details><summary><strong>15 · Why can AB be defined while BA is not?</strong></summary>
+
+Matrix multiplication encodes composition. The inner dimensions must match in each order; dimension compatibility is directional, just like function composition.
+</details>
+
+:::
+
+
 
 [Full explanation](vectors-matrices.qmd) · [Visual cheat sheet](vectors-matrices-cheat-sheet.qmd) · [Français](../../../../fr/topics/foundations/linear-algebra/vectors-matrices-flashcards.qmd)
