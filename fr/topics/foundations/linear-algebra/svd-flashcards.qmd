@@ -1,0 +1,71 @@
+---
+title: "Décomposition en valeurs singulières — flashcards"
+subtitle: "Rappel actif : factorisation, géométrie, rang et approximation"
+lang: fr
+---
+
+::: {.callout-note}
+Répondre avant d'ouvrir chaque carte. Être attentif aux dimensions et à la distinction entre espaces d'entrée et de sortie.
+:::
+
+<details><summary><strong>1 · Toute matrice réelle possède-t-elle une SVD ?</strong></summary>
+
+Oui, y compris les matrices rectangulaires et de rang déficient.
+</details>
+
+<details><summary><strong>2 · Énoncer la SVD complète.</strong></summary>
+
+\(A=U\Sigma V^T\), avec U et V orthogonales et Σ diagonale au sens rectangulaire, à valeurs singulières non négatives.
+</details>
+
+<details><summary><strong>3 · Où vivent les vecteurs singuliers droits ?</strong></summary>
+
+Dans l'espace d'entrée ; ce sont les colonnes de V.
+</details>
+
+<details><summary><strong>4 · Où vivent les vecteurs singuliers gauches ?</strong></summary>
+
+Dans l'espace de sortie ; ce sont les colonnes de U.
+</details>
+
+<details><summary><strong>5 · Quelle est l'action géométrique de la SVD ?</strong></summary>
+
+Aligner les coordonnées d'entrée avec V, dilater selon des axes orthogonaux avec Σ, puis exprimer la sortie avec U.
+</details>
+
+<details><summary><strong>6 · Quel lien entre valeurs singulières et valeurs propres ?</strong></summary>
+
+\(\sigma_i=\sqrt{\lambda_i(A^TA)}\) ; les valeurs singulières sont non négatives.
+</details>
+
+<details><summary><strong>7 · Comment exprimer le rang avec les valeurs singulières ?</strong></summary>
+
+Le nombre de valeurs singulières non nulles en arithmétique exacte.
+</details>
+
+<details><summary><strong>8 · Qu'optimise la SVD tronquée ?</strong></summary>
+
+La meilleure approximation de rang au plus k en normes spectrale et de Frobenius.
+</details>
+
+<details><summary><strong>9 · Quelle est l'erreur de reconstruction en norme de Frobenius ?</strong></summary>
+
+\(\|A-A_k\|_F^2=\sum_{i=k+1}^{r}\sigma_i^2\).
+</details>
+
+<details><summary><strong>10 · Quel est le lien ACP–SVD ?</strong></summary>
+
+Pour X centré, les vecteurs singuliers droits sont les directions principales et les valeurs propres de covariance valent \(\sigma_i^2/(n-1)\).
+</details>
+
+<details><summary><strong>11 · Pourquoi ne pas calculer la SVD en formant explicitement AᵀA ?</strong></summary>
+
+Former AᵀA met le carré du conditionnement et peut dégrader la précision numérique. Il faut utiliser un algorithme SVD dédié.
+</details>
+
+<details><summary><strong>12 · U et V sont-elles nécessairement égales ?</strong></summary>
+
+Non. Elles agissent dans des espaces différents et sont généralement distinctes ; leurs dimensions peuvent même différer.
+</details>
+
+[Explication complète](svd.qmd) · [Fiche visuelle](svd-cheat-sheet.qmd) · [English](../../../../topics/foundations/linear-algebra/svd-flashcards.qmd)
