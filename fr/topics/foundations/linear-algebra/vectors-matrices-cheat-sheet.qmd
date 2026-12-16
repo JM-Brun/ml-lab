@@ -9,7 +9,7 @@ lang: fr
 :::
 
 ::: {.callout-tip .key-takeaway}
-**Modèle mental :** les vecteurs appartiennent à des espaces ; une matrice représente une application linéaire dans des bases choisies. Le produit matriciel compose des applications.
+**Modèle mental :** un vecteur est un élément d'un espace vectoriel, souvent visualisé comme un déplacement ou une direction. Une matrice représente une application linéaire dans des bases choisies ; le produit matriciel compose des applications.
 :::
 
 ## Une application, trois lectures
@@ -42,6 +42,16 @@ flowchart TB
 ```
 
 Théorème du rang : \(\operatorname{rang}(A)+\operatorname{nullité}(A)=n\).
+
+Les quatre espaces sont reliés par l'orthogonalité :
+
+\[
+\operatorname{EspaceLigne}(A)=\ker(A)^\perp,
+\qquad
+\operatorname{Im}(A)=\ker(A^T)^\perp.
+\]
+
+L'espace d'entrée se décompose donc en directions détectées par l'application et directions annulées ; l'espace de sortie se décompose en sorties atteignables et directions orthogonales à toutes les sorties atteignables.
 
 ## Les dimensions comme système de types
 
