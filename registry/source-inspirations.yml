@@ -5,7 +5,7 @@ policy:
   reuse: "References may inform pedagogy; do not copy text, figures, exercises, animations or code without checking their licences and permissions."
   minimum_per_topic: "Select complementary resources where available; do not fill format categories artificially."
   status_values: [candidate, selected, recheck, retired]
-  topic_status_values: [not_started, researching, ingested, recheck]
+  topic_status_values: [not_started, researching, awaiting_wiki_merge, ingested, recheck]
 
 topics:
   vectors-matrices:
@@ -24,7 +24,7 @@ topics:
     wiki_source_ids: []
     resources: []
   pca:
-    status: ingested
+    status: awaiting_wiki_merge
     wiki_concept_id: principal-component-analysis
     wiki_source_ids:
       - src-setosa-pca-explained-visually
