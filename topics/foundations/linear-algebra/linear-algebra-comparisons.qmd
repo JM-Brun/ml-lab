@@ -4,7 +4,7 @@ subtitle: "PCA vs SVD · eigenvalues vs singular values · exact vs numerical ra
 ---
 
 ::: {.callout-tip .key-takeaway}
-**Use the right object for the question.** PCA is a statistical projection objective; SVD is a matrix factorisation. Eigenvalues describe invariant directions of square operators; singular values describe the action of any matrix between input and output spaces. Numerical rank is a tolerance-dependent judgement, not an exact algebraic property.
+**Use the right object for the question.** PCA is a statistical projection objective; SVD is a matrix factorisation. Eigenvalues and eigenvectors describe invariant directions or subspaces of square operators over the chosen field; singular values describe the action of any matrix between input and output spaces. Numerical rank is a tolerance-dependent judgement, not an exact algebraic property.
 :::
 
 ## 1. PCA and SVD: related, not interchangeable
@@ -17,11 +17,11 @@ subtitle: "PCA vs SVD · eigenvalues vs singular values · exact vs numerical ra
 | Output | Principal directions, scores, explained variance | Singular values and left/right singular vectors |
 | Role of \(k\) | Number of components retained | Truncation level for a low-rank approximation |
 
-For a centred observations-by-features matrix \(X_c\in\mathbb R^{n\times p}\), the thin SVD is
+For a centred observations-by-features matrix \(X_c\in\mathbb R^{n\times p}\), with \(n>1\), the thin SVD is
 \[
 X_c=U\Sigma V^T.
 \]
-The columns of (V) are the principal directions. Under the sample-covariance convention,
+The columns of \(V\) are the principal directions. Under the sample-covariance convention,
 \[
 S=\frac{X_c^TX_c}{n-1},
 \qquad
@@ -43,12 +43,12 @@ flowchart LR
 
 ## 2. Eigenvalues and singular values
 
-| | Eigenvalues \\(\lambda_i\\) | Singular values \\(\sigma_i\\) |
+| | Eigenvalues \(\lambda_i\) | Singular values \(\sigma_i\) |
 |---|---|---|
 | Matrix shape | Defined for square matrices | Defined for every rectangular matrix |
 | Sign / field | May be negative or complex | Real and nonnegative |
 | Meaning | Scaling on an eigenvector: \(Av=\lambda v\) | Stretching between paired singular directions: \(Av_i=\sigma_i u_i\) |
-| Defining relation | Characteristic polynomial / eigenproblem | Square roots of eigenvalues of (A^*A) |
+| Defining relation | Characteristic polynomial / eigenproblem | Square roots of the positive eigenvalues of \(A^*A\) |
 | Stability caveat | Individual eigenvectors can be sensitive, especially near clustered eigenvalues | Singular subspaces can also be sensitive when singular values are clustered |
 
 ```{mermaid}
@@ -62,9 +62,9 @@ For any matrix \(A\in\mathbb C^{m\times n}\),
 \[
 \sigma_i(A)=\sqrt{\lambda_i(A^*A)}
 \]
-for the nonzero singular values, where (A^*) is the conjugate transpose. For real matrices, (A^*=A^T).
+for each nonzero singular value, paired with the corresponding positive eigenvalue of \(A^*A\), where \(A^*\) is the conjugate transpose. For real matrices, \(A^*=A^T\).
 
-Do **not** identify eigenvalues with singular values in general. If (A) is real symmetric, its singular values are (|\lambda_i(A)|). They equal its eigenvalues only when (A) is also positive semidefinite.
+Do **not** identify eigenvalues with singular values in general. If \(A\) is real symmetric, its singular values are \(|\lambda_i(A)|\). They equal its eigenvalues only when \(A\) is also positive semidefinite.
 
 ## 3. Exact rank and numerical rank
 
