@@ -11,6 +11,8 @@ subtitle: "Invariant directions, spectral structure and what eigenvalues actuall
 **Mental model:** an eigenvector spans an invariant one-dimensional subspace of a square linear map. For a real eigenpair, the real eigenvalue gives signed scaling; non-real eigenvalues require complex vectors (or a real invariant plane for a conjugate pair).
 :::
 
+![Eigenvectors remain on invariant lines while their lengths change.](../../../assets/diagrams/eigendirections-geometry.svg){width=100%}
+
 ## The defining relation
 
 ```{mermaid}
@@ -60,12 +62,32 @@ flowchart TB
 
 For arbitrary matrices, eigenvalues may be complex and eigenvectors need not form a basis. For real symmetric matrices, all eigenvalues are real and an orthonormal eigenbasis exists. If the matrix is also positive semidefinite, eigenvalues are nonnegative.
 
-## Worked example
+## Worked example: a non-axis-aligned pair
 
+Take the symmetric matrix
 \[
-A=\begin{bmatrix}3&0\\0&1\end{bmatrix}.
+A=\begin{bmatrix}2&1\\1&2\end{bmatrix}.
 \]
-The coordinate axes are invariant: \(e_1\) is scaled by 3 and \(e_2\) by 1. The eigenvalues are 3 and 1.
+First solve the characteristic equation:
+\[
+\det(A-\lambda I)=(2-\lambda)^2-1
+=(3-\lambda)(1-\lambda)=0,
+\]
+so \(\lambda_1=3\) and \(\lambda_2=1\). For \(\lambda_1=3\), the vector \(v_1=(1,1)^T\) satisfies
+\[
+Av_1=\begin{bmatrix}3\\3\end{bmatrix}=3v_1.
+\]
+For \(\lambda_2=1\), \(v_2=(1,-1)^T\) satisfies
+\[
+Av_2=\begin{bmatrix}1\\-1\end{bmatrix}=v_2.
+\]
+The two invariant lines are perpendicular. The first is stretched by 3; the second is unchanged. Normalising the vectors gives an orthonormal eigenbasis, as guaranteed by the spectral theorem for real symmetric matrices.
+
+## Mathematical references
+
+- Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5th ed.: eigenvalues, eigenvectors and the spectral theorem.
+- Gene H. Golub and Charles F. Van Loan, *[Matrix Computations](https://www.press.jhu.edu/books/title/10678/matrix-computations)*, 4th ed., Chapter 8: symmetric eigenvalue problems and numerical algorithms.
+
 
 ## Where it appears in ML
 
@@ -88,5 +110,10 @@ The coordinate axes are invariant: \(e_1\) is scaled by 3 and \(e_2\) by 1. The 
 2. What is the eigenspace? **\(\ker(A-\lambda I)\).**
 3. What extra property guarantees an orthonormal eigenbasis for a real matrix? **Symmetry.**
 4. Does a repeated eigenvalue imply non-diagonalizability? **No.**
+
+## Mathematical references
+
+- Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5th ed.: eigenvalues, eigenvectors and the spectral theorem.
+- Gene H. Golub and Charles F. Van Loan, *[Matrix Computations](https://www.press.jhu.edu/books/title/10678/matrix-computations)*, 4th ed., Chapter 8: symmetric eigenvalue problems and numerical algorithms.
 
 [Full explanation](eigenvalues-eigenvectors.qmd) · [Flashcards](eigenvalues-eigenvectors-flashcards.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd)
