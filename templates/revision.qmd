@@ -1,0 +1,24 @@
+---
+title: "Revision — topic title"
+---
+
+## Retrieval questions
+
+1. What problem does the method solve?
+2. State its central assumption and explain why it matters.
+3. Write its principal equation and define the notation.
+4. Explain the mechanism without looking at the page.
+5. Give one failure mode and explain its cause.
+6. Distinguish it from its closest alternative.
+
+## Flashcard design rules
+
+- One learning objective per card.
+- Ask a precise question; keep the answer short but sufficient.
+- Include equations only when the learner must retrieve or interpret them.
+- Use contrast cards for commonly confused concepts.
+- Avoid arbitrary details and duplication of the synthesis page.
+
+## Answer key
+
+Provide concise answers with links back to the relevant section of the synthesis page.
