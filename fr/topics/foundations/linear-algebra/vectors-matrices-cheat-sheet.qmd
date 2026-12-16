@@ -9,7 +9,7 @@ lang: fr
 :::
 
 
-![Une application linéaire transforme une grille en grille de parallélogrammes.](../../../assets/diagrams/linear-map.svg){width=100%}
+![Une application linéaire transforme une grille en grille de parallélogrammes.](../../../../assets/diagrams/linear-map.svg){width=100%}
 
 ## L'application
 
