@@ -63,12 +63,6 @@ flowchart TB
 
 Pour une matrice quelconque, les valeurs propres peuvent être complexes et les vecteurs propres ne forment pas nécessairement une base. Pour une matrice réelle symétrique, les valeurs propres sont réelles et une base orthonormée de vecteurs propres existe. Si elle est aussi semi-définie positive, ses valeurs propres sont non négatives.
 
-## Exemple
-
-\[
-A=\begin{bmatrix}3&0\\0&1\end{bmatrix}.
-\]
-Les axes de coordonnées sont invariants : \(e_1\) est multiplié par 3 et \(e_2\) par 1. Les valeurs propres sont 3 et 1.
 
 ## Applications en ML
 
@@ -92,7 +86,6 @@ Les axes de coordonnées sont invariants : \(e_1\) est multiplié par 3 et \(e_2
 3. Quelle propriété garantit une base propre orthonormée dans le cas réel ? **La symétrie.**
 4. Une valeur propre répétée implique-t-elle une non-diagonalisabilité ? **Non.**
 
-[Explication complète](eigenvalues-eigenvectors.qmd) · [Flashcards](eigenvalues-eigenvectors-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd)
 
 ## Exemple calculé : deux directions non alignées sur les axes
 
@@ -114,6 +107,9 @@ Pour \(\lambda_2=1\), \(v_2=(1,-1)^T\) vérifie
 Av_2=\begin{bmatrix}1\\-1\end{bmatrix}=v_2.
 \]
 Les deux droites invariantes sont perpendiculaires. La première est dilatée d'un facteur 3 ; la seconde reste inchangée. Après normalisation, on obtient une base propre orthonormée, conformément au théorème spectral des matrices réelles symétriques.
+
+
+[Explication complète](eigenvalues-eigenvectors.qmd) · [Flashcards](eigenvalues-eigenvectors-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd)
 
 ## Références mathématiques
 
