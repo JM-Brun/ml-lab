@@ -8,6 +8,11 @@ lang: fr
 **Statut : brouillon pédagogique.** Les cinq ressources pédagogiques ont été ingérées dans Wiki Knowledge via la PR #780. La revue mathématique et la comparaison avec le concept canonique restent à effectuer.
 :::
 
+## Supports de révision
+
+- [Fiche visuelle](pca-cheat-sheet.qmd)
+- [Flashcards — rappel actif](pca-flashcards.qmd)
+
 ## 1. Le problème
 
 L'ACP construit une représentation linéaire de dimension réduite qui préserve autant que possible la variance totale sous projection orthogonale.
@@ -120,7 +125,5 @@ Le ratio cumulé des $k$ premières composantes est $\sum_{i=1}^k\operatorname{E
 - [Jonathon Shlens — A Tutorial on PCA](https://arxiv.org/abs/1404.1100) : articulation covariance/SVD.
 - [Purdue — A Cheat Sheet for Statistical Consultants](https://www.stat.purdue.edu/~chong/stat582/pdfs/cheat.pdf) : référence compacte.
 
-[English version](../../topics/representation/pca.qmd)
 
-
-[English version](../../../topics/representation/pca.qmd)
+[English — full explanation](../../../topics/representation/pca.qmd)
