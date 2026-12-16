@@ -21,7 +21,7 @@ flowchart LR
  c --> v["Image of basis vector eⱼ"]
 ```
 
-For (A\in\mathbb R^{m\times n}), the input has (n) coordinates and the output has (m). The columns of (A) are the images of the input basis vectors.
+For \(A\in\mathbb R^{m\times n}\), the input has \(n\) coordinates and the output has \(m\). The columns of \(A\) are the images of the input basis vectors.
 
 ## The four fundamental subspaces
 
