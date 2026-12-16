@@ -89,4 +89,4 @@ Not always. Signs can flip without changing the factorisation; repeated singular
 
 
 
-[Full explanation](svd.qmd) · [Visual cheat sheet](svd-cheat-sheet.qmd) · [Français](../../../../fr/topics/foundations/linear-algebra/svd-flashcards.qmd)
+[Full explanation](svd.qmd) · [Visual cheat sheet](svd-cheat-sheet.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/svd-flashcards.qmd)
