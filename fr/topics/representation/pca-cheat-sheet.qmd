@@ -64,24 +64,24 @@ Ici, $r=\operatorname{rang}(X_c)$ est le nombre de valeurs propres strictement p
 ## Exemple calculé : covariance, valeurs propres et variance conservée
 
 Prenons quatre observations (en lignes) et deux variables, déjà centrées :
-\[
+$$
 X_c=\begin{bmatrix}-1&0\\1&0\\0&-2\\0&2\end{bmatrix}.
-\]
-On a \(n=4\) observations. Avec la convention de covariance empirique,
-\[
+$$
+On a $n=4$ observations. Avec la convention de covariance empirique,
+$$
 X_c^TX_c=\begin{bmatrix}2&0\\0&8\end{bmatrix},
 \qquad
 S=\frac{X_c^TX_c}{n-1}
 =\begin{bmatrix}2/3&0\\0&8/3\end{bmatrix}.
-\]
-Les couples propres sont \((2/3,e_1)\) et \((8/3,e_2)\). La première composante principale est donc \(e_2\), et non \(e_1\), et son vecteur de scores vaut
-\[
+$$
+Les couples propres sont $(2/3,e_1)$ et $(8/3,e_2)$. La première composante principale est donc $e_2$, et non $e_1$, et son vecteur de scores vaut
+$$
 X_ce_2=\begin{bmatrix}0\\0\\-2\\2\end{bmatrix}.
-\]
-La variance totale vaut \(2/3+8/3=10/3\). En ne gardant que PC1, on conserve
-\[
+$$
+La variance totale vaut $2/3+8/3=10/3$. En ne gardant que PC1, on conserve
+$$
 \frac{8/3}{10/3}=\frac45=0{,}8=80\%
-\]
+$$
 de la variance empirique. Il s'agit d'une propriété de variance/reconstruction, pas d'une garantie d'utilité prédictive.
 
 [Explication complète de l'ACP](pca.qmd) · [Flashcards](pca-flashcards.qmd) · [English](../../../topics/representation/pca-cheat-sheet.qmd)
