@@ -9,13 +9,13 @@ This map is not a rigid course sequence. It distinguishes prerequisites, concept
 ## First conceptual path
 
 ```text
-Vectors and matrices
+[Vectors and matrices](topics/foundations/linear-algebra/vectors-matrices.qmd)
         |
-        +----> Eigenvalues and eigenvectors
+        +----> [Eigenvalues and eigenvectors](topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
         |                 |
-        +----> Singular value decomposition
+        +----> [Singular value decomposition](topics/foundations/linear-algebra/svd.qmd)
                           |
-                          +----> Principal component analysis
+                          +----> [Principal component analysis](topics/representation/pca.qmd)
 
 Probability and statistics
         |
