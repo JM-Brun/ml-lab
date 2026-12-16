@@ -8,6 +8,9 @@ lang: fr
 **Modèle mental :** une matrice représente une application linéaire dans des bases choisies. Ses colonnes sont les images des vecteurs de la base d'entrée.
 :::
 
+
+![Une application linéaire transforme une grille en grille de parallélogrammes.](../../../assets/diagrams/linear-map.svg){width=100%}
+
 ## L'application
 
 ```{mermaid}
