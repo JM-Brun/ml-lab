@@ -47,7 +47,7 @@ Av_i=\sigma_i u_i,\qquad
 A^TAv_i=\sigma_i^2v_i.
 $$
 
-- Singular values are square roots of eigenvalues of \(A^TA\).
+- Nonzero singular values are square roots of the nonzero eigenvalues of \(A^TA\); zero-padding depends on the dimension convention.
 - Rank equals the number of nonzero singular values (exact arithmetic).
 - For a real matrix, \(A^TA\) and \(AA^T\) are symmetric positive semidefinite.
 
