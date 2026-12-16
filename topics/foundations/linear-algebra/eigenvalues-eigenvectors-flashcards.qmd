@@ -1,0 +1,70 @@
+---
+title: "Eigenvalues and eigenvectors — flashcards"
+subtitle: "Active recall: invariant directions and spectral structure"
+---
+
+::: {.callout-note}
+Answer before opening. These cards test definitions, conditions and interpretation—not just terminology.
+:::
+
+<details><summary><strong>1 · What is an eigenpair?</strong></summary>
+
+A scalar \(\lambda\) and nonzero vector \(v\) satisfying \(Av=\lambda v\).
+</details>
+
+<details><summary><strong>2 · Why must an eigenvector be nonzero?</strong></summary>
+
+The zero vector satisfies the equation for every scalar and therefore carries no information about an invariant direction.
+</details>
+
+<details><summary><strong>3 · How do you find eigenvalues?</strong></summary>
+
+Solve the characteristic equation \(\det(A-\lambda I)=0\).
+</details>
+
+<details><summary><strong>4 · How do you find the eigenspace for λ?</strong></summary>
+
+Compute \(\ker(A-\lambda I)\), the set of solutions to \((A-\lambda I)v=0\).
+</details>
+
+<details><summary><strong>5 · What is geometric multiplicity?</strong></summary>
+
+The dimension of the eigenspace: the number of independent eigenvectors associated with λ.
+</details>
+
+<details><summary><strong>6 · What is algebraic multiplicity?</strong></summary>
+
+The multiplicity of λ as a root of the characteristic polynomial.
+</details>
+
+<details><summary><strong>7 · Does a repeated eigenvalue imply non-diagonalizability?</strong></summary>
+
+No. Diagonalizability depends on having a complete eigenbasis; repeated eigenvalues may have enough independent eigenvectors.
+</details>
+
+<details><summary><strong>8 · What does the spectral theorem guarantee?</strong></summary>
+
+A real symmetric matrix has an orthonormal eigenbasis and can be written \(A=Q\Lambda Q^T\).
+</details>
+
+<details><summary><strong>9 · Why are covariance eigenvalues nonnegative?</strong></summary>
+
+Covariance matrices are positive semidefinite: for every x, \(x^TSx\ge0\). Thus their eigenvalues are nonnegative.
+</details>
+
+<details><summary><strong>10 · What is the PCA connection?</strong></summary>
+
+Eigenvectors of the feature covariance matrix are principal directions; eigenvalues quantify variance along them.
+</details>
+
+<details><summary><strong>11 · Can a real matrix have complex eigenvalues?</strong></summary>
+
+Yes. Real entries do not guarantee real roots of the characteristic polynomial.
+</details>
+
+<details><summary><strong>12 · Is an eigenvector unique?</strong></summary>
+
+No. Every nonzero scalar multiple is also an eigenvector; the eigenspace is the invariant object.
+</details>
+
+[Full explanation](eigenvalues-eigenvectors.qmd) · [Visual cheat sheet](eigenvalues-eigenvectors-cheat-sheet.qmd) · [Français](../../../../fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors-flashcards.qmd)
