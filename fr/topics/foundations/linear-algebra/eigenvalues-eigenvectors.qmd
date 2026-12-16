@@ -18,6 +18,16 @@ Le scalaire $\lambda$ est la valeur propre : il décrit une dilatation signée. 
 
 Un vecteur propre n'est pas unique : tout multiple non nul convient. Le vecteur nul n'est jamais un vecteur propre.
 
+::: {.callout-tip .key-takeaway}
+**Idée centrale :** un vecteur propre conserve sa direction ; la valeur propre indique son facteur d'échelle signé.
+:::
+```{mermaid}
+flowchart LR
+ v["Direction v"] --> A["Appliquer A"]
+ A --> av["Av = λv"]
+ av --> s["Même droite ; facteur signé λ"]
+```
+
 ## 2. Calcul
 
 On réécrit
@@ -90,5 +100,8 @@ Le résultat dépend du centrage et de l'échelle des variables. Une variance é
 - [University of Nebraska–Lincoln](https://mathbooks.unl.edu/LinearAlgebra/Section-Describing-Eigenvalues-and-Eigenvectors.html) : exploration interactive.
 - [TU Delft — Eigenvalues and Eigenvectors](https://ocw.tudelft.nl/courses/linear-algebra-1/subjects/eigenvalues-and-eigenvectors/) : espaces propres et diagonalisation.
 - [Andréa Gourion — Interactive Linear Algebra](https://andreagourion.com/animations) : animations (usage non commercial indiqué par l'auteur).
+
+[English version](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
+
 
 [English version](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
