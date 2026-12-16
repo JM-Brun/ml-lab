@@ -113,3 +113,6 @@ The two invariant lines are perpendicular. The first is stretched by 3; the seco
 [Full explanation](eigenvalues-eigenvectors.qmd) · [Flashcards](eigenvalues-eigenvectors-flashcards.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd)
 
 **Compare the concepts:** [Eigenvalues vs singular values and exact vs numerical rank](linear-algebra-comparisons.qmd)
+
+
+[Applied exercises](applied-exercises.qmd)

@@ -1,0 +1,270 @@
+---
+title: "Applied exercises — linear algebra and PCA"
+subtitle: "Eight short problems with worked solutions"
+---
+
+Use each prompt before opening its solution. The exercises test interpretation and calculation, not memorisation.
+
+## 1. Vectors and matrices
+
+### Exercise 1 — A sensor-to-state map
+
+A linear model maps two sensor readings to three state indicators:
+
+$$
+A=\begin{bmatrix}1&0\\0&1\\1&1\end{bmatrix},
+\qquad
+x=\begin{bmatrix}2\\-1\end{bmatrix}.
+$$
+
+1. Compute the output $Ax$.
+2. Determine the rank and nullity of $A$.
+3. Describe the set of reachable outputs in $\mathbb R^3$.
+
+<details>
+<summary><strong>Worked solution</strong></summary>
+
+The output is
+
+$$
+Ax=\begin{bmatrix}2\\-1\\1\end{bmatrix}.
+$$
+
+The two columns $(1,0,1)^T$ and $(0,1,1)^T$ are independent, so $\operatorname{rank}(A)=2$. Since $A$ has two columns, rank–nullity gives $\dim\ker(A)=2-2=0$.
+
+For an arbitrary input $(a,b)^T$, the output is $(a,b,a+b)^T$. Thus the image is the plane
+
+$$
+\operatorname{im}(A)=\{(y_1,y_2,y_3)\in\mathbb R^3:
+y_3=y_1+y_2\}.
+$$
+
+The map is injective but not surjective onto $\mathbb R^3$.
+</details>
+
+### Exercise 2 — Composing two transformations
+
+A first transformation maps three measurements to two intermediate features, and a second maps those features to four scores. Let $A\in\mathbb R^{2\times3}$ and $B\in\mathbb R^{4\times2}$.
+
+1. Which product represents “first apply A, then B”?
+2. What are the dimensions of the composite matrix?
+3. Is $AB$ defined?
+
+<details>
+<summary><strong>Worked solution</strong></summary>
+
+The composition is $BA$, because the rightmost transformation acts first:
+
+$$
+\mathbb R^3\xrightarrow{A}\mathbb R^2
+\xrightarrow{B}\mathbb R^4,
+\qquad BA\in\mathbb R^{4\times3}.
+$$
+
+The product $AB$ is not defined: its inner dimensions would be $3$ and $4$, which do not match. This is a useful dimensional check before doing any numerical multiplication.
+</details>
+
+## 2. Eigenvalues and eigenvectors
+
+### Exercise 3 — Separating two modes
+
+A symmetric system is represented by
+
+$$
+A=\begin{bmatrix}4&1\\1&4\end{bmatrix}.
+$$
+
+1. Find its eigenvalues and one eigenvector for each.
+2. Decompose $x=(3,1)^T$ into the two eigendirections.
+3. Compute $Ax$ using that decomposition.
+
+<details>
+<summary><strong>Worked solution</strong></summary>
+
+The characteristic equation is
+
+$$
+(4-\lambda)^2-1=0,
+$$
+
+so $\lambda_1=5$ with eigenvector $v_1=(1,1)^T$, and $\lambda_2=3$ with eigenvector $v_2=(1,-1)^T$.
+
+Write
+
+$$
+(3,1)^T=2(1,1)^T+1(1,-1)^T.
+$$
+
+Applying $A$ scales each eigendirection by its eigenvalue:
+
+$$
+Ax=2\cdot5(1,1)^T+1\cdot3(1,-1)^T
+=(13,7)^T.
+$$
+
+Direct multiplication gives the same result. The decomposition makes the distinct amplification of the two modes explicit.
+</details>
+
+### Exercise 4 — A repeated eigenvalue is not enough
+
+Consider
+
+$$
+C=\begin{bmatrix}2&1\\0&2\end{bmatrix}.
+$$
+
+1. Find its eigenvalue and eigenspace.
+2. Is $C$ diagonalizable over $\mathbb R$?
+3. Explain why the repeated eigenvalue alone does not answer the question.
+
+<details>
+<summary><strong>Worked solution</strong></summary>
+
+The characteristic polynomial is $(2-\lambda)^2$, so the only eigenvalue is $2$ with algebraic multiplicity $2$.
+
+Solving $(C-2I)v=0$ gives
+
+$$
+\begin{bmatrix}0&1\\0&0\end{bmatrix}
+\begin{bmatrix}v_1\\v_2\end{bmatrix}=0
+\quad\Longrightarrow\quad v_2=0.
+$$
+
+The eigenspace is $\operatorname{span}\{(1,0)^T\}$ and has dimension $1$. A $2\times2$ matrix needs two independent eigenvectors to be diagonalizable, so $C$ is not diagonalizable.
+
+The geometric multiplicity is smaller than the algebraic multiplicity. By contrast, a repeated eigenvalue of a symmetric matrix still has a full orthonormal eigenbasis.
+</details>
+
+## 3. Singular value decomposition
+
+### Exercise 5 — Read the singular directions
+
+Let
+
+$$
+A=\begin{bmatrix}0&3\\2&0\end{bmatrix}.
+$$
+
+Find an SVD $A=U\Sigma V^T$ and verify the two singular-vector relations.
+
+<details>
+<summary><strong>Worked solution</strong></summary>
+
+One valid choice is
+
+$$
+U=I,\qquad
+\Sigma=\begin{bmatrix}3&0\\0&2\end{bmatrix},
+\qquad
+V^T=\begin{bmatrix}0&1\\1&0\end{bmatrix}.
+$$
+
+Both $U$ and $V$ are orthogonal. The right singular vectors are $v_1=e_2$ and $v_2=e_1$; the left singular vectors are $u_1=e_1$ and $u_2=e_2$.
+
+Indeed,
+
+$$
+Av_1=Ae_2=3e_1=3u_1,
+\qquad
+Av_2=Ae_1=2e_2=2u_2.
+$$
+
+The singular values are $3$ and $2$, in descending order. The map swaps the input axes and then scales the resulting directions by these factors.
+</details>
+
+### Exercise 6 — Quantifying a rank-one approximation
+
+A matrix has singular values $\sigma_1=4$ and $\sigma_2=1$.
+
+1. What is the Frobenius reconstruction error when retaining only the leading singular triplet?
+2. What is the spectral-norm error?
+3. Why is this the best rank-one approximation in both norms?
+
+<details>
+<summary><strong>Worked solution</strong></summary>
+
+For the truncated SVD $A_1$, the discarded singular value is $1$. Therefore
+
+$$
+\|A-A_1\|_F=\sqrt{1^2}=1,
+\qquad
+\|A-A_1\|_2=1.
+$$
+
+The Eckart–Young–Mirsky theorem states that truncating the SVD minimises the approximation error among all matrices of rank at most one, in both the spectral and Frobenius norms. The result concerns matrix reconstruction, not predictive performance on a separate target.
+</details>
+
+## 4. Principal component analysis
+
+### Exercise 7 — Find the principal axes from covariance
+
+A centred two-feature dataset has sample covariance
+
+$$
+S=\begin{bmatrix}5&2\\2&2\end{bmatrix}.
+$$
+
+1. Find its eigenvalues.
+2. Identify a direction for the first principal component.
+3. Compute the explained-variance ratio of the first component.
+
+<details>
+<summary><strong>Worked solution</strong></summary>
+
+The characteristic polynomial is
+
+$$
+(5-\lambda)(2-\lambda)-4
+=\lambda^2-7\lambda+6
+=(\lambda-6)(\lambda-1).
+$$
+
+The eigenvalues are $6$ and $1$. For $\lambda_1=6$, an eigenvector is $(2,1)^T$, so a unit first principal direction is
+
+$$
+w_1=\frac{1}{\sqrt5}(2,1)^T.
+$$
+
+The total variance is $6+1=7$, hence
+
+$$
+\operatorname{EVR}_1=\frac67\approx85.7\%.
+$$
+
+The sign of the principal direction is arbitrary. The ratio describes variance captured, not predictive usefulness.
+</details>
+
+### Exercise 8 — Project observations and interpret scores
+
+Three centred observations are
+
+$$
+X_c=\begin{bmatrix}-1&-1\\0&0\\1&1\end{bmatrix}.
+$$
+
+1. Find a unit principal direction.
+2. Compute the one-dimensional scores.
+3. What proportion of total variance is retained by this component?
+
+<details>
+<summary><strong>Worked solution</strong></summary>
+
+All rows lie on the line spanned by $(1,1)^T$. A unit principal direction is
+
+$$
+w_1=\frac1{\sqrt2}(1,1)^T.
+$$
+
+The scores are
+
+$$
+Z=X_cw_1
+=\begin{bmatrix}-\sqrt2\\0\\\sqrt2\end{bmatrix}.
+$$
+
+The centred data matrix has rank one, so its covariance has exactly one positive eigenvalue. The first component therefore retains $100\%$ of the total variance and reconstructs these observations exactly (in exact arithmetic).
+</details>
+
+---
+
+[Vectors/matrices](vectors-matrices-cheat-sheet.qmd) · [Eigenvalues](eigenvalues-eigenvectors-cheat-sheet.qmd) · [SVD](svd-cheat-sheet.qmd) · [PCA](../../representation/pca-cheat-sheet.qmd)

@@ -134,3 +134,6 @@ $$
 [Full PCA explanation](pca.qmd) · [Flashcards](pca-flashcards.qmd) · [Français](../../fr/topics/representation/pca-cheat-sheet.qmd)
 
 **Compare the concepts:** [PCA vs SVD, eigenvalues vs singular values, and numerical rank](../foundations/linear-algebra/linear-algebra-comparisons.qmd)
+
+
+[Applied exercises](../foundations/linear-algebra/applied-exercises.qmd)

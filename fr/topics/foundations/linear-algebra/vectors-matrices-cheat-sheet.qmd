@@ -108,3 +108,6 @@ On peut aussi écrire $Ax=2a_1-a_2$ : une combinaison linéaire des colonnes. Ce
 - Gilbert Strang, [The Four Fundamental Subspaces: 4 Lines](https://web.mit.edu/~linalg/webpage/Essays/newpaper_ver3.pdf) : énoncé formel et relations géométriques entre les quatre sous-espaces.
 
 **Comparer les notions :** [ACP vs SVD, valeurs propres vs singulières et rang numérique](linear-algebra-comparisons.qmd)
+
+
+[Exercices appliqués](applied-exercises.qmd)
