@@ -69,4 +69,35 @@ Individual eigenvectors can be sensitive to small perturbations. Interpret the a
 The projection onto the leading $k$-dimensional principal subspace minimises total squared reconstruction error among rank-$k$ linear subspaces (with the stated centring and Euclidean/Frobenius criterion).
 </details>
 
+
+<details>
+<summary><strong>11 · Why centre the data before standard PCA?</strong></summary>
+
+PCA describes variation around the mean. Without centring, the leading direction can be dominated by the offset of the data cloud from the origin.
+</details>
+
+<details>
+<summary><strong>12 · What does an explained-variance ratio measure?</strong></summary>
+
+For component $i$, it is $\lambda_i/\sum_j\lambda_j$: the fraction of total variance represented by that component.
+</details>
+
+<details>
+<summary><strong>13 · What is the effect of whitening?</strong></summary>
+
+Whitening rescales retained component scores to unit variance. It changes distances and noise amplification, so it is not a neutral post-processing step.
+</details>
+
+<details>
+<summary><strong>14 · Why can PCA change when features are rescaled?</strong></summary>
+
+PCA depends on the covariance geometry. Rescaling features changes that geometry and can change the principal directions and explained-variance ordering.
+</details>
+
+<details>
+<summary><strong>15 · What if a retained eigenvalue is repeated?</strong></summary>
+
+The corresponding principal subspace is defined, but individual axes within it are not unique; different valid orthonormal bases describe the same subspace.
+</details>
+
 [Visual cheat sheet](pca-cheat-sheet.qmd) · [Full PCA explanation](pca.qmd) · [Français](../../fr/topics/representation/pca-flashcards.qmd)
