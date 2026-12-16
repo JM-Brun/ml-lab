@@ -48,7 +48,7 @@ Av_i=\sigma_i u_i,\qquad
 A^TAv_i=\sigma_i^2v_i.
 $$
 
-- Les valeurs singulières sont les racines des valeurs propres de \(A^TA\).
+- Les valeurs singulières non nulles sont les racines des valeurs propres non nulles de \(A^TA\) ; la complétion par des zéros dépend des dimensions.
 - Le rang est le nombre de valeurs singulières non nulles (en arithmétique exacte).
 - Pour une matrice réelle, \(A^TA\) et \(AA^T\) sont symétriques semi-définies positives.
 
