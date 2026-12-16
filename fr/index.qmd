@@ -1,0 +1,30 @@
+---
+title: "ML Lab — comprendre et visualiser le machine learning"
+lang: fr
+---
+
+# Comprendre les mécanismes, pas seulement les formules
+
+ML Lab rassemble des fiches pédagogiques visuelles consacrées au machine learning. Chaque sujet relie intuition, mathématiques, mécanismes algorithmiques et interprétation pratique.
+
+::: {.callout-note}
+**Exigence éditoriale.** Une formule sans hypothèses est incomplète ; un schéma sans fonction explicative est décoratif ; une synthèse sans références traçables n'est pas une ressource fiable.
+:::
+
+## Parcours de fondations mathématiques
+
+- [Vecteurs et matrices](topics/foundations/linear-algebra/vectors-matrices.qmd)
+- [Valeurs propres et vecteurs propres](topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
+- [Décomposition en valeurs singulières (SVD)](topics/foundations/linear-algebra/svd.qmd)
+- [Analyse en composantes principales (ACP)](topics/representation/pca.qmd)
+
+Ces quatre fiches sont des brouillons pédagogiques : elles ne sont pas encore des contenus validés.
+
+## Explorer la bibliothèque
+
+- [Catalogue des sujets](catalog.qmd)
+- [Carte des apprentissages](learning-map.qmd)
+
+Les recherches documentaires et la comparaison des sources sont réalisées dans le dépôt privé Wiki Knowledge. ML Lab publie la synthèse pédagogique, ses références et ses limites.
+
+[English version](../index.qmd)

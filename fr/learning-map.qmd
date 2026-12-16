@@ -1,0 +1,33 @@
+---
+title: "Carte des apprentissages"
+lang: fr
+---
+
+# Concepts et dépendances
+
+Cette carte distingue les prérequis réels des simples rapprochements conceptuels.
+
+## Premier parcours mathématique
+
+1. [Vecteurs et matrices](topics/foundations/linear-algebra/vectors-matrices.qmd) — espaces vectoriels, bases, applications linéaires et rang.
+2. [Valeurs propres et vecteurs propres](topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) — directions invariantes et structure spectrale.
+3. [Décomposition en valeurs singulières](topics/foundations/linear-algebra/svd.qmd) — factorisation orthogonale, matrices rectangulaires et approximation de rang faible.
+4. [Analyse en composantes principales](topics/representation/pca.qmd) — projection maximisant la variance, reliée à la covariance et à la SVD.
+
+L'ACP peut être introduite géométriquement avant une dérivation spectrale complète. La SVD constitue un pont général entre algèbre linéaire et calcul.
+
+## Types de relations
+
+- **prérequis** : dépendance nécessaire à l'apprentissage ;
+- **s'appuie sur** : extension ou application d'un concept ;
+- **alternative** : autre méthode répondant à un problème proche ;
+- **comparaison** : contraste utile à la compréhension ;
+- **partie de** : appartenance à une famille plus large.
+
+Ne pas transformer chaque association en prérequis : cela rendrait le parcours artificiellement rigide.
+
+::: {.callout-note}
+Les quatre fiches liées sont des brouillons pédagogiques et non des contenus validés.
+:::
+
+[English version](../learning-map.qmd)

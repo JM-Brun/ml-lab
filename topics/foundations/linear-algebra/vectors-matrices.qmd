@@ -13,6 +13,17 @@ A **vector** is an element of a vector space. A **matrix** represents a linear m
 
 For machine learning, vectors encode observations, features, parameters and gradients. Matrices encode datasets, linear models, projections, covariance operators and transformations between representations.
 
+::: {.callout-tip .key-takeaway}
+**Core idea:** a matrix is the coordinate representation of a linear transformation; its columns show where the input basis vectors go.
+:::
+
+```{mermaid}
+flowchart LR
+  x["Input vector x ∈ ℝⁿ"] --> A["Linear map A"]
+  A --> y["Output Ax ∈ ℝᵐ"]
+  A --> c["Columns = images of basis vectors"]
+```
+
 ## 2. Vectors, span and basis
 
 A linear combination of vectors is
@@ -114,3 +125,6 @@ The columns are the images of the standard basis vectors. They are independent, 
 - [3Blue1Brown — Linear Transformations and Matrices](https://www.3blue1brown.com/lessons/linear-transformations/): matrices as images of basis vectors.
 
 Private Wiki Knowledge source IDs (pending PR #789): `src-3blue1brown-linear-algebra-foundations`, `src-mit-ocw-1806-linear-algebra`, `src-3blue1brown-linear-transformations`.
+
+
+[Français — version traduite](../../../fr/topics/foundations/linear-algebra/vectors-matrices.qmd)

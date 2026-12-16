@@ -17,6 +17,8 @@ website:
       - href: learning-map.qmd
         text: Learning map
     right:
+      - text: Français
+        href: fr/index.qmd
       - icon: github
         href: "https://github.com/JM-Brun/ml-lab"
   sidebar:
@@ -26,6 +28,8 @@ website:
       - index.qmd
       - catalog.qmd
       - learning-map.qmd
+      - text: "Version française"
+        href: fr/index.qmd
       - section: Foundations
         contents:
           - auto: topics/foundations

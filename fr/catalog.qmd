@@ -1,0 +1,34 @@
+---
+title: "Catalogue des sujets"
+lang: fr
+---
+
+# Parcourir les domaines
+
+| Domaine | Couverture |
+|---|---|
+| Fondements mathématiques | Algèbre linéaire, probabilités, statistiques, optimisation |
+| Représentation et réduction de dimension | ACP, SVD, plongements, variétés |
+| Apprentissage supervisé | Régression, classification, méthodes à noyau, arbres |
+| Méthodes ensemblistes | Bagging, forêts aléatoires, boosting, stacking |
+| Apprentissage non supervisé | Clustering, mélanges, détection d'anomalies |
+| Deep learning | Réseaux de neurones, architectures, optimisation |
+| Évaluation | Généralisation, validation, métriques, calibration, fuite de données |
+| Paradigmes avancés | Apprentissage semi-supervisé, auto-supervisé, transfert, causal, renforcement |
+
+## Premier ensemble de fiches
+
+| Sujet | Domaine | Intérêt pédagogique |
+|---|---|---|
+| [Vecteurs et matrices](topics/foundations/linear-algebra/vectors-matrices.qmd) | Fondements | Langage commun à de nombreuses méthodes ML |
+| [Valeurs propres et vecteurs propres](topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) | Fondements | Structure spectrale et ACP |
+| [Décomposition en valeurs singulières](topics/foundations/linear-algebra/svd.qmd) | Fondements | Approximation et ACP |
+| [Analyse en composantes principales](topics/representation/pca.qmd) | Représentation | Géométrie et statistique |
+| Biais–variance | Évaluation | Généralisation |
+| Régularisation L1/L2 | Supervisé | Géométrie et complexité |
+| Validation croisée | Évaluation | Évaluation et fuite de données |
+| K-means | Non supervisé | Mécanisme itératif |
+| Arbres de décision | Supervisé | Critères de séparation |
+| Forêts aléatoires | Ensembles | Bagging et réduction de variance |
+
+[English version](../catalog.qmd)

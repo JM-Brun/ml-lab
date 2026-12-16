@@ -1,0 +1,107 @@
+---
+title: "Valeurs propres et vecteurs propres"
+subtitle: "Les directions préservées par une transformation linéaire"
+lang: fr
+---
+
+::: {.callout-warning}
+**Statut : brouillon pédagogique.** Les sources sont proposées dans [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788). La revue mathématique reste ouverte.
+:::
+
+## 1. La question
+
+Pour une matrice carrée $A\in\mathbb R^{n\times n}$, un vecteur propre est un vecteur non nul dont l'image reste sur la même droite vectorielle :
+$$
+Av=\lambda v,\qquad v\ne0.
+$$
+Le scalaire $\lambda$ est la valeur propre : il décrit une dilatation signée. Une valeur négative inverse le sens ; une valeur nulle envoie le vecteur sur zéro.
+
+Un vecteur propre n'est pas unique : tout multiple non nul convient. Le vecteur nul n'est jamais un vecteur propre.
+
+::: {.callout-tip .key-takeaway}
+**Idée centrale :** un vecteur propre conserve sa direction ; la valeur propre indique son facteur d'échelle signé.
+:::
+```{mermaid}
+flowchart LR
+ v["Direction v"] --> A["Appliquer A"]
+ A --> av["Av = λv"]
+ av --> s["Même droite ; facteur signé λ"]
+```
+
+## 2. Calcul
+
+On réécrit
+$$
+(A-\lambda I)v=0.
+$$
+Une solution non nulle existe si et seulement si $A-\lambda I$ est singulière :
+$$
+\det(A-\lambda I)=0.
+$$
+On résout d'abord l'équation caractéristique, puis le système $(A-\lambda I)v=0$ pour obtenir chaque sous-espace propre.
+
+Le corps de calcul compte : une matrice réelle peut avoir des valeurs propres complexes et ne posséder aucune direction propre réelle correspondante.
+
+## 3. Exemple
+
+Pour
+$$
+A=\begin{bmatrix}3&0\\0&1\end{bmatrix},
+$$
+le polynôme caractéristique est $(3-\lambda)(1-\lambda)$. Les valeurs propres sont 3 et 1 ; les sous-espaces propres sont engendrés par $(1,0)^T$ et $(0,1)^T$. Le premier axe est dilaté par 3, le second reste inchangé.
+
+## 4. Sous-espaces et multiplicités
+
+Le sous-espace propre est $E_\lambda=\ker(A-\lambda I)$.
+
+- **Multiplicité algébrique** : multiplicité de $\lambda$ comme racine du polynôme caractéristique.
+- **Multiplicité géométrique** : dimension de $E_\lambda$.
+
+La multiplicité géométrique est comprise entre 1 et la multiplicité algébrique. Une matrice est diagonalisable sur un corps si et seulement si elle possède une base de vecteurs propres sur ce corps. Une valeur propre répétée n'implique pas automatiquement une matrice non diagonalisable.
+
+## 5. Matrices symétriques
+
+Pour une matrice réelle symétrique $A=A^T$, le théorème spectral garantit une base orthonormée de vecteurs propres :
+$$
+A=Q\Lambda Q^T,
+$$
+où $Q$ est orthogonale et $\Lambda$ diagonale réelle.
+
+Les matrices de covariance sont symétriques et semi-définies positives : leurs valeurs propres sont donc non négatives. Cette propriété ne vaut pas pour toute matrice carrée.
+
+## 6. Lien avec l'ACP
+
+Pour des données centrées $X\in\mathbb R^{n\times p}$, la covariance empirique est $S=X^TX/(n-1)$. Ses vecteurs propres donnent les directions principales dans l'espace des variables ; ses valeurs propres mesurent la variance dans ces directions. L'ACP les ordonne par valeur propre décroissante.
+
+Le résultat dépend du centrage et de l'échelle des variables. Une variance élevée n'implique pas une utilité prédictive.
+
+## 7. Erreurs fréquentes
+
+- Appeler le vecteur nul un vecteur propre.
+- Confondre vecteur propre et direction/sous-espace propre.
+- Supposer qu'une matrice réelle possède toujours une base propre réelle.
+- Déduire la non-diagonalisabilité d'une valeur propre répétée.
+- Appliquer le théorème spectral à une matrice non symétrique.
+
+## Fiche de révision
+
+| Question | Réponse courte |
+|---|---|
+| Équation propre ? | $Av=\lambda v$, $v\ne0$ |
+| Équation caractéristique ? | $\det(A-\lambda I)=0$ |
+| Sous-espace propre ? | $\ker(A-\lambda I)$ |
+| Multiplicités ? | Racine du polynôme vs dimension du sous-espace |
+| Matrice symétrique réelle ? | Diagonalisable orthogonalement |
+| Lien ACP ? | Les vecteurs propres de la covariance sont les directions principales |
+
+## Inspirations pédagogiques
+
+- [3Blue1Brown — Eigenvectors and Eigenvalues](https://www.3blue1brown.com/lessons/eigenvalues/) : intuition géométrique.
+- [University of Nebraska–Lincoln](https://mathbooks.unl.edu/LinearAlgebra/Section-Describing-Eigenvalues-and-Eigenvectors.html) : exploration interactive.
+- [TU Delft — Eigenvalues and Eigenvectors](https://ocw.tudelft.nl/courses/linear-algebra-1/subjects/eigenvalues-and-eigenvectors/) : espaces propres et diagonalisation.
+- [Andréa Gourion — Interactive Linear Algebra](https://andreagourion.com/animations) : animations (usage non commercial indiqué par l'auteur).
+
+[English version](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
+
+
+[English version](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)

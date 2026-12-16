@@ -4,6 +4,8 @@ title: "Machine learning, understood and visualised"
 
 # Learn the mechanism, not just the formula
 
+[Français](fr/index.qmd) · English
+
 ML Lab is a structured collection of visual learning resources for machine learning. Each topic connects intuition, mathematics, algorithmic mechanics and practical interpretation.
 
 ::: {.callout-note}
@@ -11,6 +13,10 @@ ML Lab is a structured collection of visual learning resources for machine learn
 :::
 
 ## Start with the mathematical foundations
+
+::: {.callout-tip .key-takeaway}
+**The learning loop:** intuition → formal model → worked example → limits → retrieval practice. Visuals must explain a mechanism, not merely decorate a page.
+:::
 
 The first learning sequence is now available as pedagogical drafts:
 

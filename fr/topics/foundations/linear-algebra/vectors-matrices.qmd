@@ -1,0 +1,95 @@
+---
+title: "Vecteurs et matrices"
+subtitle: "Représenter des espaces et des transformations linéaires"
+lang: fr
+---
+
+::: {.callout-warning}
+**Statut : brouillon pédagogique.** La sélection de sources est proposée dans [Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789). La revue mathématique reste à effectuer.
+:::
+
+## 1. L'idée centrale
+
+Un vecteur représente un élément d'un espace vectoriel. Une matrice représente une application linéaire entre espaces de coordonnées. Pour $A\in\mathbb R^{m\times n}$, l'application $x\mapsto Ax$ transforme un vecteur de $\mathbb R^n$ en un vecteur de $\mathbb R^m$.
+
+::: {.callout-tip}
+**À retenir.** Les colonnes de $A$ sont les images des vecteurs de la base canonique du domaine. Multiplier par une matrice revient à appliquer une transformation, pas seulement à effectuer une recette de calcul.
+:::
+
+::: {.callout-tip .key-takeaway}
+**Idée centrale :** une matrice représente une transformation linéaire ; ses colonnes indiquent l'image des vecteurs de la base d'entrée.
+:::
+```{mermaid}
+flowchart LR
+ x["Vecteur x ∈ ℝⁿ"] --> A["Application linéaire A"]
+ A --> y["Image Ax ∈ ℝᵐ"]
+ A --> c["Colonnes = images des vecteurs de base"]
+```
+
+## 2. Espaces, bases et coordonnées
+
+Un espace vectoriel est un ensemble muni d'une addition et d'une multiplication scalaire satisfaisant les axiomes usuels. Une famille engendre l'espace si toute combinaison linéaire de ses éléments peut représenter un vecteur de cet espace. Une base est une famille à la fois libre et génératrice.
+
+La dimension est le nombre de vecteurs d'une base. Les coordonnées dépendent du choix de base ; le vecteur géométrique, lui, ne dépend pas de cette représentation.
+
+## 3. Ce que décrit une matrice
+
+Pour $A\in\mathbb R^{m\times n}$ :
+
+- l'espace colonne $\operatorname{Col}(A)$ est l'image de l'application ;
+- le noyau $\operatorname{Ker}(A)$ contient les vecteurs envoyés sur zéro ;
+- l'espace ligne est engendré par les lignes ;
+- le noyau à gauche est $\operatorname{Ker}(A^T)$.
+
+Le rang est la dimension de l'image. Le théorème du rang donne
+$$
+\operatorname{rank}(A)+\operatorname{nullity}(A)=n.
+$$
+
+## 4. Produit matriciel et composition
+
+Si $A$ représente une application $T$ et $B$ une application $S$, alors $AB$ représente la composition $T\circ S$ lorsque les dimensions sont compatibles. L'ordre compte : en général $AB\ne BA$.
+
+Le produit $Ax$ est une combinaison linéaire des colonnes de $A$, pondérées par les coordonnées de $x$.
+
+## 5. Géométrie et orthogonalité
+
+Une matrice orthogonale $Q$ vérifie $Q^TQ=I$. Elle préserve les produits scalaires, les longueurs et les angles. Une projection orthogonale sur un sous-espace est une transformation particulière qui élimine la composante orthogonale à ce sous-espace.
+
+## 6. Exemple interprétable
+
+Considérons
+$$
+A=\begin{bmatrix}1&2&0\\0&1&1\end{bmatrix}.
+$$
+Cette matrice définit une application de $\mathbb R^3$ vers $\mathbb R^2$. Son rang vaut 2 : l'image est tout $\mathbb R^2$. Le noyau est de dimension 1, conformément au théorème du rang.
+
+## 7. Erreurs fréquentes
+
+- Confondre un vecteur et ses coordonnées dans une base.
+- Supposer qu'une matrice est nécessairement carrée.
+- Inverser l'ordre d'une composition.
+- Confondre noyau et noyau à gauche.
+- Qualifier de linéaire une application affine avec biais non nul.
+
+## Fiche de révision
+
+| Question | Réponse courte |
+|---|---|
+| Action d'une matrice $m\times n$ ? | $\mathbb R^n\to\mathbb R^m$ |
+| Que codent ses colonnes ? | Les images des vecteurs de base |
+| Rang ? | Dimension de l'espace colonne |
+| Théorème du rang ? | $\operatorname{rang}(A)+\operatorname{nullité}(A)=n$ |
+| Produit matriciel ? | Composition d'applications linéaires |
+| Matrice orthogonale ? | $Q^TQ=I$, géométrie euclidienne préservée |
+
+## Inspirations pédagogiques
+
+- [3Blue1Brown — Essence of Linear Algebra](https://www.3blue1brown.com/topics/linear-algebra) : intuition géométrique.
+- [MIT OpenCourseWare — 18.06](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/) : cours, notes et exercices.
+- [3Blue1Brown — Linear Transformations](https://www.3blue1brown.com/lessons/linear-transformations/) : matrices comme images des vecteurs de base.
+
+[English version](../../../../topics/foundations/linear-algebra/vectors-matrices.qmd)
+
+
+[English version](../../../../topics/foundations/linear-algebra/vectors-matrices.qmd)
