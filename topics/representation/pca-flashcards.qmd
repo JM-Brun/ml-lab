@@ -1,0 +1,72 @@
+---
+title: "PCA — flashcards"
+subtitle: "Retrieval practice: explain the mechanism, not just the acronym"
+---
+
+::: {.callout-warning}
+**Status: pedagogical draft.** Cards are original and derived from the current PCA synthesis. They should be revisited after mathematical review.
+:::
+
+Use each prompt before opening its answer. The cards prioritise conceptual distinctions and common failure modes over trivia.
+
+<details>
+<summary><strong>1 · What optimisation problem defines the first principal component?</strong></summary>
+
+For centred data covariance $S$, maximise $w^TSw$ subject to $\|w\|_2=1$. The solution is a leading eigenvector of $S$.
+</details>
+
+<details>
+<summary><strong>2 · Why must principal directions be orthogonal?</strong></summary>
+
+The covariance matrix is real symmetric, so it admits an orthonormal eigenbasis. PCA selects orthogonal directions in descending eigenvalue order.
+</details>
+
+<details>
+<summary><strong>3 · What is the difference between scores and loadings?</strong></summary>
+
+Scores are observation coordinates in component space ($Z=X_cW_k$). Loadings describe how original variables contribute to the component directions; exact scaling conventions vary by definition and software.
+</details>
+
+<details>
+<summary><strong>4 · How are PCA eigenvalues related to singular values?</strong></summary>
+
+For $X_c=U\Sigma V^T$ and sample covariance $S=X_c^TX_c/(n-1)$, $\lambda_i=\sigma_i^2/(n-1)$. Columns of $V$ are principal directions.
+</details>
+
+<details>
+<summary><strong>5 · Does 95% explained variance mean 95% of predictive information is retained?</strong></summary>
+
+No. PCA is unsupervised and optimises variance / squared reconstruction, not prediction of a target. Low-variance directions can still carry predictive signal.
+</details>
+
+<details>
+<summary><strong>6 · Why is feature standardisation not automatic?</strong></summary>
+
+It changes the geometry by changing feature weights. It is appropriate when scale differences are nuisance effects, but may be misleading when units and magnitudes carry meaningful relative information.
+</details>
+
+<details>
+<summary><strong>7 · Why fit PCA inside the training pipeline?</strong></summary>
+
+To prevent information leakage. Means, scales and component directions must be estimated from training data only, then applied to validation/test data.
+</details>
+
+<details>
+<summary><strong>8 · What does a sign flip of a principal direction mean?</strong></summary>
+
+Nothing substantive: $w$ and $-w$ span the same axis. Scores flip sign too, while the represented subspace and reconstruction remain unchanged.
+</details>
+
+<details>
+<summary><strong>9 · What can happen when two eigenvalues are close?</strong></summary>
+
+Individual eigenvectors can be sensitive to small perturbations. Interpret the associated subspace and assess stability rather than over-interpreting a single axis.
+</details>
+
+<details>
+<summary><strong>10 · What is the optimality guarantee of truncated PCA?</strong></summary>
+
+The projection onto the leading $k$-dimensional principal subspace minimises total squared reconstruction error among rank-$k$ linear subspaces (with the stated centring and Euclidean/Frobenius criterion).
+</details>
+
+[Visual cheat sheet](pca-cheat-sheet.qmd) · [Full PCA explanation](pca.qmd) · [Français](../../fr/topics/representation/pca-flashcards.qmd)
