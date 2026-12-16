@@ -82,7 +82,7 @@ No. Its invariant directions may exist only over the complex field. A real matri
 
 <details><summary><strong>15 · Two eigenvalues are almost equal. Which is more stable: each eigenvector or their joint subspace?</strong></summary>
 
-Often the joint invariant subspace is more stable. Small perturbations can rotate individual eigenvectors strongly when eigenvalues are clustered; avoid over-interpreting axes separately.
+Often the joint invariant subspace is more stable. Small perturbations can rotate individual eigenvectors strongly when eigenvalues are clustered. The joint subspace is more stable when that cluster remains separated from the rest of the spectrum; avoid over-interpreting axes separately.
 </details>
 
 :::
