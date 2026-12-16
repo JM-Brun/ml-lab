@@ -104,7 +104,6 @@ $$
 4. Projeter sur les $k$ premières directions.
 5. Examiner séparément reconstruction, variance, stabilité et performance aval.
 
-[Explication complète de l'ACP](pca.qmd) · [Flashcards](pca-flashcards.qmd) · [English](../../../topics/representation/pca-cheat-sheet.qmd)
 
 ## Exemple calculé : covariance, valeurs propres et variance conservée
 
@@ -128,6 +127,8 @@ La variance totale vaut \(2/3+8/3=10/3\). En ne gardant que PC1, on conserve
 \frac{8/3}{10/3}=\frac45=0{,}8=80\%
 \]
 de la variance empirique. Il s'agit d'une propriété de variance/reconstruction, pas d'une garantie d'utilité prédictive.
+
+[Explication complète de l'ACP](pca.qmd) · [Flashcards](pca-flashcards.qmd) · [English](../../../topics/representation/pca-cheat-sheet.qmd)
 
 ## Références mathématiques
 
