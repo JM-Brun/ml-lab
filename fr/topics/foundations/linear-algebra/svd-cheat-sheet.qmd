@@ -27,7 +27,7 @@ flowchart LR
 \[
 A=U\Sigma V^T.
 \]
-Pour une matrice réelle, \(U\) et \(V\) sont orthogonales ; les valeurs singulières de \(\Sigma\) sont positives ou nulles. Pour une matrice complexe, la transposée est remplacée par l'adjointe.
+Pour une matrice réelle, \(U\) et \(V\) sont orthogonales ; les valeurs singulières de \(\Sigma\) sont positives ou nulles. Pour une matrice complexe, \(U\) et \(V\) sont unitaires et chaque transposée \(^T\) dans les formules suivantes doit être remplacée par l'adjointe \(^*\). Les formules qui suivent sont écrites dans le cas réel.
 
 ## Trois objets, trois rôles
 
