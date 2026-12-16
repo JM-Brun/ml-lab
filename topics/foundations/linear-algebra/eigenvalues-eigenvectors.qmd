@@ -104,4 +104,4 @@ The result depends on centring and feature scaling. High variance does not imply
 Private Wiki Knowledge source IDs (pending PR #788): `src-3blue1brown-eigenvalues-2016`, `src-unl-eigenvalues-interactive-textbook`, `src-tudelft-eigenvalues-course`, `src-gourion-linear-algebra-animations`.
 
 
-[Français — version traduite](../../../../fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
+[Français — version traduite](../../../fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
