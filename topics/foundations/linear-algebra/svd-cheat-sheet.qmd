@@ -115,3 +115,5 @@ This identity explains the theory; explicitly forming \(A^TA\) is usually not th
 - Carl Eckart and Gale Young (1936), [The Approximation of One Matrix by Another of Lower Rank](https://doi.org/10.1007/BF02288367), *Psychometrika* 1(3), 211–218: foundational low-rank approximation result underlying the Eckart–Young theorem.
 
 [Full explanation](svd.qmd) · [Flashcards](svd-flashcards.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/svd-cheat-sheet.qmd)
+
+**Compare the concepts:** [PCA vs SVD, eigenvalues vs singular values, and numerical rank](linear-algebra-comparisons.qmd)

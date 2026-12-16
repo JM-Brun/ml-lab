@@ -1,0 +1,106 @@
+---
+title: "Algèbre linéaire — comparaisons conceptuelles"
+subtitle: "ACP vs SVD · valeurs propres vs valeurs singulières · rang exact vs numérique"
+lang: fr
+---
+
+::: {.callout-tip .key-takeaway}
+**Choisir le bon objet selon la question.** L'ACP est un objectif statistique de projection ; la SVD est une factorisation matricielle. Les valeurs propres décrivent les directions invariantes d'un opérateur carré ; les valeurs singulières décrivent l'action de toute matrice entre espaces d'entrée et de sortie. Le rang numérique est un jugement dépendant d'une tolérance, pas une propriété algébrique exacte.
+:::
+
+## 1. ACP et SVD : liées, mais différentes
+
+| | ACP | SVD |
+|---|---|---|
+| Nature | Méthode statistique / objectif d'optimisation | Factorisation matricielle |
+| Entrée | Observations et variables, avec choix explicites de centrage/réduction | Toute matrice réelle ou complexe |
+| Question | Quelles directions orthogonales conservent le plus de variance ? | Comment cette matrice agit-elle selon des directions orthogonales d'entrée et de sortie ? |
+| Sorties | Axes principaux, scores, variance expliquée | Valeurs singulières et vecteurs singuliers gauches/droits |
+| Rôle de \(k\) | Nombre de composantes conservées | Niveau de troncature d'une approximation de bas rang |
+
+Pour une matrice centrée observations × variables \(X_c\in\mathbb R^{n\times p}\), la SVD réduite s'écrit
+\[
+X_c=U\Sigma V^T.
+\]
+Les colonnes de (V) sont les directions principales. Avec la convention de covariance empirique,
+\[
+S=\frac{X_c^TX_c}{n-1},
+\qquad
+\lambda_i(S)=\frac{\sigma_i^2}{n-1}.
+\]
+L'ACP peut donc être calculée par la SVD des données centrées ou par la décomposition spectrale de leur matrice de covariance. En arithmétique exacte, ces deux voies de calcul donnent les mêmes sous-espaces principaux.
+
+**Choix déterminants :** le centrage fait partie de l'ACP usuelle fondée sur la covariance ; réduire chaque variable change la métrique et donc le résultat. La SVD, à elle seule, ne décide pas si les données doivent être centrées ou standardisées.
+
+```{mermaid}
+flowchart LR
+ X["Données centrées Xc"] --> D["SVD : Xc = UΣVᵀ"]
+ D --> V["Colonnes de V : axes de l’ACP"]
+ D --> S["Valeurs singulières σᵢ"]
+ S --> L["Valeurs propres de la covariance : σᵢ² / (n − 1)"]
+ C["Covariance : XcᵀXc / (n − 1)"] --> E["Vecteurs et valeurs propres"]
+ L --> E
+```
+
+## 2. Valeurs propres et valeurs singulières
+
+| | Valeurs propres \\(\lambda_i\\) | Valeurs singulières \\(\sigma_i\\) |
+|---|---|---|
+| Forme de la matrice | Définies pour les matrices carrées | Définies pour toute matrice rectangulaire ou carrée |
+| Signe / domaine | Peuvent être négatives ou complexes | Réelles et positives ou nulles |
+| Sens | Facteur d'échelle sur un vecteur propre : \(Av=\lambda v\) | Dilatation entre directions singulières appariées : \(Av_i=\sigma_i u_i\) |
+| Relation définitoire | Polynôme caractéristique / problème propre | Racines carrées des valeurs propres de (A^*A) |
+| Stabilité | Les vecteurs propres individuels peuvent être sensibles, notamment près de valeurs propres regroupées | Les sous-espaces singuliers peuvent aussi être sensibles si les valeurs singulières sont regroupées |
+
+```{mermaid}
+flowchart LR
+ A["Matrice A (m × n)"] --> G["A* A (n × n)"]
+ G --> L["Valeurs propres λᵢ ≥ 0"]
+ L --> R["Valeurs singulières σᵢ = √λᵢ"]
+```
+
+Pour toute matrice \(A\in\mathbb C^{m\times n}\),
+\[
+\sigma_i(A)=\sqrt{\lambda_i(A^*A)}
+\]
+pour les valeurs singulières non nulles, où (A^*) désigne la transposée conjuguée. Pour une matrice réelle, (A^*=A^T).
+
+Ne pas assimiler valeurs propres et valeurs singulières en général. Si (A) est réelle symétrique, ses valeurs singulières sont (|\lambda_i(A)|). Elles ne sont égales aux valeurs propres que si (A) est également semi-définie positive.
+
+## 3. Rang exact et rang numérique
+
+Le **rang exact** est la dimension de l'image (ou, de manière équivalente, le nombre de valeurs singulières strictement non nulles en arithmétique exacte) :
+\[
+\operatorname{rang}(A)=\#\{i:\sigma_i>0\}.
+\]
+
+En calcul flottant, de petites valeurs singulières peuvent provenir des arrondis, du bruit de mesure ou d'une structure faible mais réelle. Le rang numérique applique donc un seuil :
+\[
+\operatorname{rang}_{\tau}(A)=\#\{i:\sigma_i>\tau\}.
+\]
+
+- Le seuil doit être interprété relativement à l'échelle de la matrice.
+- Une heuristique courante liée aux erreurs d'arrondi utilise un facteur proportionnel à la précision machine, aux dimensions de la matrice et à sa plus grande valeur singulière.
+- Dans une application bruitée, un seuil fondé sur le niveau de bruit peut être plus pertinent qu'un seuil fondé sur la seule précision machine.
+- Indiquer la tolérance ou la règle de sélection lorsque le rang numérique intervient dans une conclusion.
+
+**Mini-exemple.** Les rangs exacts de \(\operatorname{diag}(3,0)\) et \(\operatorname{diag}(3,10^{-12})\) valent respectivement 1 et 2. Une procédure numérique peut considérer la seconde matrice comme étant effectivement de rang 1 avec une tolérance suffisamment grande. C'est une décision numérique/de modélisation, pas une modification de son rang exact.
+
+## Guide de décision
+
+| Si la question est… | Utiliser… | Vérifier… |
+|---|---|---|
+| Quelles directions expliquent le plus de variance dans les observations ? | ACP | Centrage, réduction, convention de covariance |
+| Comment une matrice rectangulaire transforme-t-elle l'espace ? | SVD | Dimensions d'entrée/sortie et sous-espaces singuliers |
+| Quelles directions sont invariantes pour un opérateur carré ? | Analyse propre | Corps, multiplicités, diagonalisabilité |
+| Combien de directions indépendantes sont numériquement significatives ? | Rang numérique via les valeurs singulières | Échelle, tolérance, bruit et conditionnement |
+
+## Trois confusions à éviter
+
+1. **« L'ACP, c'est la SVD. »** L'ACP définit l'objectif statistique ; la SVD est une méthode de calcul possible.
+2. **« Les valeurs singulières sont les valeurs propres. »** Elles ne coïncident qu'avec des hypothèses supplémentaires (pour une matrice symétrique semi-définie positive).
+3. **« Une matrice a un rang numérique unique. »** Le rang numérique rapporté dépend de la tolérance et de la précision des données.
+
+[Vecteurs et matrices](vectors-matrices-cheat-sheet.qmd) · [Valeurs propres](eigenvalues-eigenvectors-cheat-sheet.qmd) · [SVD](svd-cheat-sheet.qmd) · [ACP](../../representation/pca-cheat-sheet.qmd)
+
+[English version](../../../topics/foundations/linear-algebra/linear-algebra-comparisons.qmd)

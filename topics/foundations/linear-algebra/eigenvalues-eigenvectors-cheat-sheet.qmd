@@ -111,3 +111,5 @@ The two invariant lines are perpendicular. The first is stretched by 3; the seco
 - Gene H. Golub and Charles F. Van Loan, *[Matrix Computations](https://www.press.jhu.edu/books/title/10678/matrix-computations)*, 4th ed., Chapter 8: symmetric eigenvalue problems and numerical algorithms.
 
 [Full explanation](eigenvalues-eigenvectors.qmd) · [Flashcards](eigenvalues-eigenvectors-flashcards.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd)
+
+**Compare the concepts:** [Eigenvalues vs singular values and exact vs numerical rank](linear-algebra-comparisons.qmd)
