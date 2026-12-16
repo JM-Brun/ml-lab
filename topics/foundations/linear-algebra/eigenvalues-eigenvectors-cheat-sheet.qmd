@@ -8,7 +8,7 @@ subtitle: "Invariant directions, spectral structure and what eigenvalues actuall
 :::
 
 ::: {.callout-tip .key-takeaway}
-**Mental model:** an eigenvector identifies an invariant direction of a square linear map; its eigenvalue is the signed scaling on that direction.
+**Mental model:** an eigenvector spans an invariant one-dimensional subspace of a square linear map. For a real eigenpair, the real eigenvalue gives signed scaling; non-real eigenvalues require complex vectors (or a real invariant plane for a conjugate pair).
 :::
 
 ## The defining relation
@@ -18,7 +18,7 @@ flowchart LR
  v["v ≠ 0"] --> A["Apply A"]
  A --> av["Av = λv"]
  av --> line["Same one-dimensional subspace"]
- av --> scale["λ: signed scaling"]
+ av --> scale["Real λ: signed scaling"]
 ```
 
 \[
@@ -34,7 +34,7 @@ A nonzero solution exists exactly when \(\det(A-\lambda I)=0\).
 2. For each eigenvalue, solve \((A-\lambda I)v=0\).
 3. The full solution space is the eigenspace \(E_\lambda=\ker(A-\lambda I)\).
 
-An eigenvector is never zero and is not unique: all its nonzero scalar multiples represent the same direction.
+An eigenvector is never zero and is not unique: all its nonzero scalar multiples represent the same one-dimensional eigenspace. For a real matrix, non-real eigenvalues occur in conjugate pairs and their eigenvectors are generally complex.
 
 ## Multiplicity is not one concept
 
