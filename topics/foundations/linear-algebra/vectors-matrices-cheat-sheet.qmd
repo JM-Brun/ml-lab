@@ -106,3 +106,4 @@ Equivalently, this is $2a_1-a_2$, a linear combination of the columns. The two c
 [Full explanation](vectors-matrices.qmd) · [Flashcards](vectors-matrices-flashcards.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd)
 
 **Compare the concepts:** [PCA vs SVD, eigenvalues vs singular values, and numerical rank](linear-algebra-comparisons.qmd)
+\n\n[Applied exercises](${link})
