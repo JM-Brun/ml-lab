@@ -9,7 +9,7 @@ policy:
 
 topics:
   vectors-matrices:
-    status: awaiting_wiki_merge
+    status: ingested
     wiki_concept_id: null
     wiki_source_ids:
       - src-3blue1brown-linear-algebra-foundations
@@ -47,7 +47,7 @@ topics:
       flashcards: "No independent deck selected; create original cards after mathematical validation."
       cheat_sheet: "No single external reference covers the full foundations scope; create a compact in-repository revision card."
   eigenvalues-eigenvectors:
-    status: awaiting_wiki_merge
+    status: ingested
     wiki_concept_id: null
     wiki_source_ids:
       - src-3blue1brown-eigenvalues-2016
@@ -94,7 +94,7 @@ topics:
     format_gaps:
       flashcards: "No dedicated eigenvalue flashcard deck selected; create original cards after mathematical validation."
   svd:
-    status: awaiting_wiki_merge
+    status: ingested
     wiki_concept_id: null
     wiki_source_ids:
       - src-illinois-interactive-svd
