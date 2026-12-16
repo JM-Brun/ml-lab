@@ -92,7 +92,6 @@ Cette identité explique la théorie ; former explicitement \(A^TA\) n'est gén�
 4. La SVD économique supprime-t-elle nécessairement des valeurs singulières non nulles ? **Non.**
 5. Qu'optimise la SVD tronquée ? **La meilleure approximation de rang au plus k en normes spectrale et de Frobenius.**
 
-[Explication complète](svd.qmd) · [Flashcards](svd-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/svd-cheat-sheet.qmd)
 
 ## Exemple calculé : lire les facteurs, puis les multiplier
 
@@ -111,6 +110,8 @@ Av_1=Ae_2=\begin{bmatrix}2\\0\end{bmatrix}=2u_1,
 Av_2=Ae_1=\begin{bmatrix}0\\1\end{bmatrix}=u_2.
 \]
 L'application échange donc d'abord les axes d'entrée, dilate d'un facteur 2 la première coordonnée obtenue et laisse la seconde inchangée. La plus grande valeur singulière est le facteur maximal de dilatation.
+
+[Explication complète](svd.qmd) · [Flashcards](svd-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/svd-cheat-sheet.qmd)
 
 ## Références mathématiques
 
