@@ -1,0 +1,71 @@
+---
+title: "Vecteurs et matrices — flashcards"
+subtitle: "Rappel actif : comprendre l'application, ses espaces et ses dimensions"
+lang: fr
+---
+
+::: {.callout-note}
+**Utilisation :** répondre avant d'ouvrir chaque carte. S'autoévaluer : *manqué*, *presque* ou *acquis*. Ces cartes testent le rappel conceptuel et mathématique ; elles ne remplacent pas les exercices de démonstration.
+:::
+
+<details><summary><strong>1 · Quelle application représente une matrice m × n ?</strong></summary>
+
+Une application linéaire de \(\mathbb R^n\) vers \(\mathbb R^m\).
+</details>
+
+<details><summary><strong>2 · Que représentent les colonnes de A ?</strong></summary>
+
+Les coordonnées des images des vecteurs de la base d'entrée. Elles déterminent l'application.
+</details>
+
+<details><summary><strong>3 · Qu'est-ce que l'espace colonne ?</strong></summary>
+
+\(\mathcal C(A)=\{Ax:x\in\mathbb R^n\}\), l'ensemble des sorties accessibles.
+</details>
+
+<details><summary><strong>4 · Que contient le noyau ?</strong></summary>
+
+Toutes les entrées envoyées sur zéro : \(\mathcal N(A)=\{x:Ax=0\}\).
+</details>
+
+<details><summary><strong>5 · Dans quels espaces vivent l'espace ligne et le noyau ?</strong></summary>
+
+Tous deux sont des sous-espaces de l'espace d'entrée \(\mathbb R^n\) ; ils sont orthogonaux.
+</details>
+
+<details><summary><strong>6 · Énoncer le théorème du rang.</strong></summary>
+
+\(\operatorname{rang}(A)+\dim\mathcal N(A)=n\), où n est le nombre de colonnes.
+</details>
+
+<details><summary><strong>7 · Pourquoi lire un produit matriciel de droite à gauche ?</strong></summary>
+
+\(BAx=B(Ax)\) : A agit d'abord, puis B. Le produit représente une composition.
+</details>
+
+<details><summary><strong>8 · Que préserve une matrice orthogonale ?</strong></summary>
+
+Les produits scalaires, les normes euclidiennes et les angles, car \(Q^TQ=I\).
+</details>
+
+<details><summary><strong>9 · L'application x ↦ Ax + b est-elle linéaire ?</strong></summary>
+
+Seulement si \(b=0\). Sinon, elle est affine et ne préserve pas l'origine.
+</details>
+
+<details><summary><strong>10 · A est de taille 5 × 3. Quelles sont les dimensions de Ax et AᵀA ?</strong></summary>
+
+Pour \(x\in\mathbb R^3\), \(Ax\in\mathbb R^5\) ; \(A^TA\) est de taille \(3\times3\).
+</details>
+
+<details><summary><strong>11 · Qu'est-ce que le noyau à gauche ?</strong></summary>
+
+\(\mathcal N(A^T)\subseteq\mathbb R^m\) ; il est orthogonal à l'espace colonne.
+</details>
+
+<details><summary><strong>12 · Que mesure le rang ?</strong></summary>
+
+La dimension de l'image (ou de l'espace ligne), et non simplement le nombre de lignes ou de colonnes.
+</details>
+
+[Explication complète](vectors-matrices.qmd) · [Fiche visuelle](vectors-matrices-cheat-sheet.qmd) · [English](../../../../topics/foundations/linear-algebra/vectors-matrices-flashcards.qmd)
