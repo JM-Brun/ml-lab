@@ -1,0 +1,63 @@
+---
+title: "Vecteurs et matrices — fiche visuelle"
+subtitle: "Espaces, applications, sous-espaces et dimensions"
+lang: fr
+---
+
+::: {.callout-tip .key-takeaway}
+**Modèle mental :** une matrice représente une application linéaire dans des bases choisies. Ses colonnes sont les images des vecteurs de la base d'entrée.
+:::
+
+## L'application
+
+```{mermaid}
+flowchart LR
+ x["Entrée x ∈ ℝⁿ"] --> A["A : application linéaire"]
+ A --> y["Sortie Ax ∈ ℝᵐ"]
+ A --> c["Colonnes : images des vecteurs de base"]
+```
+
+Pour (A\in\mathbb R^{m\times n}), (A: \mathbb R^n\to\mathbb R^m).
+
+## Les quatre sous-espaces fondamentaux
+
+| Sous-espace | Définition | Espace ambiant | Sens |
+|---|---|---|---|
+| Espace colonne | \(\mathcal C(A)\) | \(\mathbb R^m\) | Sorties accessibles |
+| Noyau | \(\mathcal N(A)\) | \(\mathbb R^n\) | Entrées envoyées sur zéro |
+| Espace ligne | \(\mathcal C(A^T)\) | \(\mathbb R^n\) | Contraintes indépendantes sur l'entrée |
+| Noyau à gauche | \(\mathcal N(A^T)\) | \(\mathbb R^m\) | Vecteurs orthogonaux à toutes les colonnes |
+
+## Identités essentielles
+
+- **Théorème du rang :** \(\operatorname{rang}(A)+\dim\mathcal N(A)=n\).
+- **Orthogonalité :** \(\mathcal N(A)=\mathcal C(A^T)^\perp\) et \(\mathcal N(A^T)=\mathcal C(A)^\perp\).
+- **Composition :** \(BAx=B(Ax)\) ; l'ordre d'action est de droite à gauche.
+- **Matrice orthogonale :** \(Q^TQ=I\) ; préserve produits scalaires, longueurs et angles.
+
+## Vérifier les dimensions
+
+| Expression | Dimensions |
+|---|---|
+| \(A\) | \(m\times n\) |
+| \(x\) | \(n\times1\) |
+| \(Ax\) | \(m\times1\) |
+| \(A^T\) | \(n\times m\) |
+| \(A^TA\) | \(n\times n\) |
+
+## Ne pas confondre
+
+- Un vecteur et ses coordonnées dans une base.
+- Le noyau et le noyau à gauche.
+- Une application linéaire et une application affine \(x\mapsto Ax+b\), lorsque \(b\ne0\).
+- Le rang et le nombre de lignes ou de colonnes.
+
+## Rappel en 20 secondes
+
+1. Déduire domaine et codomaine des dimensions.
+2. Lire les colonnes comme images des vecteurs de base.
+3. Identifier image, noyau et rang.
+4. Vérifier les dimensions avant tout produit.
+5. Interpréter les produits comme des compositions.
+
+[Explication complète](vectors-matrices.qmd) · [Flashcards](vectors-matrices-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd)
