@@ -98,3 +98,30 @@ Cette matrice définit une application de $\mathbb R^3$ vers $\mathbb R^2$. Son 
 
 
 [English version](../../../../topics/foundations/linear-algebra/vectors-matrices.qmd)
+## Exercices d'application — raisonner sur les dimensions et les sous-espaces
+
+::: {.callout-note}
+Chercher une solution avant d'ouvrir le corrigé. Ces exercices vérifient le transfert des définitions à une matrice concrète ; ils ne remplacent pas les flashcards.
+:::
+
+### Exercice 1 — Rang, noyau et sorties accessibles
+
+Soit
+$$A=\begin{bmatrix}1&0&1\\0&1&1\\1&1&2\\2&-1&1\end{bmatrix}.$$
+Déterminer le rang, la dimension et une base du noyau, ainsi que la dimension de l'image. Expliquer pourquoi l'image ne peut pas remplir $\mathbb R^4$.
+
+<details><summary><strong>Corrigé détaillé</strong></summary>
+
+La troisième ligne est la somme des deux premières ; la quatrième vaut deux fois la première moins la deuxième. Les deux premières lignes étant indépendantes, $\operatorname{rang}(A)=2$. Résoudre $Ax=0$ donne $x_1+x_3=0$ et $x_2+x_3=0$, donc
+$$\ker(A)=\operatorname{Vect}\{(-1,-1,1)^T\}.$$
+La nullité vaut 1, ce qui vérifie le théorème du rang : $2+1=3$, le nombre de colonnes. L'image est de dimension 2 : un plan vectoriel de $\mathbb R^4$, et non tout le codomaine.
+</details>
+
+### Exercice 2 — Composition et dimensions
+
+Soient $A\in\mathbb R^{3\times2}$ et $B\in\mathbb R^{4\times3}$. Quel produit représente « appliquer $A$, puis appliquer $B$ » ? Donner ses dimensions et expliquer pourquoi le produit inverse ne représente pas cette composition.
+
+<details><summary><strong>Corrigé détaillé</strong></summary>
+
+La composition est $BA$ : d'abord $A:\mathbb R^2\to\mathbb R^3$, puis $B:\mathbb R^3\to\mathbb R^4$. Ainsi $BA\in\mathbb R^{4\times2}$. Le produit $AB$ n'est pas défini car les dimensions intérieures 2 et 4 ne coïncident pas. L'ordre de composition et les dimensions matricielles expriment la même contrainte.
+</details>
