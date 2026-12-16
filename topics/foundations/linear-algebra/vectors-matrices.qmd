@@ -7,6 +7,11 @@ subtitle: "The language of linear models, geometry and data transformations"
 **Status: pedagogical draft.** This is a substantive learning sheet, not yet a validated release. Mathematical review remains open. Its source shortlist is under review in [Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789).
 :::
 
+## Revision artefacts
+
+- [Visual cheat sheet](vectors-matrices-cheat-sheet.qmd)
+- [Flashcards — active recall](vectors-matrices-flashcards.qmd)
+
 ## 1. The central distinction
 
 A **vector** is an element of a vector space. A **matrix** represents a linear map after bases have been chosen. A vector is not inherently a column of numbers; its coordinates depend on a basis.
