@@ -15,18 +15,18 @@ subtitle: "PCA vs SVD · eigenvalues vs singular values · exact vs numerical ra
 | Input | Observations and features, with explicit centring/scaling choices | Any real or complex matrix |
 | Main question | Which orthogonal directions retain the most variance? | How does this matrix act along orthogonal input/output directions? |
 | Output | Principal directions, scores, explained variance | Singular values and left/right singular vectors |
-| Role of \(k\) | Number of components retained | Truncation level for a low-rank approximation |
+| Role of $k$ | Number of components retained | Truncation level for a low-rank approximation |
 
-For a centred observations-by-features matrix \(X_c\in\mathbb R^{n\times p}\), with \(n>1\), the thin SVD is
-\[
+For a centred observations-by-features matrix $X_c\in\mathbb R^{n\times p}$, with $n>1$, the thin SVD is
+$
 X_c=U\Sigma V^T.
-\]
-The columns of \(V\) are the principal directions. Under the sample-covariance convention,
-\[
+$
+The columns of $V$ are the principal directions. Under the sample-covariance convention,
+$
 S=\frac{X_c^TX_c}{n-1},
 \qquad
 \lambda_i(S)=\frac{\sigma_i^2}{n-1}.
-\]
+$
 Thus PCA can be computed through the SVD of centred data, or through the eigendecomposition of its covariance matrix. These are two computational routes to the same principal subspaces in exact arithmetic.
 
 **Important choices:** centring is part of ordinary covariance PCA; scaling each feature changes the metric and therefore the result. The SVD itself does not decide whether data should be centred or standardised.
@@ -43,12 +43,12 @@ flowchart LR
 
 ## 2. Eigenvalues and singular values
 
-| | Eigenvalues \(\lambda_i\) | Singular values \(\sigma_i\) |
+| | Eigenvalues $\lambda_i$ | Singular values $\sigma_i$ |
 |---|---|---|
 | Matrix shape | Defined for square matrices | Defined for every rectangular matrix |
 | Sign / field | May be negative or complex | Real and nonnegative |
-| Meaning | Scaling on an eigenvector: \(Av=\lambda v\) | Stretching between paired singular directions: \(Av_i=\sigma_i u_i\) |
-| Defining relation | Characteristic polynomial / eigenproblem | Square roots of the positive eigenvalues of \(A^*A\) |
+| Meaning | Scaling on an eigenvector: $Av=\lambda v$ | Stretching between paired singular directions: $Av_i=\sigma_i u_i$ |
+| Defining relation | Characteristic polynomial / eigenproblem | Square roots of the positive eigenvalues of $A^*A$ |
 | Stability caveat | Individual eigenvectors can be sensitive, especially near clustered eigenvalues | Singular subspaces can also be sensitive when singular values are clustered |
 
 ```{mermaid}
@@ -58,32 +58,32 @@ flowchart LR
  L --> R["Singular values σᵢ = √λᵢ"]
 ```
 
-For any matrix \(A\in\mathbb C^{m\times n}\),
-\[
+For any matrix $A\in\mathbb C^{m\times n}$,
+$
 \sigma_i(A)=\sqrt{\lambda_i(A^*A)}
-\]
-for each nonzero singular value, paired with the corresponding positive eigenvalue of \(A^*A\), where \(A^*\) is the conjugate transpose. For real matrices, \(A^*=A^T\).
+$
+for each nonzero singular value, paired with the corresponding positive eigenvalue of $A^*A$, where $A^*$ is the conjugate transpose. For real matrices, $A^*=A^T$.
 
-Do **not** identify eigenvalues with singular values in general. If \(A\) is real symmetric, its singular values are \(|\lambda_i(A)|\). They equal its eigenvalues only when \(A\) is also positive semidefinite.
+Do **not** identify eigenvalues with singular values in general. If $A$ is real symmetric, its singular values are $|\lambda_i(A)|$. They equal its eigenvalues only when $A$ is also positive semidefinite.
 
 ## 3. Exact rank and numerical rank
 
 **Exact rank** is the dimension of the image (equivalently, the number of strictly nonzero singular values in exact arithmetic):
-\[
+$
 \operatorname{rank}(A)=\#\{i:\sigma_i>0\}.
-\]
+$
 
 In floating-point computation, tiny singular values may reflect rounding, measurement noise or weak but real structure. A numerical rank therefore applies a threshold:
-\[
+$
 \operatorname{rank}_{\tau}(A)=\#\{i:\sigma_i>\tau\}.
-\]
+$
 
 - The threshold must be interpreted relative to the scale of the matrix.
 - A common roundoff heuristic uses a factor proportional to machine precision, matrix dimensions and the largest singular value.
 - In noisy applications, a noise-informed threshold may be more meaningful than a machine-precision threshold.
 - Report the tolerance or selection rule when numerical rank affects a conclusion.
 
-**Mini-example.** The exact ranks of \(\operatorname{diag}(3,0)\) and \(\operatorname{diag}(3,10^{-12})\) are respectively 1 and 2. A numerical procedure may classify the second matrix as effectively rank 1 under a sufficiently large tolerance. That is a modelling/numerical decision, not a change to its exact rank.
+**Mini-example.** The exact ranks of $\operatorname{diag}(3,0)$ and $\operatorname{diag}(3,10^{-12})$ are respectively 1 and 2. A numerical procedure may classify the second matrix as effectively rank 1 under a sufficiently large tolerance. That is a modelling/numerical decision, not a change to its exact rank.
 
 ## Decision guide
 
