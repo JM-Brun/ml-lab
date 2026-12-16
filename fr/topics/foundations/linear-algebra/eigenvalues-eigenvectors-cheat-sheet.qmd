@@ -12,7 +12,7 @@ lang: fr
 **Modèle mental :** un vecteur propre engendre un sous-espace invariant de dimension 1 pour une application linéaire carrée. Pour un couple propre réel, la valeur propre réelle donne le facteur d'échelle signé ; une valeur propre non réelle nécessite des vecteurs complexes (ou correspond à un plan réel invariant pour une paire conjuguée).
 :::
 
-![Les vecteurs propres restent sur leurs droites invariantes, tandis que leur longueur change.](../../../../assets/diagrams/eigendirections-geometry.svg){width=100%}
+![Les vecteurs propres restent sur leurs droites invariantes, tandis que leur longueur change.](../../../../assets/diagrams/eigendirections-geometry-fr.svg){width=100%}
 
 ## Relation fondamentale
 
