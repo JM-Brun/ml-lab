@@ -1,0 +1,70 @@
+---
+title: "Vectors and matrices — flashcards"
+subtitle: "Active recall: explain the map, its spaces and its dimensions"
+---
+
+::: {.callout-note}
+**How to use:** answer before opening each card. Grade yourself as *missed*, *almost* or *got it*. These are conceptual and mathematical recall cards, not a substitute for proof exercises.
+:::
+
+<details><summary><strong>1 · What does an m × n matrix map?</strong></summary>
+
+It represents a linear map from \(\mathbb R^n\) to \(\mathbb R^m\).
+</details>
+
+<details><summary><strong>2 · What do the columns of A represent?</strong></summary>
+
+The coordinate vectors of the images of the input basis vectors. They determine the map.
+</details>
+
+<details><summary><strong>3 · What is the column space?</strong></summary>
+
+\(\mathcal C(A)=\{Ax:x\in\mathbb R^n\}\), the set of all outputs the map can produce.
+</details>
+
+<details><summary><strong>4 · What does the null space contain?</strong></summary>
+
+All inputs sent to zero: \(\mathcal N(A)=\{x:Ax=0\}\).
+</details>
+
+<details><summary><strong>5 · Where do the row space and null space live?</strong></summary>
+
+Both are subspaces of the input space \(\mathbb R^n\); they are orthogonal complements.
+</details>
+
+<details><summary><strong>6 · State rank–nullity.</strong></summary>
+
+\(\operatorname{rank}(A)+\dim\mathcal N(A)=n\), where n is the number of columns.
+</details>
+
+<details><summary><strong>7 · Why is matrix multiplication read right to left?</strong></summary>
+
+\(BAx=B(Ax)\): A acts first, then B. The product represents composition of maps.
+</details>
+
+<details><summary><strong>8 · What does an orthogonal matrix preserve?</strong></summary>
+
+Inner products, Euclidean norms and angles, because \(Q^TQ=I\).
+</details>
+
+<details><summary><strong>9 · Is x ↦ Ax + b linear?</strong></summary>
+
+Only when \(b=0\). Otherwise it is affine: it does not preserve the origin.
+</details>
+
+<details><summary><strong>10 · A is 5 × 3. What is the shape of Ax and AᵀA?</strong></summary>
+
+For \(x\in\mathbb R^3\), \(Ax\in\mathbb R^5\); \(A^TA\) is \(3\times3\).
+</details>
+
+<details><summary><strong>11 · What is the left null space?</strong></summary>
+
+\(\mathcal N(A^T)\subseteq\mathbb R^m\); it is orthogonal to the column space.
+</details>
+
+<details><summary><strong>12 · What does rank measure?</strong></summary>
+
+The dimension of the image (equivalently, the row space), not simply the number of rows or columns.
+</details>
+
+[Full explanation](vectors-matrices.qmd) · [Visual cheat sheet](vectors-matrices-cheat-sheet.qmd) · [Français](../../../../fr/topics/foundations/linear-algebra/vectors-matrices-flashcards.qmd)
