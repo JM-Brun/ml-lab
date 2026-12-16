@@ -26,7 +26,7 @@ flowchart LR
 \[
 A=U\Sigma V^T.
 \]
-For real matrices, \(U\) and \(V\) are orthogonal; singular values on \(\Sigma\) are nonnegative. For complex matrices, replace transpose by conjugate transpose.
+For real matrices, \(U\) and \(V\) are orthogonal; singular values on \(\Sigma\) are nonnegative. For complex matrices, \(U\) and \(V\) are unitary, and every transpose \(^T\) in the formulas below is replaced by the conjugate transpose \(^*\). The following formulas are written for the real case.
 
 ## Three objects, three roles
 
