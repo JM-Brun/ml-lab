@@ -46,7 +46,7 @@ Théorème du rang : \(\operatorname{rang}(A)+\operatorname{nullité}(A)=n\).
 Les quatre espaces sont reliés par l'orthogonalité :
 
 \[
-\operatorname{EspaceLigne}(A)=\ker(A)^\perp,
+\operatorname{Im}(A^T)=\ker(A)^\perp,
 \qquad
 \operatorname{Im}(A)=\ker(A^T)^\perp.
 \]
