@@ -89,4 +89,4 @@ Often the joint invariant subspace is more stable. Small perturbations can rotat
 
 
 
-[Full explanation](eigenvalues-eigenvectors.qmd) · [Visual cheat sheet](eigenvalues-eigenvectors-cheat-sheet.qmd) · [Français](../../../../fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors-flashcards.qmd)
+[Full explanation](eigenvalues-eigenvectors.qmd) · [Visual cheat sheet](eigenvalues-eigenvectors-cheat-sheet.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors-flashcards.qmd)
