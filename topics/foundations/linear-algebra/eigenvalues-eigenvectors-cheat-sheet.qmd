@@ -1,0 +1,70 @@
+---
+title: "Eigenvalues and eigenvectors — visual cheat sheet"
+subtitle: "Invariant directions, eigenspaces, multiplicity and the spectral theorem"
+---
+
+::: {.callout-tip .key-takeaway}
+**Mental model:** an eigenvector identifies a direction preserved by a square linear map; its eigenvalue is the signed scaling along that direction.
+:::
+
+## Definition and computation
+
+```{mermaid}
+flowchart LR
+ A["Square matrix A"] --> P["det(A − λI) = 0"]
+ P --> L["Eigenvalues λ"]
+ L --> K["ker(A − λI)"]
+ K --> V["Eigenvectors and eigenspaces"]
+```
+
+[
+Av=\lambda v,\quad v\ne0
+\qquad\Longleftrightarrow\qquad
+(A-\lambda I)v=0.
+]
+
+## Interpret the eigenvalue
+
+| Eigenvalue | Action on its eigenvector |
+|---|---|
+| \(\lambda>1\) | Stretch, same direction |
+| \(0<\lambda<1\) | Contract, same direction |
+| \(\lambda=1\) | Unchanged |
+| \(-1<\lambda<0\) | Contract and reverse |
+| \(\lambda<-1\) | Stretch and reverse |
+| \(\lambda=0\) | Collapse to zero |
+
+## Eigenspace and multiplicity
+
+- Eigenspace: \(E_\lambda=\ker(A-\lambda I)\).
+- Algebraic multiplicity: multiplicity as a root of the characteristic polynomial.
+- Geometric multiplicity: dimension of the eigenspace.
+- Always: \(1\le m_g(\lambda)\le m_a(\lambda)\).
+- Diagonalizable iff there is a basis of eigenvectors over the field considered.
+
+## The symmetric case
+
+For real symmetric \(A=A^T\):
+
+[
+A=Q\Lambda Q^T
+]
+
+with orthogonal \(Q\) and real diagonal \(\Lambda\). Eigenvectors can be chosen orthonormal. If A is positive semidefinite, all eigenvalues are nonnegative.
+
+## ML connections
+
+- Covariance matrices are symmetric positive semidefinite.
+- PCA directions are covariance eigenvectors, ordered by decreasing eigenvalue.
+- Hessian eigenvalues describe local curvature for twice-differentiable objectives.
+- Spectral methods use eigenstructure to expose graph or matrix structure.
+
+## Common traps
+
+- The zero vector is not an eigenvector.
+- Repeated eigenvalues do not necessarily imply non-diagonalizability.
+- A real matrix need not have only real eigenvalues.
+- The spectral theorem above requires symmetry.
+- Eigenvectors are not unique: any nonzero scalar multiple is also one.
+
+[Full explanation](eigenvalues-eigenvectors.qmd) · [Flashcards](eigenvalues-eigenvectors-flashcards.qmd) · [Français](../../../../fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd)
