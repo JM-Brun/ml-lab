@@ -73,4 +73,4 @@ with orthogonal \(Q\) and real diagonal \(\Lambda\). Eigenvectors can be chosen 
 - The spectral theorem above requires symmetry.
 - Eigenvectors are not unique: any nonzero scalar multiple is also one.
 
-[Full explanation](eigenvalues-eigenvectors.qmd) · [Flashcards](eigenvalues-eigenvectors-flashcards.qmd) · [Français](../../../../fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd)
+[Full explanation](eigenvalues-eigenvectors.qmd) · [Flashcards](eigenvalues-eigenvectors-flashcards.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd)
