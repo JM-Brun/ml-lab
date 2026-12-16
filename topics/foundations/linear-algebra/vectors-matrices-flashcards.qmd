@@ -89,4 +89,4 @@ Matrix multiplication encodes composition. The inner dimensions must match in ea
 
 
 
-[Full explanation](vectors-matrices.qmd) · [Visual cheat sheet](vectors-matrices-cheat-sheet.qmd) · [Français](../../../../fr/topics/foundations/linear-algebra/vectors-matrices-flashcards.qmd)
+[Full explanation](vectors-matrices.qmd) · [Visual cheat sheet](vectors-matrices-cheat-sheet.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/vectors-matrices-flashcards.qmd)
