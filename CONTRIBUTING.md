@@ -18,7 +18,7 @@ Do not publish raw research notes or private material here.
 
 ## Pedagogical source shortlist
 
-Each topic should have a curated entry in `registry/source-inspirations.yml` once source research begins. The shortlist should select the best complementary resources actually available for that topic: for example, an intuitive article, interactive visualization, video, course notes, flashcards, cheat sheet, worked examples or exercises.
+Every topic must have an entry in `registry/source-inspirations.yml` before its page moves from planned to draft. The entry may explicitly record that research has not started or that no suitable resource exists; an empty list must never be mistaken for a completed review. The shortlist should select the best complementary resources actually available for that topic: for example, an intuitive article, interactive visualization, video, course notes, flashcards, cheat sheet, worked examples or exercises.
 
 For each selected resource, record its public URL, format, specific pedagogical contribution, intended use and important caveat. Do not force every format to appear if no high-quality resource exists.
 
