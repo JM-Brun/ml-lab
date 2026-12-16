@@ -16,7 +16,11 @@ flowchart LR
  A --> c["Columns: images of basis vectors"]
 ```
 
-For (A\in\mathbb R^{m\times n}), (A: \mathbb R^n\to\mathbb R^m).
+For \(A\in\mathbb R^{m\times n}\), the map is \(A:\mathbb R^n\to\mathbb R^m\).
+
+## A two-line worked example
+
+Let \(A=\begin{bmatrix}1&0\\0&2\\0&0\end{bmatrix}\) and \(x=(3,4)^T\). Then \(Ax=(3,8,0)^T\): the input has two coordinates, the output three. The image is a plane in \(\mathbb R^3\), while the kernel is \(\{0\}\).
 
 ## The four fundamental subspaces
 
@@ -48,7 +52,7 @@ For (A\in\mathbb R^{m\times n}), (A: \mathbb R^n\to\mathbb R^m).
 
 - A vector with its coordinates in a chosen basis.
 - The null space with the left null space.
-- Linear maps with affine maps (x\mapsto Ax+b), when (b\ne0).
+- Linear maps with affine maps \(x\mapsto Ax+b\), when \(b\ne0\).
 - Rank with the number of rows or columns: rank is the dimension of the image.
 
 ## 20-second recall
