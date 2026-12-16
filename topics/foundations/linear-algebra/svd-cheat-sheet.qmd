@@ -119,4 +119,4 @@ This identity explains the theory; explicitly forming $A^TA$ is usually not the 
 **Compare the concepts:** [PCA vs SVD, eigenvalues vs singular values, and numerical rank](linear-algebra-comparisons.qmd)
 
 
-[Applied exercises](${link})
+[Applied exercises](applied-exercises.qmd)
