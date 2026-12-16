@@ -1,0 +1,23 @@
+---
+title: "K-means"
+---
+
+::: {.callout-warning}
+**Status: planned.** This page is a catalogue placeholder, not a validated learning resource. Research, source comparison and pedagogical synthesis have not yet been completed.
+:::
+
+## Intended scope
+
+Alternating assignment and centroid updates, objective function, geometry and sensitivity to initialisation.
+
+## Planned learning outcomes
+
+This topic should ultimately let the reader explain the motivating problem, derive or interpret its central formulation, identify assumptions and failure modes, and relate it to neighbouring methods.
+
+## Research and review
+
+- Source research: pending in the private Wiki Knowledge repository.
+- Mathematical review: pending.
+- Pedagogical and visual design: pending.
+- References: to be added with the substantive synthesis.
+
