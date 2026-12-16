@@ -1,0 +1,70 @@
+---
+title: "Singular value decomposition — flashcards"
+subtitle: "Active recall: factorisation, geometry, rank and approximation"
+---
+
+::: {.callout-note}
+Answer before opening each card. Pay attention to dimensions and the distinction between input and output spaces.
+:::
+
+<details><summary><strong>1 · Does every real matrix have an SVD?</strong></summary>
+
+Yes, including rectangular and rank-deficient matrices.
+</details>
+
+<details><summary><strong>2 · State the full SVD.</strong></summary>
+
+\(A=U\Sigma V^T\), with U and V orthogonal and Σ rectangular diagonal with nonnegative singular values.
+</details>
+
+<details><summary><strong>3 · Where do right singular vectors live?</strong></summary>
+
+In the input/domain space; they are columns of V.
+</details>
+
+<details><summary><strong>4 · Where do left singular vectors live?</strong></summary>
+
+In the output/codomain space; they are columns of U.
+</details>
+
+<details><summary><strong>5 · What is the geometric action of SVD?</strong></summary>
+
+Align input coordinates with V, stretch along orthogonal axes with Σ, then express the output using U.
+</details>
+
+<details><summary><strong>6 · How are singular values related to eigenvalues?</strong></summary>
+
+\(\sigma_i=\sqrt{\lambda_i(A^TA)}\); singular values are nonnegative.
+</details>
+
+<details><summary><strong>7 · What is the rank in terms of singular values?</strong></summary>
+
+The number of nonzero singular values in exact arithmetic.
+</details>
+
+<details><summary><strong>8 · What does truncated SVD optimise?</strong></summary>
+
+It gives a best rank-at-most-k approximation in spectral and Frobenius norms.
+</details>
+
+<details><summary><strong>9 · What is the Frobenius reconstruction error?</strong></summary>
+
+\(\|A-A_k\|_F^2=\sum_{i=k+1}^{r}\sigma_i^2\).
+</details>
+
+<details><summary><strong>10 · What is the PCA–SVD connection?</strong></summary>
+
+For centred X, right singular vectors are principal directions and covariance eigenvalues are \(\sigma_i^2/(n-1)\).
+</details>
+
+<details><summary><strong>11 · Why not compute SVD by explicitly forming AᵀA?</strong></summary>
+
+Forming AᵀA squares the condition number and can worsen numerical accuracy. Use a dedicated SVD algorithm.
+</details>
+
+<details><summary><strong>12 · Are U and V necessarily equal?</strong></summary>
+
+No. They act in different spaces and generally differ; even their dimensions may differ.
+</details>
+
+[Full explanation](svd.qmd) · [Visual cheat sheet](svd-cheat-sheet.qmd) · [Français](../../../../fr/topics/foundations/linear-algebra/svd-flashcards.qmd)
