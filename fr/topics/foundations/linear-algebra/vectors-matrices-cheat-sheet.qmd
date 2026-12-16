@@ -22,7 +22,7 @@ flowchart LR
  c --> v["Image du vecteur de base eⱼ"]
 ```
 
-Pour \(A\in\mathbb R^{m\times n}\), l'entrée possède (n) coordonnées et la sortie (m). Les colonnes de (A) sont les images des vecteurs de la base d'entrée.
+Pour \(A\in\mathbb R^{m\times n}\), l'entrée possède \(n\) coordonnées et la sortie \(m\). Les colonnes de \(A\) sont les images des vecteurs de la base d'entrée.
 
 ## Les quatre sous-espaces fondamentaux
 
