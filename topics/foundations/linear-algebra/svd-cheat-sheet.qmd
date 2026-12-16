@@ -7,6 +7,9 @@ subtitle: "Every matrix as orthogonal alignment, stretching and reorientation"
 **Mental model:** SVD separates a matrix action into input alignment, nonnegative axis-wise scaling, and output reorientation.
 :::
 
+
+![SVD: input rotation, singular-value scaling, output rotation.](../../../assets/diagrams/svd-geometry.svg){width=100%}
+
 ## Factorisation
 
 ```{mermaid}
