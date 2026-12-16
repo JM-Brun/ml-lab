@@ -128,3 +128,22 @@ Private Wiki Knowledge source IDs (pending PR #788): `src-illinois-interactive-s
 
 
 [Français — version traduite](../../../fr/topics/foundations/linear-algebra/svd.qmd)
+## Applied exercises — singular values and approximation
+
+### Exercise 1 — Read a diagonal SVD
+
+Let $A=\operatorname{diag}(3,1)$. State its singular values and rank. What is the Frobenius error when it is approximated by its best rank-one truncation?
+
+<details><summary><strong>Worked solution</strong></summary>
+
+The singular values are 3 and 1, so the exact rank is 2. The best rank-one truncation keeps the term associated with 3. By the truncated-SVD error formula, $\|A-A_1\|_F=\sqrt{1^2}=1$. The approximation error is the discarded singular value in this example.
+</details>
+
+### Exercise 2 — Exact rank versus numerical rank
+
+A computed matrix has singular values $5$, $0.02$ and $10^{-8}$. Explain why reporting its numerical rank requires a tolerance, and why that tolerance cannot be chosen independently of scale and measurement precision.
+
+<details><summary><strong>Worked solution</strong></summary>
+
+In exact arithmetic, rank counts strictly nonzero singular values. In floating-point computation, tiny values may arise from rounding or noise, so numerical rank counts singular values above a chosen threshold. The threshold should reflect matrix scale, algorithmic error and data uncertainty; rescaling the matrix changes absolute singular values. There is no universal absolute cutoff suitable for every dataset.
+</details>
