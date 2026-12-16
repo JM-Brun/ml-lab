@@ -117,3 +117,5 @@ L'application échange donc d'abord les axes d'entrée, dilate d'un facteur 2 la
 
 - Gene H. Golub et Charles F. Van Loan, *[Matrix Computations](https://www.press.jhu.edu/books/title/10678/matrix-computations)*, 4e éd., chapitres 2 et 8 : transformations orthogonales, SVD et calcul numérique.
 - Carl Eckart et Gale Young (1936), [The Approximation of One Matrix by Another of Lower Rank](https://doi.org/10.1007/BF02288367), *Psychometrika* 1(3), 211–218 : résultat fondateur sur l'approximation de bas rang, à la base du théorème d'Eckart–Young.
+
+**Comparer les notions :** [ACP vs SVD, valeurs propres vs singulières et rang numérique](linear-algebra-comparisons.qmd)
