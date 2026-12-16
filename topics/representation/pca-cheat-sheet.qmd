@@ -7,6 +7,9 @@ subtitle: "The geometry, objective, computation and interpretation on one page"
 **Status: pedagogical draft.** This is an original compact synthesis based on the topic sheet and the pedagogical source dossier in private Wiki Knowledge. It is not a substitute for the full derivation.
 :::
 
+
+![PCA: the first two orthogonal directions maximise variance successively.](../../assets/diagrams/pca-axes.svg){width=100%}
+
 ::: {.callout-tip .key-takeaway}
 **One-sentence model:** PCA finds orthogonal directions that capture the largest possible variance in centred data, then represents each observation by its coordinates along the selected directions.
 :::
