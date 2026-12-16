@@ -24,65 +24,65 @@ flowchart LR
  U --> y["Ax ∈ ℝᵐ"]
 ```
 
-\[
+$$
 A=U\Sigma V^T.
-\]
-Pour une matrice réelle, \(U\) et \(V\) sont orthogonales ; les valeurs singulières de \(\Sigma\) sont positives ou nulles. Pour une matrice complexe, la transposée est remplacée par l'adjointe.
+$$
+Pour une matrice réelle, $U$ et $V$ sont orthogonales ; les valeurs singulières de $\Sigma$ sont positives ou nulles. Pour une matrice complexe, $U$ et $V$ sont unitaires et chaque transposée $^T$ dans les formules suivantes doit être remplacée par l'adjointe $^*$. Les formules qui suivent sont écrites dans le cas réel.
 
 ## Trois objets, trois rôles
 
 | Objet | Espace | Interprétation |
 |---|---|---|
-| Vecteurs singuliers droits \(v_i\) | Entrée | Directions testées par l'application |
-| Valeurs singulières \(\sigma_i\ge0\) | — | Facteurs de dilatation, ordonnés décroissants |
-| Vecteurs singuliers gauches \(u_i\) | Sortie | Directions des images correspondantes |
+| Vecteurs singuliers droits $v_i$ | Entrée | Directions testées par l'application |
+| Valeurs singulières $\sigma_i\ge0$ | — | Facteurs de dilatation, ordonnés décroissants |
+| Vecteurs singuliers gauches $u_i$ | Sortie | Directions des images correspondantes |
 
-\[
+$$
 Av_i=\sigma_i u_i.
-\]
+$$
 
 ## Exemple calculé : lire les facteurs, puis les multiplier
 
 Considérons
-\[
+$$
 A=\begin{bmatrix}0&2\\1&0\end{bmatrix}
 =
 \underbrace{\begin{bmatrix}1&0\\0&1\end{bmatrix}}_{U}
 \underbrace{\begin{bmatrix}2&0\\0&1\end{bmatrix}}_{\Sigma}
 \underbrace{\begin{bmatrix}0&1\\1&0\end{bmatrix}}_{V^T}.
-\]
-Les matrices \(U\) et \(V\) sont orthogonales ; les valeurs singulières sont \(\sigma_1=2\) et \(\sigma_2=1\). Les vecteurs singuliers droits sont \(v_1=e_2\), \(v_2=e_1\), et les vecteurs singuliers gauches correspondants sont \(u_1=e_1\), \(u_2=e_2\). Vérifions les relations :
-\[
+$$
+Les matrices $U$ et $V$ sont orthogonales ; les valeurs singulières sont $\sigma_1=2$ et $\sigma_2=1$. Les vecteurs singuliers droits sont $v_1=e_2$, $v_2=e_1$, et les vecteurs singuliers gauches correspondants sont $u_1=e_1$, $u_2=e_2$. Vérifions les relations :
+$$
 Av_1=Ae_2=\begin{bmatrix}2\\0\end{bmatrix}=2u_1,
 \qquad
 Av_2=Ae_1=\begin{bmatrix}0\\1\end{bmatrix}=u_2.
-\]
+$$
 L'application échange donc d'abord les axes d'entrée, dilate d'un facteur 2 la première coordonnée obtenue et laisse la seconde inchangée. La plus grande valeur singulière est le facteur maximal de dilatation.
 
 [Explication complète](svd.qmd) · [Flashcards](svd-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/svd-cheat-sheet.qmd)
 
 ## SVD complète, économique et compacte en rang : trois conventions
 
-| Forme | Dimensions (\(m\times n\), rang \(r\)) | Objectif |
+| Forme | Dimensions ($m\times n$, rang $r$) | Objectif |
 |---|---|---|
-| SVD complète | \(U:m\times m,\;V:n\times n\) | Bases orthogonales complètes |
-| SVD mince / économique | Conserver \(q=\min(m,n)\) colonnes | Réduire le stockage sans supprimer le spectre singulier complet |
-| SVD compacte de rang | Conserver les \(r\) directions singulières non nulles | Factorisation exacte minimale si le rang exact vaut \(r\) |
+| SVD complète | $U:m\times m,\;V:n\times n$ | Bases orthogonales complètes |
+| SVD mince / économique | Conserver $q=\min(m,n)$ colonnes | Réduire le stockage sans supprimer le spectre singulier complet |
+| SVD compacte de rang | Conserver les $r$ directions singulières non nulles | Factorisation exacte minimale si le rang exact vaut $r$ |
 
-En calcul flottant, le rang exact est souvent remplacé par un **rang numérique**, défini avec une tolérance. La SVD tronquée ne conserve que les \(k\) premières directions : elle approxime volontairement la matrice.
+En calcul flottant, le rang exact est souvent remplacé par un **rang numérique**, défini avec une tolérance. La SVD tronquée ne conserve que les $k$ premières directions : elle approxime volontairement la matrice.
 
 ## Approximation de bas rang
 
-\[
+$$
 A=\sum_{i=1}^{r}\sigma_i u_iv_i^T,
 \qquad
 A_k=\sum_{i=1}^{k}\sigma_i u_iv_i^T.
-\]
+$$
 
-Le théorème d'Eckart–Young–Mirsky garantit que \(A_k\) minimise l'erreur parmi les matrices de rang au plus \(k\), en normes spectrale et de Frobenius. En norme de Frobenius :
-\[
+Le théorème d'Eckart–Young–Mirsky garantit que $A_k$ minimise l'erreur parmi les matrices de rang au plus $k$, en normes spectrale et de Frobenius. En norme de Frobenius :
+$$
 \|A-A_k\|_F^2=\sum_{i=k+1}^{r}\sigma_i^2.
-\]
+$$
 
 ```{mermaid}
 flowchart TB
@@ -95,14 +95,14 @@ flowchart TB
 
 ## Lien avec valeurs propres et ACP
 
-\[
+$$
 A^TAv_i=\sigma_i^2v_i,
 \qquad
 AA^Tu_i=\sigma_i^2u_i.
-\]
-Pour des données centrées \(X_c\) (observations en lignes), les vecteurs singuliers droits sont les directions de l'ACP et les valeurs propres de covariance empirique valent \(\sigma_i^2/(n-1)\).
+$$
+Pour des données centrées $X_c$ (observations en lignes), les vecteurs singuliers droits sont les directions de l'ACP et les valeurs propres de covariance empirique valent $\sigma_i^2/(n-1)$.
 
-Cette identité explique la théorie ; former explicitement \(A^TA\) n'est généralement pas la meilleure méthode numérique, car cela élève au carré le conditionnement.
+Cette identité explique la théorie ; former explicitement $A^TA$ n'est généralement pas la meilleure méthode numérique, car cela élève au carré le conditionnement.
 
 ## Vérification rapide
 

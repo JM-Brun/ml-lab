@@ -23,16 +23,16 @@ flowchart LR
  c --> v["Image of basis vector eⱼ"]
 ```
 
-For \(A\in\mathbb R^{m\times n}\), the input has \(n\) coordinates and the output has \(m\). The columns of \(A\) are the images of the input basis vectors.
+For $A\in\mathbb R^{m\times n}$, the input has $n$ coordinates and the output has $m$. The columns of $A$ are the images of the input basis vectors.
 
 ## The four fundamental subspaces
 
 | Subspace | Lives in | Captures |
 |---|---:|---|
-| Column space \(\mathcal C(A)\) | \(\mathbb R^m\) | Reachable outputs |
-| Null space \(\mathcal N(A)\) | \(\mathbb R^n\) | Inputs mapped to zero |
-| Row space \(\mathcal C(A^T)\) | \(\mathbb R^n\) | Input directions detected by the map |
-| Left null space \(\mathcal N(A^T)\) | \(\mathbb R^m\) | Output directions orthogonal to every column |
+| Column space $\mathcal C(A)$ | $\mathbb R^m$ | Reachable outputs |
+| Null space $\mathcal N(A)$ | $\mathbb R^n$ | Inputs mapped to zero |
+| Row space $\mathcal C(A^T)$ | $\mathbb R^n$ | Input directions detected by the map |
+| Left null space $\mathcal N(A^T)$ | $\mathbb R^m$ | Output directions orthogonal to every column |
 
 ```{mermaid}
 flowchart TB
@@ -42,15 +42,15 @@ flowchart TB
  R --> L["dim LeftNull(A) = m − r"]
 ```
 
-Rank–nullity: \(\operatorname{rank}(A)+\operatorname{nullity}(A)=n\).
+Rank–nullity: $\operatorname{rank}(A)+\operatorname{nullity}(A)=n$.
 
 The four spaces are linked by orthogonality:
 
-\[
+$$
 \operatorname{Row}(A)=\ker(A)^\perp,
 \qquad
 \operatorname{Col}(A)=\ker(A^T)^\perp.
-\]
+$$
 
 Thus the input space splits into directions the map can detect and directions it annihilates; the output space splits into reachable outputs and directions orthogonal to every reachable output.
 
@@ -58,44 +58,44 @@ Thus the input space splits into directions the map can detect and directions it
 
 | Expression | Required dimensions | Result |
 |---|---|---|
-| \(Ax\) | \((m\times n)(n\times1)\) | \(m\times1\) |
-| \(BA\) | \((p\times m)(m\times n)\) | \(p\times n\) |
-| \(A^T\) | \(m\times n\) | \(n\times m\) |
-| \(A^TA\) | \((n\times m)(m\times n)\) | \(n\times n\) |
+| $Ax$ | $(m\times n)(n\times1)$ | $m\times1$ |
+| $BA$ | $(p\times m)(m\times n)$ | $p\times n$ |
+| $A^T$ | $m\times n$ | $n\times m$ |
+| $A^TA$ | $(n\times m)(m\times n)$ | $n\times n$ |
 
-If \(A:U\to V\) and \(B:V\to W\), then \(BA:U\to W\): composition is read right to left. Usually \(AB\ne BA\).
+If $A:U\to V$ and $B:V\to W$, then $BA:U\to W$: composition is read right to left. Usually $AB\ne BA$.
 
 ## Geometry to remember
 
 - **Span:** all linear combinations; the subspace reachable from a set of vectors.
 - **Basis:** an independent spanning family; coordinates depend on the chosen basis.
 - **Rank:** number of independent output directions.
-- **Orthogonal matrix:** \(Q^TQ=I\); preserves lengths and angles.
-- **Affine vs linear:** \(Ax+b\) is linear only when \(b=0\).
+- **Orthogonal matrix:** $Q^TQ=I$; preserves lengths and angles.
+- **Affine vs linear:** $Ax+b$ is linear only when $b=0$.
 
 ## A worked example, step by step
 
 Let
-\[
+$$
 A=\begin{bmatrix}1&2\\0&1\\1&1\end{bmatrix},
 \qquad x=\begin{bmatrix}2\\-1\end{bmatrix}.
-\]
-The dimensions are compatible: \(A\in\mathbb R^{3\times2}\), \(x\in\mathbb R^2\), so \(Ax\in\mathbb R^3\). Compute row by row:
-\[
+$$
+The dimensions are compatible: $A\in\mathbb R^{3\times2}$, $x\in\mathbb R^2$, so $Ax\in\mathbb R^3$. Compute row by row:
+$$
 Ax=\begin{bmatrix}
 1\cdot2+2\cdot(-1)\\
 0\cdot2+1\cdot(-1)\\
 1\cdot2+1\cdot(-1)
 \end{bmatrix}
 =\begin{bmatrix}0\\-1\\1\end{bmatrix}.
-\]
-Equivalently, this is \(2a_1-a_2\), a linear combination of the columns. The two columns are independent, so \(\operatorname{rank}(A)=2\); rank–nullity then gives \(\dim\ker(A)=2-2=0\). The map is injective, but it cannot reach every point of \(\mathbb R^3\): its image is a plane.
+$$
+Equivalently, this is $2a_1-a_2$, a linear combination of the columns. The two columns are independent, so $\operatorname{rank}(A)=2$; rank–nullity then gives $\dim\ker(A)=2-2=0$. The map is injective, but it cannot reach every point of $\mathbb R^3$: its image is a plane.
 
 ## Check yourself
 
-1. An \(m\times n\) matrix maps which space to which? **\(\mathbb R^n\to\mathbb R^m\).**
+1. An $m\times n$ matrix maps which space to which? **$\mathbb R^n\to\mathbb R^m$.**
 2. Which subspace contains all inputs sent to zero? **The null space.**
-3. Why is \(BA\) the composition “first A, then B”? **Because the rightmost map acts first.**
+3. Why is $BA$ the composition “first A, then B”? **Because the rightmost map acts first.**
 4. Does full column rank imply a trivial null space? **Yes, by rank–nullity.**
 
 ## Mathematical references

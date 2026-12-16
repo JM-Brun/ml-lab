@@ -23,63 +23,63 @@ flowchart LR
  U --> y["Ax ∈ ℝᵐ"]
 ```
 
-\[
+$$
 A=U\Sigma V^T.
-\]
-For real matrices, \(U\) and \(V\) are orthogonal; singular values on \(\Sigma\) are nonnegative. For complex matrices, replace transpose by conjugate transpose.
+$$
+For real matrices, $U$ and $V$ are orthogonal; singular values on $\Sigma$ are nonnegative. For complex matrices, $U$ and $V$ are unitary, and every transpose $^T$ in the formulas below is replaced by the conjugate transpose $^*$. The following formulas are written for the real case.
 
 ## Three objects, three roles
 
 | Object | Space | Interpretation |
 |---|---|---|
-| Right singular vectors \(v_i\) | Input | Directions tested by the map |
-| Singular values \(\sigma_i\ge0\) | — | Stretch factors, ordered decreasingly |
-| Left singular vectors \(u_i\) | Output | Directions of the corresponding outputs |
+| Right singular vectors $v_i$ | Input | Directions tested by the map |
+| Singular values $\sigma_i\ge0$ | — | Stretch factors, ordered decreasingly |
+| Left singular vectors $u_i$ | Output | Directions of the corresponding outputs |
 
-\[
+$$
 Av_i=\sigma_i u_i.
-\]
+$$
 
 ## Worked example: read the factors, then multiply
 
 Consider
-\[
+$$
 A=\begin{bmatrix}0&2\\1&0\end{bmatrix}
 =
 \underbrace{\begin{bmatrix}1&0\\0&1\end{bmatrix}}_{U}
 \underbrace{\begin{bmatrix}2&0\\0&1\end{bmatrix}}_{\Sigma}
 \underbrace{\begin{bmatrix}0&1\\1&0\end{bmatrix}}_{V^T}.
-\]
-Both \(U\) and \(V\) are orthogonal; the singular values are \(\sigma_1=2\) and \(\sigma_2=1\). The right singular vectors are \(v_1=e_2\), \(v_2=e_1\), and the corresponding left singular vectors are \(u_1=e_1\), \(u_2=e_2\). Check the defining relations:
-\[
+$$
+Both $U$ and $V$ are orthogonal; the singular values are $\sigma_1=2$ and $\sigma_2=1$. The right singular vectors are $v_1=e_2$, $v_2=e_1$, and the corresponding left singular vectors are $u_1=e_1$, $u_2=e_2$. Check the defining relations:
+$$
 Av_1=Ae_2=\begin{bmatrix}2\\0\end{bmatrix}=2u_1,
 \qquad
 Av_2=Ae_1=\begin{bmatrix}0\\1\end{bmatrix}=u_2.
-\]
+$$
 Thus the map first swaps the input axes, stretches the first resulting coordinate by 2 and leaves the second unchanged. The largest singular value is the maximum stretch factor.
 
 ## Full, thin and rank-compact are different conventions
 
-| Form | Dimensions (\(m\times n\), rank \(r\)) | Purpose |
+| Form | Dimensions ($m\times n$, rank $r$) | Purpose |
 |---|---|---|
-| Full SVD | \(U:m\times m,\;V:n\times n\) | Complete orthogonal bases |
-| Thin / economy SVD | Keep \(q=\min(m,n)\) columns | Reduce storage without discarding the full singular spectrum |
-| Rank-compact SVD | Keep only \(r\) nonzero singular directions | Minimal exact factorisation for exact rank \(r\) |
+| Full SVD | $U:m\times m,\;V:n\times n$ | Complete orthogonal bases |
+| Thin / economy SVD | Keep $q=\min(m,n)$ columns | Reduce storage without discarding the full singular spectrum |
+| Rank-compact SVD | Keep only $r$ nonzero singular directions | Minimal exact factorisation for exact rank $r$ |
 
-In floating-point computation, exact rank is often replaced by **numerical rank**, defined using a tolerance. Truncated SVD keeps only the leading \(k\) directions, intentionally approximating the matrix.
+In floating-point computation, exact rank is often replaced by **numerical rank**, defined using a tolerance. Truncated SVD keeps only the leading $k$ directions, intentionally approximating the matrix.
 
 ## Low-rank approximation
 
-\[
+$$
 A=\sum_{i=1}^{r}\sigma_i u_iv_i^T,
 \qquad
 A_k=\sum_{i=1}^{k}\sigma_i u_iv_i^T.
-\]
+$$
 
-Eckart–Young–Mirsky: \(A_k\) minimises the approximation error among matrices of rank at most \(k\), in both spectral and Frobenius norms. In Frobenius norm:
-\[
+Eckart–Young–Mirsky: $A_k$ minimises the approximation error among matrices of rank at most $k$, in both spectral and Frobenius norms. In Frobenius norm:
+$$
 \|A-A_k\|_F^2=\sum_{i=k+1}^{r}\sigma_i^2.
-\]
+$$
 
 ```{mermaid}
 flowchart TB
@@ -92,14 +92,14 @@ flowchart TB
 
 ## Link to eigenvalues and PCA
 
-\[
+$$
 A^TA v_i=\sigma_i^2v_i,
 \qquad
 AA^Tu_i=\sigma_i^2u_i.
-\]
-For centred observations-by-features data \(X_c\), the right singular vectors are PCA directions and sample-covariance eigenvalues are \(\sigma_i^2/(n-1)\).
+$$
+For centred observations-by-features data $X_c$, the right singular vectors are PCA directions and sample-covariance eigenvalues are $\sigma_i^2/(n-1)$.
 
-This identity explains the theory; explicitly forming \(A^TA\) is usually not the preferred numerical route because it squares the condition number.
+This identity explains the theory; explicitly forming $A^TA$ is usually not the preferred numerical route because it squares the condition number.
 
 ## Check yourself
 
@@ -107,7 +107,7 @@ This identity explains the theory; explicitly forming \(A^TA\) is usually not th
 2. Which vectors live in the input space? **Right singular vectors (columns of V).**
 3. Are singular values signed? **No, they are nonnegative.**
 4. Does thin/economy SVD necessarily discard nonzero singular values? **No.**
-5. What does truncated SVD optimise? **Best rank-\(k\) approximation in spectral and Frobenius norms.**
+5. What does truncated SVD optimise? **Best rank-$k$ approximation in spectral and Frobenius norms.**
 
 ## Mathematical references
 
