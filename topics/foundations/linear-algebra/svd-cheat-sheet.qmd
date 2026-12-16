@@ -58,11 +58,6 @@ Av_2=Ae_1=\begin{bmatrix}0\\1\end{bmatrix}=u_2.
 \]
 Thus the map first swaps the input axes, stretches the first resulting coordinate by 2 and leaves the second unchanged. The largest singular value is the maximum stretch factor.
 
-## Mathematical references
-
-- Gene H. Golub and Charles F. Van Loan, *[Matrix Computations](https://www.press.jhu.edu/books/title/10678/matrix-computations)*, 4th ed., Chapters 2 and 8: orthogonal transformations, SVD and numerical computation.
-- Carl Eckart and Gale Young (1936), [The Approximation of One Matrix by Another of Lower Rank](https://doi.org/10.1007/BF02288367), *Psychometrika* 1(3), 211–218: foundational low-rank approximation result underlying the Eckart–Young theorem.
-
 ## Full, thin and rank-compact are different conventions
 
 | Form | Dimensions (\(m\times n\), rank \(r\)) | Purpose |

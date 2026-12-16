@@ -74,13 +74,6 @@ Si \(A:U\to V\) et \(B:V\to W\), alors \(BA:U\to W\) : on lit la composition de 
 - **Matrice orthogonale :** \(Q^TQ=I\) ; conserve longueurs et angles.
 - **Affine ou linéaire :** \(Ax+b\) est linéaire seulement si \(b=0\).
 
-## Mini-exemple
-
-Pour \(A=\begin{bmatrix}1&2\\0&1\\1&1\end{bmatrix}\) et \(x=(2,-1)^T\),
-\[
-Ax=2(1,0,1)^T-(2,1,1)^T=(0,-1,1)^T.
-\]
-La sortie est une combinaison linéaire des colonnes, pondérées par les coordonnées de l'entrée.
 
 ## Vérification rapide
 
@@ -89,12 +82,8 @@ La sortie est une combinaison linéaire des colonnes, pondérées par les coordo
 3. Pourquoi \(BA\) signifie-t-il « A puis B » ? **L'application la plus à droite agit en premier.**
 4. Le rang colonne maximal implique-t-il un noyau trivial ? **Oui, par le théorème du rang.**
 
-## Références mathématiques
 
-- Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5e éd. : espaces vectoriels, applications linéaires, orthogonalité et quatre sous-espaces fondamentaux.
-- Gilbert Strang, [The Four Fundamental Subspaces: 4 Lines](https://web.mit.edu/~linalg/webpage/Essays/newpaper_ver3.pdf) : énoncé formel et relations géométriques entre les quatre sous-espaces.
-
-[Explication complète](vectors-matrices.qmd) · [Flashcards](vectors-matrices-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd)## Exemple calculé pas à pas
+## Exemple calculé pas à pas
 
 Posons
 \[
@@ -112,10 +101,10 @@ Ax=\begin{bmatrix}
 \]
 On peut aussi écrire \(Ax=2a_1-a_2\) : une combinaison linéaire des colonnes. Celles-ci sont indépendantes, donc \(\operatorname{rang}(A)=2\) ; le théorème du rang donne alors \(\dim\ker(A)=2-2=0\). L'application est injective, mais elle n'atteint pas tout \(\mathbb R^3\) : son image est un plan.
 
+
+[Explication complète](vectors-matrices.qmd) · [Flashcards](vectors-matrices-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd)
+
 ## Références mathématiques
 
 - Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5e éd. : espaces vectoriels, applications linéaires, orthogonalité et quatre sous-espaces fondamentaux.
 - Gilbert Strang, [The Four Fundamental Subspaces: 4 Lines](https://web.mit.edu/~linalg/webpage/Essays/newpaper_ver3.pdf) : énoncé formel et relations géométriques entre les quatre sous-espaces.
-
-
-
