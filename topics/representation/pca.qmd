@@ -1,53 +1,111 @@
 ---
 title: "Principal component analysis"
+subtitle: "Orthogonal directions that preserve as much variance as possible"
 ---
 
 ::: {.callout-warning}
-**Status: planned.** This page is a catalogue placeholder, not a validated learning resource. Research and mathematical review are in progress in the private Wiki Knowledge repository.
+**Status: pedagogical draft.** Its five pedagogical inspirations have been ingested in Wiki Knowledge PR #780. Mathematical review and final comparison with the canonical concept page remain open.
 :::
 
-## Intended scope
+## 1. The problem
 
-Linear projection onto orthogonal directions of maximal variance, with the centring and scaling choices made explicit.
+PCA constructs a lower-dimensional orthogonal representation that preserves as much total variance as possible under a linear projection.
 
-## Planned learning outcomes
+Let $X\in\mathbb R^{n\times p}$ contain $n$ observations and $p$ features (observations in rows). Centre each feature:
+$$
+X_c=X-\mathbf 1\mu^T.
+$$
+PCA is sensitive to feature scale. Standardising to unit variance is a modelling choice, not an automatic requirement.
 
-The final page should enable the reader to:
-- explain the geometric and statistical objectives of PCA;
-- derive the covariance/eigenvector and SVD formulations;
-- distinguish component directions, scores and loadings;
-- interpret explained variance and reconstruction error;
-- identify sensitivity to scaling, outliers and sample variability;
-- explain why high explained variance does not guarantee predictive usefulness.
+## 2. First principal component
 
-## Pedagogical source inspirations
+For a unit direction $w\in\mathbb R^p$, projected scores are $z=X_cw$. Their sample variance is
+$$
+\operatorname{Var}(X_cw)=\frac{1}{n-1}w^TX_c^TX_cw.
+$$
+Define sample covariance $S=X_c^TX_c/(n-1)$. The first direction solves
+$$
+\max_{\|w\|_2=1} w^TSw.
+$$
+By the Rayleigh quotient, a maximiser is an eigenvector associated with the largest eigenvalue. Further components are orthogonal eigenvectors ordered by decreasing eigenvalue.
 
-The following resources were selected and reviewed as pedagogical inspirations. They are not substitutes for scientific references or independent mathematical validation.
+## 3. Projection and reconstruction
 
-| Resource | Format | What it contributes |
-|---|---|---|
-| [Setosa — PCA, Explained Visually](https://setosa.io/ev/principal-component-analysis/) | Interactive visualization | Manipulable 2D/3D geometry and projection |
-| [StatQuest — PCA, Step-by-Step](https://www.youtube.com/watch?v=FgakZw6K1QQ) | Video | Progressive worked example and pacing |
-| [University of Toronto — CSC311 PCA](https://www.teach.cs.toronto.edu/~csc311notes/dimensionality_reduction/pca.html) | Course notes and interactive figures | Projection, reconstruction error, variance maximisation and exercises |
-| [Jonathon Shlens — A Tutorial on PCA](https://arxiv.org/abs/1404.1100) | Mathematical tutorial | Intuition, change of basis, covariance and SVD |
-| [Purdue — A Cheat Sheet for Statistical Consultants](https://www.stat.purdue.edu/~chong/stat582/pdfs/cheat.pdf) | Compact reference | Quick reminder of eigendecomposition, explained variance and scaling caveats |
+Let $W_k=[w_1,\ldots,w_k]$ contain the first $k$ directions. Scores are
+$$
+Z=X_cW_k.
+$$
+The rank-$k$ reconstruction is
+$$
+\widehat X_c=ZW_k^T=X_cW_kW_k^T.
+$$
+PCA is equivalently the orthogonal projection minimising total squared reconstruction error among rank-$k$ linear subspaces. This is not a statement about downstream predictive performance.
 
-Internal provenance keys in private Wiki Knowledge: `src-setosa-pca-explained-visually`, `src-statquest-pca-step-by-step`, `src-toronto-csc311-pca-notes`, `src-shlens-pca-tutorial-2014`, `src-purdue-statistical-consultants-cheat-sheet`. No dedicated PCA flashcard deck met the selection threshold; original cards will be built from the validated ML Lab synthesis. The detailed source assessments remain in private Wiki Knowledge.
+## 4. SVD formulation
 
-## Planned visual artefact
+If $X_c=U\Sigma V^T$, the columns of $V$ are the principal directions and covariance eigenvalues are
+$$
+\lambda_i=\frac{\sigma_i^2}{n-1}.
+$$
+Computing SVD directly avoids explicitly forming the covariance matrix and is often preferable numerically for dense data. The algorithm choice depends on size, sparsity and accuracy needs.
 
-A local interactive visual should let the learner:
-1. inspect a centred point cloud and change a candidate projection direction;
-2. see projected points and residuals at the same time;
-3. compare captured variance across directions;
-4. switch between 2D and 3D examples;
-5. connect the geometric result to the covariance/eigenvector and SVD formulations.
+## 5. Explained variance
 
-It must not imply that maximising variance is equivalent to maximising predictive relevance.
+The explained-variance ratio is
+$$
+\operatorname{EVR}_i=\frac{\lambda_i}{\sum_j\lambda_j}.
+$$
+The cumulative ratio for the first $k$ components is $\sum_{i=1}^k\operatorname{EVR}_i$. A threshold is a convention, not a universal law.
 
-## Research and review
+## 6. Assumptions and limitations
 
-- Pedagogical source comparison: recorded in private Wiki Knowledge.
-- Mathematical review: pending.
-- Pedagogical and visual design: pending.
-- References supporting formal claims: to be added with the substantive synthesis.
+- PCA is linear; nonlinear manifolds may not be represented well.
+- It is variance-driven and does not use a target variable.
+- Large variance may reflect scale, noise or outliers rather than useful signal.
+- Centring is essential for the standard covariance interpretation.
+- Scaling changes the covariance structure and components.
+- Components can be unstable when eigenvalues are close.
+- Eigenvector signs are arbitrary: $w$ and $-w$ describe the same axis.
+- Scores, loadings and component directions are related but not interchangeable terms.
+
+## 7. A reliable workflow
+
+1. Inspect feature units, missingness and outliers.
+2. Choose centring and scaling based on measurement meaning.
+3. Fit PCA on training data only when evaluating a predictive pipeline.
+4. Inspect scree plot and cumulative explained variance.
+5. Inspect loadings and score patterns, not only the retained percentage.
+6. Assess stability and downstream performance separately.
+7. Inverse-transform when interpreting reconstructions in original units.
+
+## 8. Common errors
+
+- Forgetting to centre data.
+- Standardising automatically without considering measurement units.
+- Fitting PCA before the train/test split.
+- Interpreting explained variance as predictive importance.
+- Treating component signs as meaningful.
+- Confusing scores, loadings and component vectors.
+
+## Revision card
+
+| Question | Short answer |
+|---|---|
+| PCA objective? | Maximise variance captured by an orthogonal linear subspace |
+| First component? | Leading eigenvector of covariance |
+| Scores? | $Z=X_cW_k$ |
+| Reconstruction? | $\widehat X_c=X_cW_kW_k^T$ |
+| SVD link? | Right singular vectors of centred $X_c$ are principal directions |
+| Explained variance? | $\lambda_i/\sum_j\lambda_j$ |
+| Does high variance imply predictive relevance? | No |
+| Fit before train/test split? | No; fit on training data only |
+
+## Pedagogical inspirations
+
+- [Setosa — PCA, Explained Visually](https://setosa.io/ev/principal-component-analysis/): interactive geometric intuition.
+- [StatQuest — PCA, Step-by-Step](https://www.youtube.com/watch?v=FgakZw6K1QQ): progressive worked example.
+- [University of Toronto — CSC311 PCA](https://www.teach.cs.toronto.edu/~csc311notes/dimensionality_reduction/pca.html): projection, reconstruction error and variance.
+- [Jonathon Shlens — A Tutorial on PCA](https://arxiv.org/abs/1404.1100): mathematical bridge between covariance and SVD.
+- [Purdue — A Cheat Sheet for Statistical Consultants](https://www.stat.purdue.edu/~chong/stat582/pdfs/cheat.pdf): compact reference on covariance eigendecomposition and scaling.
+
+Private Wiki Knowledge source IDs (ingested in PR #780): `src-setosa-pca-explained-visually`, `src-statquest-pca-step-by-step`, `src-toronto-csc311-pca-notes`, `src-shlens-pca-tutorial-2014`, `src-purdue-statistical-consultants-cheat-sheet`.

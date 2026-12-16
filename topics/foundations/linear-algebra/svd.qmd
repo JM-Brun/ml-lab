@@ -1,48 +1,110 @@
 ---
 title: "Singular value decomposition"
+subtitle: "A universal orthogonal factorisation of a matrix"
 ---
 
 ::: {.callout-warning}
-**Status: planned.** This page is a catalogue placeholder, not a validated learning resource. Research, source comparison and pedagogical synthesis have not yet been completed.
+**Status: pedagogical draft.** The source shortlist is proposed in [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788). Numerical-analysis review remains open.
 :::
 
-## Intended scope
+## 1. Why SVD?
 
-Factorisation of a matrix into orthogonal directions and singular values; low-rank approximation and the link to PCA.
+Eigen-decomposition does not provide an orthogonal diagonalisation for every matrix. The singular value decomposition exists for every real or complex matrix, including rectangular and rank-deficient matrices.
 
-## Planned learning outcomes
+For $A\in\mathbb R^{m\times n}$, the full SVD is
+$$
+A=U\Sigma V^T,
+$$
+where $U\in\mathbb R^{m\times m}$ and $V\in\mathbb R^{n\times n}$ are orthogonal; $\Sigma\in\mathbb R^{m\times n}$ is diagonal-shaped with nonnegative singular values. The compact SVD retains only the $r=\operatorname{rank}(A)$ nonzero singular directions:
+$$
+A=U_r\Sigma_rV_r^T.
+$$
 
-This topic should ultimately let the reader explain the motivating problem, derive or interpret its central formulation, identify assumptions and failure modes, and relate it to neighbouring methods.
+## 2. Geometric interpretation
 
-## Pedagogical source inspirations
+The map $x\mapsto Ax$ is three operations:
 
-These resources guide the teaching design; they are not substitutes for mathematical or numerical-analysis references.
+1. $V^Tx$: express the input in an orthogonal basis of right singular vectors.
+2. $\Sigma V^Tx$: scale along orthogonal axes.
+3. $U\Sigma V^Tx$: express the result in an orthogonal output basis.
 
-| Resource | Format | Contribution |
-|---|---|---|
-| [University of Illinois — Interactive SVD](https://heath.cs.illinois.edu/iem/least_squares/svd/) | Interactive visualization | Unit circle to ellipse; left/right singular vectors |
-| [TU Delft — Singular Value Decomposition](https://interactivetextbooks.tudelft.nl/linear-algebra/Chapter8/SingularValueDecomp.html) | University course notes | Definition, dimensions, construction and geometric interpretation |
-| [EECS 245 — Computing and Visualizing the SVD](https://notes.eecs245.org/singular-value-decomposition/computing-svd/) | Course notes | Three-stage geometry and worked example |
-| [Andréa Gourion — Interactive Linear Algebra Animations](https://andreagourion.com/animations) | Interactive collection | SVD geometry and rank-k approximation |
+For each singular triplet, $Av_i=\sigma_i u_i$. The right vectors $v_i$ live in the input space; left vectors $u_i$ live in the output space; singular values $\sigma_i\ge0$ are stretch factors. Orthogonal transformations may include reflections, not only rotations.
 
-Private Wiki Knowledge source IDs: `src-illinois-interactive-svd`, `src-tudelft-svd-notes`, `src-eecs245-svd-course-notes`, `src-gourion-linear-algebra-animations`. Detailed assessments and reading notes remain private. Gourion states non-commercial use only; ML Lab links to the original and does not adapt its assets.
+## 3. Link with eigenvalues
 
-## Proposed pedagogical progression
+$A^TA$ is symmetric positive semidefinite. Its eigenvectors are the right singular vectors:
+$$
+A^TAv_i=\sigma_i^2v_i,
+\qquad \sigma_i=\sqrt{\lambda_i(A^TA)}.
+$$
+Nonzero left singular vectors are eigenvectors of $AA^T$.
 
-1. Interpret a matrix as a map from an input space to an output space.
-2. Visualise the unit sphere mapped to an ellipsoid.
-3. Explain (A=U\Sigma V^T) as orthogonal transform, stretch, orthogonal transform.
-4. Interpret (Av_i=\sigma_i u_i) and the dimensions of all factors.
-5. Connect singular values to eigenvalues of (A^TA).
-6. Cover rectangular matrices, rank deficiency and zero singular values.
-7. Connect the SVD to rank-one sums, best rank-k approximation and PCA.
+This is a conceptual derivation, not a recommendation to compute SVD by explicitly forming $A^TA$: doing so can square the condition number and worsen numerical accuracy.
 
-The derivation through (A^TA) is conceptually useful, but numerical stability must be treated separately: explicitly forming (A^TA) can worsen conditioning.
+## 4. Worked example
 
-## Research and review
+For $A=\begin{bmatrix}3&0\\0&1\end{bmatrix}$, one SVD is $U=I$, $V=I$ and $\Sigma=\operatorname{diag}(3,1)$. The coordinate axes are left and right singular directions. For a general matrix, input and output directions differ and $U$ need not equal $V$.
 
-- Pedagogical shortlist and source notes: proposed in private Wiki Knowledge PR [#788](https://github.com/JM-Brun/wiki-knowledge/pull/788); source records remain draft.
-- Mathematical review: pending.
-- Numerical-analysis references: pending.
-- Pedagogical and visual design: pending.
+## 5. Rank and low-rank approximation
 
+The SVD is a sum of rank-one matrices:
+$$
+A=\sum_{i=1}^{r}\sigma_i u_iv_i^T.
+$$
+Keeping the first $k$ terms gives $A_k=\sum_{i=1}^{k}\sigma_i u_iv_i^T$. The Eckart–Young–Mirsky theorem states that this truncated SVD is a best rank-$k$ approximation in spectral and Frobenius norms. In Frobenius norm:
+$$
+\|A-A_k\|_F^2=\sum_{i=k+1}^{r}\sigma_i^2.
+$$
+
+This underlies compression, denoising and low-dimensional representation.
+
+## 6. Connection to PCA
+
+For centred data $X\in\mathbb R^{n\times p}$ with $X=U\Sigma V^T$:
+$$
+\frac{1}{n-1}X^TX
+=V\frac{\Sigma^T\Sigma}{n-1}V^T.
+$$
+The right singular vectors are principal directions; covariance eigenvalues are $\sigma_i^2/(n-1)$.
+
+## 7. Numerical computation
+
+The $A^TA$ relation explains the mathematics, but robust numerical software uses algorithms designed for the SVD itself (e.g. bidiagonal reduction followed by iterative diagonalisation). Distinguish:
+- full, compact/economy and truncated SVD;
+- exact rank from numerical rank under a tolerance;
+- exact truncated methods from approximate randomized algorithms.
+
+## 8. Common errors
+
+- Assuming SVD requires a square matrix.
+- Confusing left and right singular vectors.
+- Treating singular values as signed eigenvalues.
+- Assuming $U=V$ for general matrices.
+- Treating explicit formation of $A^TA$ as numerically preferred.
+- Confusing reconstruction error with downstream predictive error.
+
+## Revision card
+
+| Question | Short answer |
+|---|---|
+| Does every matrix have an SVD? | Yes |
+| Full SVD? | $A=U\Sigma V^T$ |
+| Right / left singular vectors? | Columns of $V$ / columns of $U$ |
+| Singular values? | Square roots of eigenvalues of $A^TA$ |
+| Rank? | Number of nonzero singular values |
+| Best rank-$k$ approximation? | Truncated SVD |
+| PCA connection? | Right singular vectors of centred data are principal directions |
+
+## Pedagogical inspirations
+
+- [University of Illinois — Interactive SVD](https://heath.cs.illinois.edu/iem/least_squares/svd/): unit circle to ellipse.
+- [TU Delft — Singular Value Decomposition](https://interactivetextbooks.tudelft.nl/linear-algebra/Chapter8/SingularValueDecomp.html): definition and worked example.
+- [EECS 245 — Computing and Visualizing the SVD](https://notes.eecs245.org/singular-value-decomposition/computing-svd/): three-stage geometry.
+- [Andréa Gourion — Interactive Linear Algebra](https://andreagourion.com/animations): SVD and rank-$k$ approximation (non-commercial-use restriction stated by creator).
+
+Private Wiki Knowledge source IDs (pending PR #788): `src-illinois-interactive-svd`, `src-tudelft-svd-notes`, `src-eecs245-svd-course-notes`, `src-gourion-linear-algebra-animations`.
+
+## Further reading
+
+- [Cambridge University Press — The Singular Value Decomposition](https://doi.org/10.1017/9781108942607.005): existence, uniqueness properties and low-rank approximation.
+- [LAPACK Users' Guide](https://www.netlib.org/lapack/lug/): numerical linear algebra routines.

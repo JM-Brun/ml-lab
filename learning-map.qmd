@@ -4,37 +4,24 @@ title: "Learning map"
 
 # A map of concepts and dependencies
 
-This map is not a rigid course sequence. It distinguishes prerequisites, conceptual links, method relations and evaluation links.
+This map is not a rigid course sequence. It distinguishes prerequisites from conceptual links and shows where each published draft fits.
 
-## First conceptual path
+## First mathematical path
 
-```text
-Vectors and matrices
-        |
-        +----> Eigenvalues and eigenvectors
-        |                 |
-        +----> Singular value decomposition
-                          |
-                          +----> Principal component analysis
+1. [Vectors and matrices](topics/foundations/linear-algebra/vectors-matrices.qmd) — vectors, basis, linear maps, subspaces and rank.
+2. [Eigenvalues and eigenvectors](topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) — invariant directions and spectral structure.
+3. [Singular value decomposition](topics/foundations/linear-algebra/svd.qmd) — orthogonal factorisation for rectangular matrices and low-rank approximation.
+4. [Principal component analysis](topics/representation/pca.qmd) — variance-maximising projection, linked to covariance eigendecomposition and data SVD.
 
-Probability and statistics
-        |
-        +----> Estimation and loss functions
-                          |
-                          +----> Supervised learning
-                          |        |
-                          |        +----> Regularisation
-                          |        +----> Decision trees
-                          |                    |
-                          |                    +----> Random forests
-                          |
-                          +----> Model evaluation
-                                   |
-                                   +----> Bias–variance
-                                   +----> Cross-validation
-```
+These dependencies are useful but not absolute prerequisites: PCA can be introduced geometrically before a full spectral derivation. The SVD route provides a general computational and mathematical bridge.
 
-This is a conceptual orientation, not a claim that every method requires every preceding topic. PCA can be introduced geometrically before a full spectral derivation; the route through SVD provides a deeper mathematical account.
+## Cross-cutting statistical path
+
+- Probability and statistics → estimation and loss functions.
+- Estimation and loss functions → supervised learning.
+- Supervised learning → regularisation, decision trees and model selection.
+- Decision trees → random forests and other ensembles.
+- Model evaluation → bias–variance, cross-validation, calibration and leakage control.
 
 ## Relation types
 
@@ -45,3 +32,7 @@ This is a conceptual orientation, not a claim that every method requires every p
 - **part_of**: belongs to a broader family.
 
 Do not encode every association as a prerequisite. That would make the learning map unnecessarily restrictive.
+
+::: {.callout-note}
+The four linked pages are pedagogical drafts, not yet validated releases. Each page carries its own status and source inspirations.
+:::

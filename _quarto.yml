@@ -29,6 +29,9 @@ website:
       - section: Foundations
         contents:
           - auto: topics/foundations
+      - section: Representation and dimensionality reduction
+        contents:
+          - auto: topics/representation
       - section: Learning methods
         contents:
           - auto: topics/supervised-learning
