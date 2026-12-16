@@ -59,7 +59,7 @@ flowchart TB
 
 La SVD évite de former explicitement $X_c^TX_c$ et est souvent préférable numériquement. Pour des données très volumineuses ou creuses, des méthodes tronquées ou itératives peuvent être plus adaptées.
 
-Ici, $r=\\operatorname{rang}(X_c)$ est le nombre de valeurs propres strictement positives de la covariance (en arithmétique exacte). La convention de covariance empirique suppose $n\\ge2$. Si toutes les variables centrées ont une variance nulle, la variance totale est nulle et les ratios de variance expliquée ne sont pas définis.
+Ici, $r=\operatorname{rang}(X_c)$ est le nombre de valeurs propres strictement positives de la covariance (en arithmétique exacte). La convention de covariance empirique suppose $n\ge2$. Si toutes les variables centrées ont une variance nulle, la variance totale est nulle et les ratios de variance expliquée ne sont pas définis.
 
 ## Variance expliquée
 
