@@ -11,6 +11,8 @@ subtitle: "Every matrix as orthogonal change of coordinates, scaling and low-ran
 **Mental model:** the SVD separates a linear map into an input rotation/reflection, axis-wise nonnegative scaling, and an output rotation/reflection.
 :::
 
+![SVD separates input coordinates, axis-wise scaling and output coordinates.](../../../assets/diagrams/svd-geometry-accurate.svg){width=100%}
+
 ## The three-stage geometry
 
 ```{mermaid}
@@ -37,6 +39,29 @@ For real matrices, \(U\) and \(V\) are orthogonal; singular values on \(\Sigma\)
 \[
 Av_i=\sigma_i u_i.
 \]
+
+## Worked example: read the factors, then multiply
+
+Consider
+\[
+A=\begin{bmatrix}0&2\\1&0\end{bmatrix}
+=
+\underbrace{\begin{bmatrix}1&0\\0&1\end{bmatrix}}_{U}
+\underbrace{\begin{bmatrix}2&0\\0&1\end{bmatrix}}_{\Sigma}
+\underbrace{\begin{bmatrix}0&1\\1&0\end{bmatrix}}_{V^T}.
+\]
+Both \(U\) and \(V\) are orthogonal; the singular values are \(\sigma_1=2\) and \(\sigma_2=1\). The right singular vectors are \(v_1=e_2\), \(v_2=e_1\), and the corresponding left singular vectors are \(u_1=e_1\), \(u_2=e_2\). Check the defining relations:
+\[
+Av_1=Ae_2=\begin{bmatrix}2\\0\end{bmatrix}=2u_1,
+\qquad
+Av_2=Ae_1=\begin{bmatrix}0\\1\end{bmatrix}=u_2.
+\]
+Thus the map first swaps the input axes, stretches the first resulting coordinate by 2 and leaves the second unchanged. The largest singular value is the maximum stretch factor.
+
+## Mathematical references
+
+- Gene H. Golub and Charles F. Van Loan, *[Matrix Computations](https://www.press.jhu.edu/books/title/10678/matrix-computations)*, 4th ed., Chapters 2 and 8: orthogonal transformations, SVD and numerical computation.
+- Carl Eckart and Gale Young (1936), [The Approximation of One Matrix by Another of Lower Rank](https://doi.org/10.1007/BF02288367), *Psychometrika* 1(3), 211–218: foundational low-rank approximation result underlying the Eckart–Young theorem.
 
 ## Full, thin and rank-compact are different conventions
 
@@ -88,5 +113,10 @@ This identity explains the theory; explicitly forming \(A^TA\) is usually not th
 3. Are singular values signed? **No, they are nonnegative.**
 4. Does thin/economy SVD necessarily discard nonzero singular values? **No.**
 5. What does truncated SVD optimise? **Best rank-\(k\) approximation in spectral and Frobenius norms.**
+
+## Mathematical references
+
+- Gene H. Golub and Charles F. Van Loan, *[Matrix Computations](https://www.press.jhu.edu/books/title/10678/matrix-computations)*, 4th ed., Chapters 2 and 8: orthogonal transformations, SVD and numerical computation.
+- Carl Eckart and Gale Young (1936), [The Approximation of One Matrix by Another of Lower Rank](https://doi.org/10.1007/BF02288367), *Psychometrika* 1(3), 211–218: foundational low-rank approximation result underlying the Eckart–Young theorem.
 
 [Full explanation](svd.qmd) · [Flashcards](svd-flashcards.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/svd-cheat-sheet.qmd)

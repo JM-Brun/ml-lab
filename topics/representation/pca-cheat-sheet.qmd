@@ -11,6 +11,8 @@ subtitle: "The geometry, objective, computation and interpretation on one page"
 **One-sentence model:** PCA finds orthogonal directions that capture the largest possible variance in centred data, then represents each observation by its coordinates along the selected directions.
 :::
 
+![The principal axes intersect at the centroid; PC1 follows maximum variance.](../../assets/diagrams/pca-axes-geometry.svg){width=100%}
+
 ## The pipeline
 
 ```{mermaid}
@@ -56,7 +58,30 @@ flowchart TB
 
 The SVD route avoids explicitly forming $X_c^TX_c$ and is often preferable numerically. For very large or sparse data, specialised truncated or iterative methods may be more appropriate.
 
-Here $r=\\operatorname{rank}(X_c)$ is the number of positive covariance eigenvalues (in exact arithmetic). The sample-covariance convention assumes $n\\ge2$. If all centred features have zero variance, the total variance is zero and the explained-variance ratios are undefined.
+Here $r=\operatorname{rank}(X_c)$ is the number of positive covariance eigenvalues (in exact arithmetic). The sample-covariance convention assumes $n\ge2$. If all centred features have zero variance, the total variance is zero and the explained-variance ratios are undefined.
+
+## Worked example: covariance, eigenvalues and retained variance
+
+Take four observations (rows) in two features, already centred:
+\[
+X_c=\begin{bmatrix}-1&0\\1&0\\0&-2\\0&2\end{bmatrix}.
+\]
+There are \(n=4\) observations. Under the sample-covariance convention,
+\[
+X_c^TX_c=\begin{bmatrix}2&0\\0&8\end{bmatrix},
+\qquad
+S=\frac{X_c^TX_c}{n-1}
+=\begin{bmatrix}2/3&0\\0&8/3\end{bmatrix}.
+\]
+The eigenpairs are \((2/3,e_1)\) and \((8/3,e_2)\). Therefore PC1 is \(e_2\), not \(e_1\), and its score vector is
+\[
+X_ce_2=\begin{bmatrix}0\\0\\-2\\2\end{bmatrix}.
+\]
+The total variance is \(2/3+8/3=10/3\). Keeping only PC1 retains
+\[
+\frac{8/3}{10/3}=\frac45=0.8=80\%
+\]
+of the sample variance. This is a statement about variance/reconstruction, not a guarantee of predictive usefulness.
 
 ## Explained variance
 
@@ -100,5 +125,10 @@ $$
 3. Sort by decreasing eigenvalue / singular value.
 4. Project onto the first $k$ directions.
 5. Inspect reconstruction, variance, stability and downstream performance separately.
+
+## Mathematical references
+
+- Ian T. Jolliffe and Jorge Cadima (2016), [Principal component analysis: a review and recent developments](https://doi.org/10.1098/rsta.2015.0202), *Philosophical Transactions of the Royal Society A* 374:20150202: PCA objective, interpretation, scaling and limitations.
+- Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5th ed.: eigenvalue formulation and the SVD connection.
 
 [Full PCA explanation](pca.qmd) · [Flashcards](pca-flashcards.qmd) · [Français](../../fr/topics/representation/pca-cheat-sheet.qmd)

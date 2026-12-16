@@ -11,6 +11,8 @@ subtitle: "Spaces, maps, dimensions and the geometry behind matrix algebra"
 **Mental model:** vectors are elements of vector spaces, often visualised as displacements or directions. A matrix represents a linear map in chosen bases; matrix multiplication composes maps.
 :::
 
+![A linear map transforms a square grid into a parallelogram grid.](../../../assets/diagrams/linear-map-geometry.svg){width=100%}
+
 ## One map, three views
 
 ```{mermaid}
@@ -71,13 +73,29 @@ If \(A:U\to V\) and \(B:V\to W\), then \(BA:U\to W\): composition is read right 
 - **Orthogonal matrix:** \(Q^TQ=I\); preserves lengths and angles.
 - **Affine vs linear:** \(Ax+b\) is linear only when \(b=0\).
 
-## A tiny worked example
+## A worked example, step by step
 
-Let \(A=\begin{bmatrix}1&2\\0&1\\1&1\end{bmatrix}\) and \(x=(2,-1)^T\). Then
+Let
 \[
-Ax=2(1,0,1)^T-(2,1,1)^T=(0,-1,1)^T.
+A=\begin{bmatrix}1&2\\0&1\\1&1\end{bmatrix},
+\qquad x=\begin{bmatrix}2\\-1\end{bmatrix}.
 \]
-The output is a linear combination of the columns, weighted by the input coordinates.
+The dimensions are compatible: \(A\in\mathbb R^{3\times2}\), \(x\in\mathbb R^2\), so \(Ax\in\mathbb R^3\). Compute row by row:
+\[
+Ax=\begin{bmatrix}
+1\cdot2+2\cdot(-1)\\
+0\cdot2+1\cdot(-1)\\
+1\cdot2+1\cdot(-1)
+\end{bmatrix}
+=\begin{bmatrix}0\\-1\\1\end{bmatrix}.
+\]
+Equivalently, this is \(2a_1-a_2\), a linear combination of the columns. The two columns are independent, so \(\operatorname{rank}(A)=2\); rank–nullity then gives \(\dim\ker(A)=2-2=0\). The map is injective, but it cannot reach every point of \(\mathbb R^3\): its image is a plane.
+
+## Mathematical references
+
+- Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5th ed.: vector spaces, linear transformations, orthogonality and the four fundamental subspaces.
+- Gilbert Strang, [The Four Fundamental Subspaces: 4 Lines](https://web.mit.edu/~linalg/webpage/Essays/newpaper_ver3.pdf): formal statement and geometric relationships among the four subspaces.
+
 
 ## Check yourself
 
@@ -85,5 +103,10 @@ The output is a linear combination of the columns, weighted by the input coordin
 2. Which subspace contains all inputs sent to zero? **The null space.**
 3. Why is \(BA\) the composition “first A, then B”? **Because the rightmost map acts first.**
 4. Does full column rank imply a trivial null space? **Yes, by rank–nullity.**
+
+## Mathematical references
+
+- Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5th ed.: vector spaces, linear transformations, orthogonality and the four fundamental subspaces.
+- Gilbert Strang, [The Four Fundamental Subspaces: 4 Lines](https://web.mit.edu/~linalg/webpage/Essays/newpaper_ver3.pdf): formal statement and geometric relationships among the four subspaces.
 
 [Full explanation](vectors-matrices.qmd) · [Flashcards](vectors-matrices-flashcards.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd)
