@@ -10,6 +10,8 @@ lang: fr
 
 Répondre à chaque question avant d'ouvrir la réponse. Les cartes privilégient les distinctions conceptuelles et les erreurs fréquentes.
 
+::: {.flashcard-deck}
+
 <details>
 <summary><strong>1 · Quel problème d'optimisation définit la première composante principale ?</strong></summary>
 
@@ -102,5 +104,9 @@ L'ACP dépend de la variance et peut être sensible aux valeurs aberrantes. Exam
 
 Leurs paramètres sont appris à partir des données. Les ajuster avant le découpage transmet des informations des observations de validation/test à la représentation.
 </details>
+
+:::
+
+
 
 [Fiche visuelle](pca-cheat-sheet.qmd) · [Explication complète de l'ACP](pca.qmd) · [English](../../../topics/representation/pca-flashcards.qmd)
