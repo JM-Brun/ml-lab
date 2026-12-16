@@ -7,6 +7,11 @@ subtitle: "Orthogonal directions that preserve as much variance as possible"
 **Status: pedagogical draft.** Its five pedagogical inspirations have been ingested in Wiki Knowledge PR #780. Mathematical review and final comparison with the canonical concept page remain open.
 :::
 
+## Revision artefacts
+
+- [Visual cheat sheet](pca-cheat-sheet.qmd)
+- [Flashcards — retrieval practice](pca-flashcards.qmd)
+
 ## 1. The problem
 
 PCA constructs a lower-dimensional orthogonal representation that preserves as much total variance as possible under a linear projection.
@@ -107,5 +112,7 @@ The cumulative ratio for the first $k$ components is $\sum_{i=1}^k\operatorname{
 - [University of Toronto — CSC311 PCA](https://www.teach.cs.toronto.edu/~csc311notes/dimensionality_reduction/pca.html): projection, reconstruction error and variance.
 - [Jonathon Shlens — A Tutorial on PCA](https://arxiv.org/abs/1404.1100): mathematical bridge between covariance and SVD.
 - [Purdue — A Cheat Sheet for Statistical Consultants](https://www.stat.purdue.edu/~chong/stat582/pdfs/cheat.pdf): compact reference on covariance eigendecomposition and scaling.
+
+[Français — fiche complète](../../fr/topics/representation/pca.qmd)
 
 Private Wiki Knowledge source IDs (ingested in PR #780): `src-setosa-pca-explained-visually`, `src-statquest-pca-step-by-step`, `src-toronto-csc311-pca-notes`, `src-shlens-pca-tutorial-2014`, `src-purdue-statistical-consultants-cheat-sheet`.

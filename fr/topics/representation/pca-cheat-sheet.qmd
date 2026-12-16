@@ -1,0 +1,102 @@
+---
+title: "ACP — fiche visuelle"
+subtitle: "Géométrie, objectif, calcul et interprétation en une page"
+lang: fr
+---
+
+::: {.callout-warning}
+**Statut : brouillon pédagogique.** Cette synthèse originale et compacte s'appuie sur la fiche du sujet et le dossier de ressources pédagogiques de Wiki Knowledge. Elle ne remplace pas la dérivation complète.
+:::
+
+::: {.callout-tip .key-takeaway}
+**En une phrase :** l'ACP recherche des directions orthogonales qui capturent le maximum de variance dans les données centrées, puis représente chaque observation par ses coordonnées sur les directions retenues.
+:::
+
+## Le pipeline
+
+```{mermaid}
+flowchart LR
+ X["X : n observations × p variables"] --> C["Centrer les variables"]
+ C --> D["Trouver les directions principales"]
+ D --> K["Garder les k premières"]
+ K --> Z["Scores Z = Xc Wk"]
+ Z --> R["Reconstruction éventuelle X̂c = Z Wkᵀ"]
+```
+
+## Le cœur mathématique
+
+| Objet | Définition | Sens |
+|---|---|---|
+| Données centrées | $X_c=X-\mathbf 1\mu^T$ | Retirer la moyenne de chaque variable |
+| Covariance | $S=X_c^TX_c/(n-1)$ | Variations conjointes des variables |
+| Direction | $w_i$ | Direction unitaire dans l'espace des variables |
+| Problème propre | $Sw_i=\lambda_iw_i$ | Variance portée par $w_i$ |
+| Scores | $Z=X_cW_k$ | Coordonnées dans l'espace réduit |
+| Reconstruction | $\widehat X_c=ZW_k^T$ | Projection dans l'espace initial |
+
+Pour $W_k=[w_1,\ldots,w_k]$ à colonnes orthonormées :
+$$
+\max_{W_k^TW_k=I_k}\operatorname{tr}(W_k^TSW_k)
+=\sum_{i=1}^{k}\lambda_i
+$$
+avec les valeurs propres classées par ordre décroissant.
+
+## Covariance et SVD : deux vues d'une même solution
+
+```{mermaid}
+flowchart TB
+ X["Données centrées Xc"] --> A["Voie covariance"]
+ X --> B["Voie SVD"]
+ A --> C["S = XcᵀXc / (n−1)"]
+ C --> E["Vecteurs propres = directions principales"]
+ B --> D["Xc = UΣVᵀ"]
+ D --> F["Colonnes de V = directions principales"]
+ E --> G["λᵢ = σᵢ² / (n−1)"]
+ F --> G
+```
+
+La SVD évite de former explicitement $X_c^TX_c$ et est souvent préférable numériquement. Pour des données très volumineuses ou creuses, des méthodes tronquées ou itératives peuvent être plus adaptées.
+
+## Variance expliquée
+
+$$
+\operatorname{EVR}_i=\frac{\lambda_i}{\sum_{j=1}^{r}\lambda_j},
+\qquad
+\operatorname{EVR}_{1:k}=\sum_{i=1}^{k}\operatorname{EVR}_i.
+$$
+
+- Le scree plot aide à examiner le spectre.
+- Le ratio cumulé décrit la variance conservée, pas l'information prédictive.
+- Aucun seuil universel ne détermine le bon $k$.
+
+## Les choix qui changent le résultat
+
+| Choix | Conséquence |
+|---|---|
+| Centrer ou non | Change le point de référence et l'interprétation par covariance |
+| ACP covariance ou corrélation | La mise à l'échelle change le poids relatif des variables |
+| Retenir $k$ composantes | Compromis compression / erreur de reconstruction |
+| Traiter les valeurs aberrantes | Les observations extrêmes peuvent dominer la variance |
+| Protocole train/test | Ajuster prétraitement et ACP sur l'entraînement uniquement |
+
+## Liste de contrôle pour l'interprétation
+
+- **Loadings / directions :** contribution des variables à un axe (attention à la convention choisie).
+- **Scores :** position des observations dans le repère des composantes.
+- **Variance expliquée :** dispersion capturée par chaque composante.
+- **Stabilité :** des valeurs propres proches peuvent rendre les axes instables ; le sous-espace peut rester plus stable.
+- **Utilité aval :** l'évaluer séparément selon la tâche et la cible.
+
+::: {.callout-warning}
+**Ne pas conclure :** une variance élevée n'implique pas une importance prédictive élevée ; l'ACP est non supervisée. Le signe d'un vecteur propre est arbitraire. L'ACP est linéaire et ne déroule généralement pas une variété non linéaire.
+:::
+
+## Rappel en 20 secondes
+
+1. Centrer les variables (et justifier la mise à l'échelle).
+2. Trouver les vecteurs propres de la covariance ou les vecteurs singuliers droits des données centrées.
+3. Trier par valeurs propres / valeurs singulières décroissantes.
+4. Projeter sur les $k$ premières directions.
+5. Examiner séparément reconstruction, variance, stabilité et performance aval.
+
+[Explication complète de l'ACP](pca.qmd) · [Flashcards](pca-flashcards.qmd) · [English](../../../topics/representation/pca-cheat-sheet.qmd)
