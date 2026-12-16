@@ -7,6 +7,8 @@ subtitle: "Active recall: invariant directions and spectral structure"
 Answer before opening. These cards test definitions, conditions and interpretation—not just terminology.
 :::
 
+::: {.flashcard-deck}
+
 <details><summary><strong>1 · What is an eigenpair?</strong></summary>
 
 A scalar \(\lambda\) and nonzero vector \(v\) satisfying \(Av=\lambda v\).
@@ -66,5 +68,25 @@ Yes. Real entries do not guarantee real roots of the characteristic polynomial.
 
 No. Every nonzero scalar multiple is also an eigenvector; the eigenspace is the invariant object.
 </details>
+
+
+<details><summary><strong>13 · Does a repeated eigenvalue guarantee two independent eigenvectors?</strong></summary>
+
+No. For example, a nontrivial Jordan block has a repeated eigenvalue but a one-dimensional eigenspace. Compare geometric and algebraic multiplicities.
+</details>
+
+<details><summary><strong>14 · A real 2D rotation has no real eigenvector (except special angles). Is that a contradiction?</strong></summary>
+
+No. Its invariant directions may exist only over the complex field. A real matrix can have complex eigenvalues and eigenvectors.
+</details>
+
+<details><summary><strong>15 · Two eigenvalues are almost equal. Which is more stable: each eigenvector or their joint subspace?</strong></summary>
+
+Often the joint invariant subspace is more stable. Small perturbations can rotate individual eigenvectors strongly when eigenvalues are clustered; avoid over-interpreting axes separately.
+</details>
+
+:::
+
+
 
 [Full explanation](eigenvalues-eigenvectors.qmd) · [Visual cheat sheet](eigenvalues-eigenvectors-cheat-sheet.qmd) · [Français](../../../../fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors-flashcards.qmd)
