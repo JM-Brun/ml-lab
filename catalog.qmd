@@ -1,0 +1,37 @@
+---
+title: "Topic catalogue"
+---
+
+# Browse by domain
+
+The catalogue is organised by a topic's **primary learning domain**. Cross-cutting concepts are connected through the learning map and topic metadata rather than duplicated across folders.
+
+| Domain | Coverage |
+|---|---|
+| Mathematical foundations | Linear algebra, probability, statistics, optimisation |
+| Representation and dimensionality reduction | PCA, SVD, embeddings, manifold learning |
+| Supervised learning | Regression, classification, kernels, trees |
+| Ensemble learning | Bagging, random forests, boosting, stacking |
+| Unsupervised learning | Clustering, mixture models, anomaly detection |
+| Deep learning | Neural networks, architectures, optimisation |
+| Model evaluation | Generalisation, validation, metrics, calibration, leakage |
+| Advanced paradigms | Semi/self-supervised, transfer, causal ML, reinforcement learning |
+
+## Initial pilot
+
+The first set is deliberately small. It tests the editorial model across mathematical foundations, statistical learning, evaluation and practical algorithms.
+
+| Topic | Domain | Rationale |
+|---|---|---|
+| [Vectors and matrices](topics/foundations/linear-algebra/vectors-matrices.qmd) | Foundations | Shared language for most ML methods |
+| [Eigenvalues and eigenvectors](topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) | Foundations | Spectral interpretation and PCA |
+| [Singular value decomposition](topics/foundations/linear-algebra/svd.qmd) | Foundations | Bridge between linear algebra, approximation and PCA |
+| [Principal component analysis](topics/representation/pca.qmd) | Representation | Strong geometric and statistical visualisation candidate |
+| [Bias–variance trade-off](topics/model-evaluation/bias-variance.qmd) | Evaluation | Core reasoning about generalisation |
+| [L1 and L2 regularisation](topics/supervised-learning/regularisation-l1-l2.qmd) | Supervised | Connects geometry, optimisation and model complexity |
+| [Cross-validation](topics/model-evaluation/cross-validation.qmd) | Evaluation | Essential evaluation protocol and leakage risks |
+| [K-means](topics/unsupervised-learning/k-means.qmd) | Unsupervised | Clear iterative mechanism and geometric assumptions |
+| [Decision trees](topics/supervised-learning/decision-trees.qmd) | Supervised | Interpretable model with explicit splitting criteria |
+| [Random forests](topics/ensemble-learning/random-forests.qmd) | Ensemble | Introduces bagging and variance reduction |
+
+The links above are planned topic locations; they become substantive learning pages only after research and review.
