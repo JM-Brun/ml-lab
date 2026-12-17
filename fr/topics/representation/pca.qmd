@@ -85,7 +85,7 @@ Le ratio cumulé des $k$ premières composantes est $\sum_{i=1}^k\operatorname{E
 - La mise à l'échelle modifie la structure de covariance et les composantes.
 - Les composantes peuvent être instables lorsque des valeurs propres sont proches.
 - Le signe des vecteurs propres est arbitraire : $w$ et $-w$ décrivent le même axe.
-- Scores, directions et loadings sont liés mais non interchangeables. Les colonnes $w_i$ de $W$ sont les coefficients des directions ; les scores sont les coordonnées des observations $X_cW$. Dans une convention courante, les loadings de covariance valent $\sqrt{\lambda_i}w_i$ et les loadings de corrélation divisent chaque coefficient par l'écart-type de la variable correspondante (s'il est non nul). Les logiciels peuvent employer d'autres conventions de normalisation.
+- Scores, directions et loadings sont liés mais non interchangeables. Les colonnes $w_i$ de $W$ sont les coefficients des directions ; les scores sont les coordonnées des observations $X_cW$. Une convention courante de loadings utilise le vecteur propre mis à l'échelle $\sqrt{\lambda_i}w_i$. Pour une variable $j$ d'écart-type $s_j>0$, sa corrélation avec le score de la composante $i$ vaut $\sqrt{\lambda_i}w_{ji}/s_j$ ; sa covariance avec ce score vaut $\lambda_iw_{ji}$. Les logiciels peuvent employer d'autres conventions de loadings.
 
 ## 7. Démarche fiable
 
