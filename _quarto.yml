@@ -81,20 +81,6 @@ website:
           contents:
             - topics/foundations/linear-algebra/applied-exercises.qmd
             - topics/foundations/linear-algebra/linear-algebra-comparisons.qmd
-        - section: "Supervised learning"
-          contents:
-            - topics/supervised-learning/decision-trees.qmd
-            - topics/supervised-learning/regularisation-l1-l2.qmd
-        - section: "Unsupervised learning"
-          contents:
-            - topics/unsupervised-learning/k-means.qmd
-        - section: "Ensemble learning"
-          contents:
-            - topics/ensemble-learning/random-forests.qmd
-        - section: "Model evaluation"
-          contents:
-            - topics/model-evaluation/bias-variance.qmd
-            - topics/model-evaluation/cross-validation.qmd
 
 format:
   html:
