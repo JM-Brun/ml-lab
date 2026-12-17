@@ -108,8 +108,9 @@ $$
 
 ## Interpretation checklist
 
-- **Loadings / directions:** how each feature contributes to an axis (mind the chosen convention).
-- **Scores:** where observations lie in the component coordinate system.
+- **Direction coefficients:** entries of the eigenvectors $w_i$ (columns of $W$).
+- **Scores:** observation coordinates $Z=X_cW_k$ in component space.
+- **Loadings:** a scaled representation of feature–component relationships, not a unique term. One common convention uses covariance loadings $\sqrt{\lambda_i}w_i$; correlation loadings further divide by each feature's standard deviation (when nonzero). Check the convention used by the software.
 - **Explained variance:** dispersion captured by each component.
 - **Stability:** near-equal eigenvalues can make individual axes unstable; the subspace may be more stable.
 - **Downstream utility:** assess separately against the task and target.
