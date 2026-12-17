@@ -25,13 +25,13 @@ La covariance est une matrice réelle symétrique ; elle possède donc une base 
 <details>
 <summary><strong>3 · Quelle différence entre scores et loadings ?</strong></summary>
 
-Les scores sont les coordonnées des observations dans l'espace des composantes ($Z=X_cW_k$). Les loadings décrivent la contribution des variables aux directions ; leur convention exacte de normalisation varie selon les définitions et logiciels.
+Les scores sont les coordonnées des observations dans l'espace des composantes ($Z=X_cW_k$) ; les colonnes $w_i$ de $W$ sont les coefficients des directions. Les loadings sont des quantités variables–composantes mises à l'échelle, et non un synonyme univoque de $w_i$ : une convention courante de loadings utilise le vecteur propre mis à l'échelle $\sqrt{\lambda_i}w_i$. Pour une variable $j$ d'écart-type $s_j>0$, sa corrélation avec le score de la composante $i$ vaut $\sqrt{\lambda_i}w_{ji}/s_j$ (sa covariance avec ce score vaut $\lambda_iw_{ji}$). Il faut vérifier la convention du logiciel.
 </details>
 
 <details>
 <summary><strong>4 · Quel lien entre valeurs propres de l'ACP et valeurs singulières ?</strong></summary>
 
-Si $X_c=U\Sigma V^T$ et $S=X_c^TX_c/(n-1)$, alors $\lambda_i=\sigma_i^2/(n-1)$. Les colonnes de $V$ sont les directions principales.
+Supposons $n\ge2$ et posons $r=\operatorname{rang}(X_c)$. Pour les $r$ valeurs propres positives de $S=X_c^TX_c/(n-1)$, $\lambda_i=\sigma_i^2/(n-1)$ ; les $p-r$ autres valeurs propres de la covariance $p\times p$ sont nulles. Si $p>n$, une SVD mince omet $p-n$ directions supplémentaires du noyau dans l'espace des variables.
 </details>
 
 <details>
@@ -43,7 +43,7 @@ Non. L'ACP est non supervisée et optimise la variance / l'erreur quadratique de
 <details>
 <summary><strong>6 · Pourquoi la standardisation n'est-elle pas automatique ?</strong></summary>
 
-Elle modifie la géométrie en changeant le poids des variables. Elle est pertinente si les différences d'échelle sont parasites, mais peut être trompeuse si unités et amplitudes portent une information relative utile.
+Elle modifie la géométrie en changeant le poids des variables. Elle est pertinente si les différences d'échelle sont parasites, mais peut être trompeuse si unités et amplitudes portent une information relative utile. Une variable constante a un écart-type nul : elle doit être traitée avant une standardisation par division par l'écart-type.
 </details>
 
 <details>
@@ -80,7 +80,7 @@ L'ACP décrit la variation autour de la moyenne. Sans centrage, la première dir
 <details>
 <summary><strong>12 · Que mesure un ratio de variance expliquée ?</strong></summary>
 
-Pour la composante $i$, il vaut $\lambda_i/\sum_j\lambda_j$ : la fraction de la variance totale représentée par cette composante.
+Pour la composante $i$, il vaut $\lambda_i/\sum_j\lambda_j$ lorsque la variance totale est positive : la fraction de variance totale représentée par cette composante. Si toutes les variables centrées sont constantes, le dénominateur est nul et le ratio est indéfini.
 </details>
 
 <details>
