@@ -59,7 +59,7 @@ flowchart TB
 
 La SVD évite de former explicitement $X_c^TX_c$ et est souvent préférable numériquement. Pour des données très volumineuses ou creuses, des méthodes tronquées ou itératives peuvent être plus adaptées.
 
-Ici, $r=\operatorname{rang}(X_c)$ est le nombre de valeurs propres strictement positives de la covariance (en arithmétique exacte). La convention de covariance empirique suppose $n\ge2$. Si toutes les variables centrées ont une variance nulle, la variance totale est nulle et les ratios de variance expliquée ne sont pas définis.
+Supposons $n\ge2$ et posons $r=\operatorname{rang}(X_c)\le\min(n-1,p)$. Les $r$ valeurs propres positives de la covariance vérifient $\lambda_i=\sigma_i^2/(n-1)$ ; les $p-r$ autres valeurs propres de la matrice de covariance $p\times p$ sont nulles. Si $p>n$, la SVD mince omet $p-n$ directions supplémentaires du noyau dans l'espace des variables. Si toutes les variables centrées ont une variance nulle, la variance totale est nulle et les ratios de variance expliquée ne sont pas définis.
 
 ## Exemple calculé : covariance, valeurs propres et variance conservée
 
