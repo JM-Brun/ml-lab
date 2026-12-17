@@ -37,4 +37,4 @@ The first set is deliberately small. It tests the editorial model across mathema
 
 The four linear-algebra and PCA pages now contain substantive pedagogical drafts and compact revision tables. They remain explicitly marked as drafts pending mathematical and documentary review; the remaining pilot links are planned locations.
 
-[Français]( ../fr/catalog.qmd )
+[Français](fr/catalog.qmd)
