@@ -92,3 +92,142 @@ details[open] > summary ~ *:last-child {
     transition: none;
   }
 }
+
+
+/* Reading rhythm and visual hierarchy */
+#quarto-content .content {
+  max-width: 58rem;
+  line-height: 1.68;
+}
+
+#quarto-content p,
+#quarto-content li {
+  max-width: 78ch;
+}
+
+#quarto-content h1 {
+  line-height: 1.16;
+  letter-spacing: -0.02em;
+}
+
+#quarto-content h2 {
+  margin-top: 2.8rem;
+  line-height: 1.25;
+}
+
+#quarto-content h3 {
+  margin-top: 1.8rem;
+  line-height: 1.3;
+}
+
+#quarto-content a:not(.nav-link):not(.anchorjs-link) {
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.18em;
+}
+
+#quarto-content a:not(.nav-link):not(.anchorjs-link):hover {
+  text-decoration-thickness: 0.13em;
+}
+
+:where(a, button, input, summary, [tabindex]):focus-visible {
+  outline: 3px solid #176b87;
+  outline-offset: 3px;
+}
+
+#quarto-content :not(pre) > code {
+  padding: 0.12em 0.32em;
+  border: 1px solid #dce5e9;
+  border-radius: 0.3rem;
+  background: #f3f6f7;
+  color: #263d4a;
+  overflow-wrap: anywhere;
+}
+
+#quarto-content pre {
+  padding: 1rem 1.1rem;
+  border: 1px solid #d8e4e9;
+  border-radius: 0.65rem;
+  line-height: 1.5;
+}
+
+#quarto-content blockquote {
+  padding: 0.25rem 1rem;
+  border-left: 3px solid #8aa9b8;
+  color: #43535d;
+}
+
+#quarto-content figure {
+  margin: 1.5rem auto 2rem;
+  text-align: center;
+}
+
+#quarto-content figure > img,
+#quarto-content p > img {
+  max-width: 100%;
+  height: auto;
+}
+
+#quarto-content figcaption,
+#quarto-content .figure-caption {
+  margin-top: 0.65rem;
+  color: #53636d;
+  font-size: 0.9em;
+  line-height: 1.45;
+}
+
+#quarto-content .math.display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.35rem 0;
+}
+
+#quarto-content th {
+  font-weight: 700;
+  vertical-align: bottom;
+}
+
+#quarto-content tbody tr:nth-child(even) {
+  background: #f7f9fa;
+}
+
+#quarto-content td,
+#quarto-content th {
+  vertical-align: top;
+}
+
+@media (max-width: 767.98px) {
+  #quarto-content .content {
+    line-height: 1.62;
+  }
+
+  #quarto-content h2 {
+    margin-top: 2.2rem;
+  }
+
+  #quarto-content th,
+  #quarto-content td {
+    padding: 0.5rem 0.6rem;
+  }
+
+  div.cell-output-display,
+  .mermaid {
+    padding: 0.65rem;
+    border-radius: 0.55rem;
+  }
+}
+
+@media print {
+  details,
+  .callout,
+  div.cell-output-display,
+  .mermaid {
+    break-inside: avoid;
+    box-shadow: none;
+  }
+
+  #quarto-content a {
+    color: inherit;
+    text-decoration: underline;
+  }
+}
