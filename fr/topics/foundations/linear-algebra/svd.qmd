@@ -5,7 +5,7 @@ lang: fr
 ---
 
 ::: {.callout-warning}
-**Statut : brouillon pédagogique.** Les sources sont proposées dans [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788). La revue d'analyse numérique reste ouverte.
+**Statut : brouillon pédagogique.** Les sources pédagogiques ont été sélectionnées et documentées dans [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788). La revue d'analyse numérique reste ouverte.
 :::
 
 ## Supports de révision
