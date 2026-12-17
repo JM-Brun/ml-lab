@@ -61,7 +61,7 @@ Pour une valeur propre, $1\leq \dim E_\lambda\leq$ sa multiplicité algébrique.
 
 <details><summary><strong>11 · Une matrice réelle peut-elle avoir des valeurs propres complexes ?</strong></summary>
 
-Oui. Les valeurs propres non réelles d'une matrice réelle apparaissent par paires conjuguées ; l'existence de vecteurs propres réels n'est pas garantie.
+Oui. Les valeurs propres non réelles d'une matrice réelle apparaissent par paires conjuguées. Un vecteur propre associé à une valeur propre non réelle ne peut pas être un vecteur réel non nul.
 </details>
 
 <details><summary><strong>12 · Quel effet produit une valeur propre réelle négative ?</strong></summary>
