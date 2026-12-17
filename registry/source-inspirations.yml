@@ -45,7 +45,7 @@ topics:
         caveat: "Main exposition uses 2D examples; complement with rectangular maps and abstract spaces."
     format_gaps:
       flashcards: "No external deck selected; original ML Lab flashcards exist and await independent mathematical and pedagogical validation."
-      cheat_sheet: "No single external reference covers the full foundations scope; create a compact in-repository revision card."
+      cheat_sheet: "No single external reference covers the full foundations scope; the existing in-repository visual cheat sheet fills this format and awaits independent mathematical and pedagogical validation."
   eigenvalues-eigenvectors:
     status: ingested
     wiki_concept_id: null
