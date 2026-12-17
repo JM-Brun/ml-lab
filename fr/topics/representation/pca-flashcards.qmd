@@ -25,7 +25,7 @@ La covariance est une matrice réelle symétrique ; elle possède donc une base 
 <details>
 <summary><strong>3 · Quelle différence entre scores et loadings ?</strong></summary>
 
-Les scores sont les coordonnées des observations dans l'espace des composantes ($Z=X_cW_k$). Les loadings décrivent la contribution des variables aux directions ; leur convention exacte de normalisation varie selon les définitions et logiciels.
+Les scores sont les coordonnées des observations dans l'espace des composantes ($Z=X_cW_k$) ; les colonnes $w_i$ de $W$ sont les coefficients des directions. Les loadings sont des quantités variables–composantes mises à l'échelle, et non un synonyme univoque de $w_i$ : une convention courante utilise les loadings de covariance $\sqrt{\lambda_i}w_i$, tandis que les loadings de corrélation divisent chaque coefficient par l'écart-type de la variable (s'il est non nul). Il faut vérifier la convention du logiciel.
 </details>
 
 <details>
