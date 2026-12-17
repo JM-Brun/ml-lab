@@ -107,6 +107,3 @@ Le résultat dépend du centrage et de l'échelle des variables. Une variance é
 - [Andréa Gourion — Interactive Linear Algebra](https://andreagourion.com/animations) : animations (usage non commercial indiqué par l'auteur).
 
 [English version](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
-
-
-[English version](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
