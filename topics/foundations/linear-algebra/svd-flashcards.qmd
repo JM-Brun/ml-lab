@@ -44,7 +44,7 @@ For full-column-rank $A$, forming $A^TA$ squares the 2-norm condition number: $\
 
 <details><summary><strong>8 · What is the PCA connection?</strong></summary>
 
-For centred observations-by-features data, right singular vectors are principal directions; covariance eigenvalues equal $\sigma_i^2/(n-1)$.
+For centred $X\in\mathbb R^{n\times p}$ with $n>1$, right singular vectors are principal directions and nonzero sample-covariance eigenvalues equal $\sigma_i^2/(n-1)$. If $p>n$, the covariance has an additional $p-n$ zero eigenvalues.
 </details>
 
 
