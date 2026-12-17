@@ -73,7 +73,7 @@ The cumulative ratio for the first $k$ components is $\sum_{i=1}^k\operatorname{
 - Scaling changes the covariance structure and components.
 - Components can be unstable when eigenvalues are close.
 - Eigenvector signs are arbitrary: $w$ and $-w$ describe the same axis.
-- Scores, loadings and component directions are related but not interchangeable terms.
+- Scores, directions and loadings are related but not interchangeable. The columns $w_i$ of $W$ are direction coefficients; scores are observation coordinates $X_cW$. In one common convention, covariance loadings are $\sqrt{\lambda_i}w_i$ and correlation loadings divide each entry by the corresponding feature standard deviation (when nonzero). Software may use other scaling conventions.
 
 ## 7. A reliable workflow
 
