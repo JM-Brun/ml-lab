@@ -17,7 +17,7 @@ subtitle: "Orthogonal directions that preserve as much variance as possible"
 PCA constructs a lower-dimensional orthogonal representation that preserves as much total variance as possible under a linear projection.
 
 Let $X\in\mathbb R^{n\times p}$ contain $n$ observations and $p$ features (observations in rows). For the sample-covariance convention, assume $n\ge2$. Centre each feature:
-$
+$$
 X_c=X-\mathbf 1\mu^T.
 $$
 PCA is sensitive to feature scale. Standardising to unit variance is a modelling choice, not an automatic requirement.
@@ -49,18 +49,18 @@ PCA is equivalently the orthogonal projection minimising total squared reconstru
 ## 4. SVD formulation
 
 Assume $n\ge2$ and let $r=\operatorname{rank}(X_c)\le\min(n-1,p)$. If $X_c=U\Sigma V^T$, the first $r$ right singular vectors span the directions with positive covariance eigenvalues:
-$
+$$
 \lambda_i=\frac{\sigma_i^2}{n-1},\quad i=1,\ldots,r.
-$
+$$
 The remaining $p-r$ eigenvalues of the $p\times p$ covariance matrix are zero. In particular, when $p>n$, a thin SVD does not display all $p$ feature-space directions: it omits $p-n$ additional null-space directions.
 Computing SVD directly avoids explicitly forming the covariance matrix and is often preferable numerically for dense data. The algorithm choice depends on size, sparsity and accuracy needs.
 
 ## 5. Explained variance
 
 When total variance $\sum_{j=1}^{p}\lambda_j=\operatorname{tr}(S)$ is positive, the explained-variance ratio is
-$
+$$
 \operatorname{EVR}_i=\frac{\lambda_i}{\sum_{j=1}^{p}\lambda_j}.
-$
+$$
 If every centred feature is constant, total variance is zero and these ratios are undefined.
 The cumulative ratio for the first $k$ components is $\sum_{i=1}^k\operatorname{EVR}_i$. A threshold is a convention, not a universal law.
 
