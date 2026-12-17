@@ -30,7 +30,7 @@ $A^TA v_i=\sigma_i^2v_i$ et $AA^Tu_i=\sigma_i^2u_i$.
 
 <details><summary><strong>5 · SVD économique ou compacte en rang ?</strong></summary>
 
-La forme économique conserve $q=\min(m,n)$ triplets singuliers ; la forme compacte en rang ne garde que les $r$ triplets non nuls si le rang exact vaut r. La SVD tronquée conserve un nombre choisi k de termes dominants.
+Avec $q=\min(m,n)$ et $r=\operatorname{rang}(A)$ : les facteurs économiques ont pour dimensions $U:m\times q$, $\Sigma:q\times q$, $V:n\times q$ et conservent les valeurs singulières nulles ; les facteurs compacts en rang ont pour dimensions $U:m\times r$, $\Sigma:r\times r$, $V:n\times r$. La SVD tronquée ne conserve qu'un nombre choisi $k$ de directions dominantes.
 </details>
 
 <details><summary><strong>6 · Que garantit Eckart–Young–Mirsky ?</strong></summary>
