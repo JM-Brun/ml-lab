@@ -34,4 +34,4 @@ ML Lab covers machine learning broadly: mathematical and statistical foundations
 
 Source research, comparison and detailed provenance remain in the private Wiki Knowledge repository. ML Lab publishes the pedagogical syntheses for readers.
 
-[Français]( ../index.qmd )
+[Français](../index.qmd)
