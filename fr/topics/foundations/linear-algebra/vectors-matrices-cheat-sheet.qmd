@@ -96,13 +96,13 @@ On peut aussi écrire $Ax=2a_1-a_2$ : une combinaison linéaire des colonnes. Ce
 ### Lire les quatre sous-espaces fondamentaux dans cet exemple
 
 Les deux colonnes indépendantes engendrent le plan des sorties atteignables :
-$
+$$
 \operatorname{Im}(A)=\{y\in\mathbb R^3:y_1-y_2-y_3=0\}.
-$
+$$
 Comme $A$ est de rang colonne maximal, $\ker(A)=\{0\}$ et l'espace ligne est tout $\mathbb R^2$. L'orthogonal du plan des sorties est de dimension un :
-$
+$$
 \ker(A^T)=\operatorname{Vect}\{(1,-1,-1)^T\}.
-$
+$$
 En effet, $A^T(1,-1,-1)^T=0$. Ce vecteur est une normale au plan atteignable : toute sortie $y=Ax$ vérifie $y_1-y_2-y_3=0$. L'exemple montre ainsi pourquoi le noyau appartient à l'espace d'entrée, tandis que le noyau à gauche appartient à l'espace de sortie.
 
 
