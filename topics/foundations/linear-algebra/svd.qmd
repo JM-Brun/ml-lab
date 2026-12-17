@@ -1,6 +1,7 @@
 ---
 title: "Singular value decomposition"
 subtitle: "A universal orthogonal factorisation of a matrix"
+lang: en
 ---
 
 ::: {.callout-warning}
