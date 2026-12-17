@@ -1,6 +1,7 @@
 ---
 title: "Vectors & matrices — visual cheat sheet"
 subtitle: "Spaces, maps, dimensions and the geometry behind matrix algebra"
+lang: en
 ---
 
 ::: {.callout-warning}

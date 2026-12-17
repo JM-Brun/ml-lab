@@ -111,3 +111,5 @@ On peut aussi écrire $Ax=2a_1-a_2$ : une combinaison linéaire des colonnes. Ce
 
 
 [Exercices appliqués](applied-exercises.qmd)
+
+[English version](../../../../topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd)

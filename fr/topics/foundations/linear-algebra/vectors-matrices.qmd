@@ -1,11 +1,11 @@
 ---
 title: "Vecteurs et matrices"
-subtitle: "Représenter des espaces et des transformations linéaires"
+subtitle: "Le langage des modèles linéaires, de la géométrie et des transformations de données"
 lang: fr
 ---
 
 ::: {.callout-warning}
-**Statut : brouillon pédagogique.** La sélection de sources est proposée dans [Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789). La revue mathématique reste à effectuer.
+**Statut : brouillon pédagogique.** Cette fiche constitue une ressource de travail substantielle, pas encore un contenu validé. La revue mathématique et la vérification des références restent à effectuer. Les sources pédagogiques ont été sélectionnées et documentées dans [Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789).
 :::
 
 ## Supports de révision
@@ -13,88 +13,163 @@ lang: fr
 - [Fiche visuelle](vectors-matrices-cheat-sheet.qmd)
 - [Flashcards — rappel actif](vectors-matrices-flashcards.qmd)
 
-## 1. L'idée centrale
+## 1. La distinction fondamentale
 
-Un vecteur représente un élément d'un espace vectoriel. Une matrice représente une application linéaire entre espaces de coordonnées. Pour $A\in\mathbb R^{m\times n}$, l'application $x\mapsto Ax$ transforme un vecteur de $\mathbb R^n$ en un vecteur de $\mathbb R^m$.
+Un **vecteur** est un élément d'un espace vectoriel. Une **matrice** représente une application linéaire une fois des bases choisies dans l'espace de départ et celui d'arrivée. Un vecteur n'est donc pas intrinsèquement une colonne de nombres : ses coordonnées dépendent de la base utilisée pour le représenter.
 
-::: {.callout-tip}
-**À retenir.** Les colonnes de $A$ sont les images des vecteurs de la base canonique du domaine. Multiplier par une matrice revient à appliquer une transformation, pas seulement à effectuer une recette de calcul.
-:::
+En machine learning, les vecteurs peuvent représenter des observations, des variables, des paramètres ou des gradients. Les matrices représentent notamment des jeux de données, des modèles linéaires, des projections, des opérateurs de covariance et des transformations entre représentations.
 
 ::: {.callout-tip .key-takeaway}
-**Idée centrale :** une matrice représente une transformation linéaire ; ses colonnes indiquent l'image des vecteurs de la base d'entrée.
+**Idée centrale :** une matrice est la représentation en coordonnées d'une transformation linéaire. Ses colonnes décrivent les images des vecteurs de la base d'entrée.
 :::
+
 ```{mermaid}
 flowchart LR
- x["Vecteur x ∈ ℝⁿ"] --> A["Application linéaire A"]
- A --> y["Image Ax ∈ ℝᵐ"]
- A --> c["Colonnes = images des vecteurs de base"]
+  x["Vecteur d'entrée x ∈ ℝⁿ"] --> A["Application linéaire A"]
+  A --> y["Image Ax ∈ ℝᵐ"]
+  A --> c["Colonnes = images des vecteurs de base"]
 ```
 
-## 2. Espaces, bases et coordonnées
+## 2. Combinaisons linéaires, sous-espaces et bases
 
-Un espace vectoriel est un ensemble muni d'une addition et d'une multiplication scalaire satisfaisant les axiomes usuels. Une famille engendre l'espace si toute combinaison linéaire de ses éléments peut représenter un vecteur de cet espace. Une base est une famille à la fois libre et génératrice.
+Une combinaison linéaire de vecteurs s'écrit
+$$
+x=\alpha_1v_1+\cdots+\alpha_kv_k.
+$$
 
-La dimension est le nombre de vecteurs d'une base. Les coordonnées dépendent du choix de base ; le vecteur géométrique, lui, ne dépend pas de cette représentation.
+L'**espace engendré** par une famille de vecteurs est l'ensemble de toutes leurs combinaisons linéaires. Une famille est **linéairement indépendante** si seule la combinaison dont tous les coefficients sont nuls donne le vecteur nul. Une **base** est une famille à la fois libre et génératrice ; le nombre de ses vecteurs est la dimension de l'espace.
 
-## 3. Ce que décrit une matrice
+Géométriquement, l'espace engendré décrit toutes les directions accessibles à partir des vecteurs considérés. Une base fournit un système minimal de coordonnées pour décrire cet espace.
+
+## 3. Une matrice représente une transformation linéaire
+
+Une application $T:V\to W$ est linéaire si, pour tous vecteurs $x,y$ et scalaires $\alpha,\beta$,
+$$
+T(\alpha x+\beta y)=\alpha T(x)+\beta T(y).
+$$
+
+Choisissons une base $B$ de $V$ et une base $C$ de $W$. La matrice $A\in\mathbb R^{m\times n}$ représentant $T$ vérifie
+$$
+[T(x)]_C=A[x]_B,
+$$
+où $[x]_B$ désigne le vecteur des coordonnées de $x$ dans la base $B$, et $[T(x)]_C$ celui de son image dans la base $C$.
+
+La $j$-ième colonne de $A$ contient les coordonnées de l'image du $j$-ième vecteur de la base d'entrée. Ainsi, une matrice de taille $m\times n$ représente une application de $\mathbb R^n$ vers $\mathbb R^m$ dans les bases considérées ; elle n'a pas besoin d'être carrée.
+
+## 4. Les quatre sous-espaces fondamentaux
 
 Pour $A\in\mathbb R^{m\times n}$ :
 
-- l'espace colonne $\operatorname{Col}(A)$ est l'image de l'application ;
-- le noyau $\operatorname{Ker}(A)$ contient les vecteurs envoyés sur zéro ;
-- l'espace ligne est engendré par les lignes ;
-- le noyau à gauche est $\operatorname{Ker}(A^T)$.
+| Sous-espace | Définition | Espace ambiant | Interprétation |
+|---|---|---:|---|
+| Espace colonne $\mathcal C(A)$ | $\{Ax:x\in\mathbb R^n\}$ | $\mathbb R^m$ | Sorties que l'application peut produire |
+| Noyau $\mathcal N(A)$ | $\{x:Ax=0\}$ | $\mathbb R^n$ | Entrées envoyées sur zéro |
+| Espace ligne $\mathcal C(A^T)$ | Espace engendré par les lignes de $A$ | $\mathbb R^n$ | Directions d'entrée auxquelles l'application est sensible |
+| Noyau à gauche $\mathcal N(A^T)$ | $\{y:A^Ty=0\}$ | $\mathbb R^m$ | Directions orthogonales à toutes les colonnes |
 
-Le rang est la dimension de l'image. Le théorème du rang donne
+Le **rang** est
 $$
-\operatorname{rank}(A)+\operatorname{nullity}(A)=n.
+r=\dim\mathcal C(A)=\dim\mathcal C(A^T).
 $$
 
-## 4. Produit matriciel et composition
+Le théorème du rang (ou théorème rang-noyau) affirme
+$$
+\operatorname{rang}(A)+\dim\mathcal N(A)=n.
+$$
 
-Si $A$ représente une application $T$ et $B$ une application $S$, alors $AB$ représente la composition $T\circ S$ lorsque les dimensions sont compatibles. L'ordre compte : en général $AB\ne BA$.
+L'espace ligne et le noyau sont orthogonaux complémentaires dans $\mathbb R^n$. L'espace colonne et le noyau à gauche sont orthogonaux complémentaires dans $\mathbb R^m$. Ces relations structurent les quatre sous-espaces fondamentaux.
 
-Le produit $Ax$ est une combinaison linéaire des colonnes de $A$, pondérées par les coordonnées de $x$.
+## 5. Le produit matriciel représente une composition
 
-## 5. Géométrie et orthogonalité
+Supposons que $A$ représente une application de $U$ vers $V$ et que $B$ représente une application de $V$ vers $W$. La composition — appliquer d'abord $A$, puis $B$ — est représentée par le produit $BA$ :
+$$
+x\mapsto Ax\mapsto B(Ax).
+$$
 
-Une matrice orthogonale $Q$ vérifie $Q^TQ=I$. Elle préserve les produits scalaires, les longueurs et les angles. Une projection orthogonale sur un sous-espace est une transformation particulière qui élimine la composante orthogonale à ce sous-espace.
+L'ordre de lecture est donc de droite à gauche. Si $A$ est de taille $m\times n$ et $B$ de taille $p\times m$, alors $BA$ est de taille $p\times n$. En général, $AB\ne BA$ ; l'un des deux produits peut même ne pas être défini.
 
-## 6. Exemple interprétable
+Le produit $Ax$ peut aussi se lire comme une combinaison linéaire des colonnes de $A$, pondérées par les coordonnées de $x$.
+
+## 6. Produit scalaire et orthogonalité
+
+Pour des vecteurs réels, le produit scalaire euclidien est
+$$
+\langle x,y\rangle=x^Ty,
+$$
+et la norme associée est
+$$
+\|x\|_2=\sqrt{x^Tx}.
+$$
+
+Une matrice carrée réelle $Q$ est **orthogonale** si $Q^TQ=I$. Elle préserve les produits scalaires, les longueurs et les angles. Pour des vecteurs complexes, le produit scalaire fait intervenir la transposée conjuguée (et non la simple transposée).
+
+L'orthogonalité est centrale en algèbre linéaire numérique : elle permet de changer de base sans déformer la géométrie euclidienne et intervient notamment dans la SVD et l'ACP.
+
+## 7. Exemple calculé
 
 Considérons
 $$
-A=\begin{bmatrix}1&2&0\\0&1&1\end{bmatrix}.
+A=\begin{bmatrix}1&2\\0&1\\1&1\end{bmatrix},
+\qquad
+x=\begin{bmatrix}2\\-1\end{bmatrix}.
 $$
-Cette matrice définit une application de $\mathbb R^3$ vers $\mathbb R^2$. Son rang vaut 2 : l'image est tout $\mathbb R^2$. Le noyau est de dimension 1, conformément au théorème du rang.
 
-## 7. Erreurs fréquentes
+La matrice $A$ est de taille $3\times2$ : elle transforme donc un vecteur de $\mathbb R^2$ en un vecteur de $\mathbb R^3$. En notant $a_1$ et $a_2$ ses colonnes,
+$$
+Ax=2a_1-a_2
+=2\begin{bmatrix}1\\0\\1\end{bmatrix}
+-\begin{bmatrix}2\\1\\1\end{bmatrix}
+=\begin{bmatrix}0\\-1\\1\end{bmatrix}.
+$$
 
-- Confondre un vecteur et ses coordonnées dans une base.
+Les deux colonnes sont linéairement indépendantes. Le rang vaut donc $2$. Le théorème du rang donne
+$$
+\dim\mathcal N(A)=2-2=0.
+$$
+
+Le noyau est réduit au vecteur nul : l'application est injective. En revanche, son image est un plan de $\mathbb R^3$, et non tout $\mathbb R^3$. Une application peut donc être injective sans être surjective lorsque les dimensions du départ et de l'arrivée diffèrent.
+
+## 8. Pourquoi ces notions sont importantes en machine learning
+
+- Un jeu de données est souvent représenté par une matrice $X\in\mathbb R^{n\times p}$ : les $n$ observations sont en lignes et les $p$ variables en colonnes. Cette convention doit être annoncée, car d'autres domaines utilisent la convention transposée.
+- Un prédicteur $f(x)=w^Tx+b$ est affine ; il est linéaire uniquement si $b=0$.
+- En moindres carrés, la prédiction ajustée correspond à la projection de la cible sur l'espace colonne de la matrice de conception (dans le cadre euclidien usuel).
+- Un rang déficient peut révéler des variables redondantes ou une non-identifiabilité des paramètres.
+- La SVD et l'ACP exploitent les directions orthogonales et les sous-espaces de dimension réduite.
+
+## 9. Erreurs fréquentes
+
+- Confondre un vecteur et ses coordonnées dans une base donnée.
 - Supposer qu'une matrice est nécessairement carrée.
-- Inverser l'ordre d'une composition.
-- Confondre noyau et noyau à gauche.
-- Qualifier de linéaire une application affine avec biais non nul.
+- Lire une composition matricielle de gauche à droite.
+- Confondre le noyau et le noyau à gauche.
+- Qualifier de linéaire une application affine dont le biais est non nul.
+- Déduire l'indépendance de colonnes de leur seule apparence.
+- Confondre injectivité et surjectivité, notamment lorsque les dimensions diffèrent.
 
 ## Fiche de révision
 
 | Question | Réponse courte |
 |---|---|
-| Action d'une matrice $m\times n$ ? | $\mathbb R^n\to\mathbb R^m$ |
-| Que codent ses colonnes ? | Les images des vecteurs de base |
-| Rang ? | Dimension de l'espace colonne |
-| Théorème du rang ? | $\operatorname{rang}(A)+\operatorname{nullité}(A)=n$ |
-| Produit matriciel ? | Composition d'applications linéaires |
-| Matrice orthogonale ? | $Q^TQ=I$, géométrie euclidienne préservée |
+| Que représente une matrice $m\times n$ ? | Une application de $\mathbb R^n$ vers $\mathbb R^m$ dans des bases choisies |
+| Que codent ses colonnes ? | Les images des vecteurs de la base d'entrée |
+| Qu'est-ce que le rang ? | La dimension de l'espace colonne (ou de l'espace ligne) |
+| Que dit le théorème du rang ? | $\operatorname{rang}(A)+\dim\ker(A)=n$ |
+| Que représente un produit matriciel ? | Une composition d'applications linéaires |
+| Qu'est-ce qu'une matrice orthogonale ? | Une matrice carrée réelle $Q$ telle que $Q^TQ=I$ |
+
+## Références mathématiques
+
+- Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5e édition : espaces vectoriels, transformations linéaires, orthogonalité et quatre sous-espaces fondamentaux.
+- MIT OpenCourseWare, *[18.06 Linear Algebra](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/)* : cours universitaire, notes, problèmes et corrigés.
 
 ## Inspirations pédagogiques
 
-- [3Blue1Brown — Essence of Linear Algebra](https://www.3blue1brown.com/topics/linear-algebra) : intuition géométrique.
-- [MIT OpenCourseWare — 18.06](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/) : cours, notes et exercices.
-- [3Blue1Brown — Linear Transformations](https://www.3blue1brown.com/lessons/linear-transformations/) : matrices comme images des vecteurs de base.
+Ces ressources sont sélectionnées pour leur apport didactique ; elles ne remplacent pas les références mathématiques ci-dessus.
 
-[English version](../../../../topics/foundations/linear-algebra/vectors-matrices.qmd)
+- [3Blue1Brown — Essence of Linear Algebra](https://www.3blue1brown.com/topics/linear-algebra) : construire l'intuition géométrique autour des vecteurs, bases, transformations et sous-espaces.
+- [3Blue1Brown — Linear Transformations and Matrices](https://www.3blue1brown.com/lessons/linear-transformations/) : comprendre les colonnes d'une matrice comme images des vecteurs de base.
 
+Les identifiants de provenance détaillée sont conservés dans Wiki Knowledge (PR #789) : `src-3blue1brown-linear-algebra-foundations`, `src-mit-ocw-1806-linear-algebra`, `src-3blue1brown-linear-transformations`.
 
-[English version](../../../../topics/foundations/linear-algebra/vectors-matrices.qmd)
+[Version anglaise](../../../../topics/foundations/linear-algebra/vectors-matrices.qmd)

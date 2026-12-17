@@ -1,10 +1,11 @@
 ---
 title: "Vectors and matrices"
 subtitle: "The language of linear models, geometry and data transformations"
+lang: en
 ---
 
 ::: {.callout-warning}
-**Status: pedagogical draft.** This is a substantive learning sheet, not yet a validated release. Mathematical review remains open. Its source shortlist is under review in [Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789).
+**Status: pedagogical draft.** This is a substantive learning sheet, not yet a validated release. Mathematical review remains open. Its pedagogical source shortlist was curated in [Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789).
 :::
 
 ## Revision artefacts
@@ -123,13 +124,19 @@ The columns are the images of the standard basis vectors. They are independent, 
 | Matrix product? | Composition of linear maps |
 | Orthogonal matrix? | $Q^TQ=I$; preserves Euclidean geometry |
 
+
+## Mathematical references
+
+- Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5th ed.: vector spaces, linear transformations, orthogonality and the four fundamental subspaces.
+- MIT OpenCourseWare, *[18.06 Linear Algebra](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/)*: university-level lectures, notes, problem sets and solutions.
+
 ## Pedagogical inspirations
 
-- [3Blue1Brown — Essence of Linear Algebra](https://www.3blue1brown.com/topics/linear-algebra): vectors, span, basis, transformations and subspaces.
-- [MIT OpenCourseWare — 18.06 Linear Algebra](https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/): lectures, notes, exercises and solutions.
+These resources are selected for their teaching value; they do not replace the mathematical references above.
+
+- [3Blue1Brown — Essence of Linear Algebra](https://www.3blue1brown.com/topics/linear-algebra): geometric intuition for vectors, span, basis, transformations and subspaces.
 - [3Blue1Brown — Linear Transformations and Matrices](https://www.3blue1brown.com/lessons/linear-transformations/): matrices as images of basis vectors.
 
-Private Wiki Knowledge source IDs (pending PR #789): `src-3blue1brown-linear-algebra-foundations`, `src-mit-ocw-1806-linear-algebra`, `src-3blue1brown-linear-transformations`.
-
+Wiki Knowledge source IDs (curated in PR #789): `src-3blue1brown-linear-algebra-foundations`, `src-mit-ocw-1806-linear-algebra`, `src-3blue1brown-linear-transformations`.
 
 [Français — version traduite](../../../fr/topics/foundations/linear-algebra/vectors-matrices.qmd)
