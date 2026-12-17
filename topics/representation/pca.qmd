@@ -78,7 +78,7 @@ The cumulative ratio for the first $k$ components is $\sum_{i=1}^k\operatorname{
 ## 7. A reliable workflow
 
 1. Inspect feature units, missingness and outliers.
-2. Choose centring and scaling based on measurement meaning.
+2. Choose centring and scaling based on measurement meaning; handle constant features before any variance-based standardisation.
 3. Fit PCA on training data only when evaluating a predictive pipeline.
 4. Inspect scree plot and cumulative explained variance.
 5. Inspect loadings and score patterns, not only the retained percentage.
