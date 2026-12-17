@@ -16,8 +16,8 @@ subtitle: "Orthogonal directions that preserve as much variance as possible"
 
 PCA constructs a lower-dimensional orthogonal representation that preserves as much total variance as possible under a linear projection.
 
-Let $X\in\mathbb R^{n\times p}$ contain $n$ observations and $p$ features (observations in rows). Centre each feature:
-$$
+Let $X\in\mathbb R^{n\times p}$ contain $n$ observations and $p$ features (observations in rows). For the sample-covariance convention, assume $n\ge2$. Centre each feature:
+$
 X_c=X-\mathbf 1\mu^T.
 $$
 PCA is sensitive to feature scale. Standardising to unit variance is a modelling choice, not an automatic requirement.
