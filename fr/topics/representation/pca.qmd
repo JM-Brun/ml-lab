@@ -18,7 +18,7 @@ lang: fr
 L'ACP construit une représentation linéaire de dimension réduite qui préserve autant que possible la variance totale sous projection orthogonale.
 
 Soit $X\in\mathbb R^{n\times p}$ une matrice de $n$ observations et $p$ variables (observations en lignes). Dans le cadre de la covariance empirique, on suppose $n\ge2$. On centre chaque variable :
-$
+$$
 X_c=X-\mathbf 1\mu^T.
 $$
 L'ACP est sensible à l'échelle des variables. Les standardiser à variance unitaire est un choix de modélisation, pas une obligation universelle.
@@ -61,18 +61,18 @@ L'ACP minimise également l'erreur quadratique totale de reconstruction parmi le
 ## 4. Formulation par SVD
 
 Supposons $n\ge2$ et posons $r=\operatorname{rang}(X_c)\le\min(n-1,p)$. Si $X_c=U\Sigma V^T$, les $r$ premiers vecteurs singuliers droits engendrent les directions associées aux valeurs propres de covariance strictement positives :
-$
+$$
 \lambda_i=\frac{\sigma_i^2}{n-1},\quad i=1,\ldots,r.
-$
+$$
 Les $p-r$ autres valeurs propres de la matrice de covariance $p\times p$ sont nulles. En particulier, lorsque $p>n$, une SVD mince ne représente pas toutes les $p$ directions de l'espace des variables : elle omet $p-n$ directions supplémentaires du noyau.
 Calculer directement la SVD évite de former explicitement la covariance et est souvent préférable numériquement pour des données denses. Le choix dépend de la taille, de la parcimonie et de la précision recherchée.
 
 ## 5. Variance expliquée
 
 Lorsque la variance totale $\sum_{j=1}^{p}\lambda_j=\operatorname{tr}(S)$ est strictement positive, le ratio de variance expliquée vaut
-$
+$$
 \operatorname{EVR}_i=\frac{\lambda_i}{\sum_{j=1}^{p}\lambda_j}.
-$
+$$
 Si toutes les variables centrées sont constantes, la variance totale est nulle et ces ratios ne sont pas définis.
 Le ratio cumulé des $k$ premières composantes est $\sum_{i=1}^k\operatorname{EVR}_i$. Un seuil de conservation est une convention, pas une loi universelle.
 
