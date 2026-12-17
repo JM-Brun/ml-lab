@@ -60,7 +60,7 @@ The number of strictly positive singular values (equivalently, the number of non
 
 <details><summary><strong>11 · What happens to the null space in the SVD?</strong></summary>
 
-In a full SVD, right singular vectors associated with zero singular values span $\ker(A)$. An economy SVD of a wide matrix may omit some of these null-space directions.
+In a full SVD, columns of $V$ associated with zero singular values (including the implicit zeros when $m<n$) form an orthonormal basis of $\ker(A)$. An economy SVD of a wide matrix may omit the additional $n-m$ null-space directions.
 </details>
 
 <details><summary><strong>12 · What is the spectral norm of A?</strong></summary>
