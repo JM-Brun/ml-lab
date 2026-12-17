@@ -63,11 +63,13 @@ L'application échange donc d'abord les axes d'entrée, dilate d'un facteur 2 la
 
 ## SVD complète, économique et compacte en rang : trois conventions
 
-| Forme | Dimensions ($m\times n$, rang $r$) | Objectif |
-|---|---|---|
-| SVD complète | $U:m\times m,\;V:n\times n$ | Bases orthogonales complètes |
-| SVD mince / économique | Conserver $q=\min(m,n)$ colonnes | Réduire le stockage sans supprimer le spectre singulier complet |
-| SVD compacte de rang | Conserver les $r$ directions singulières non nulles | Factorisation exacte minimale si le rang exact vaut $r$ |
+| Forme | $U$ | $\Sigma$ | $V$ | Objectif |
+|---|---:|---:|---:|---|
+| SVD complète | $m\times m$ | $m\times n$ | $n\times n$ | Bases orthogonales complètes, incluant les directions des noyaux |
+| SVD mince / économique | $m\times q$ | $q\times q$ | $n\times q$ | Conserver les $q=\min(m,n)$ valeurs singulières, y compris les zéros |
+| SVD compacte en rang | $m\times r$ | $r\times r$ | $n\times r$ | Conserver uniquement les $r$ valeurs singulières strictement positives |
+
+Ici $r=\operatorname{rang}(A)\le q$. Les dimensions rendent la distinction explicite : la SVD économique conserve toute la liste des valeurs singulières, tandis que la SVD compacte en rang supprime les directions singulières nulles. Pour une matrice large ($m<n$), la matrice $V$ complète contient aussi $n-m$ directions supplémentaires du noyau à droite, au-delà des $q$ emplacements associés aux valeurs singulières.
 
 En calcul flottant, le rang exact est souvent remplacé par un **rang numérique**, défini avec une tolérance. La SVD tronquée ne conserve que les $k$ premières directions : elle approxime volontairement la matrice.
 
