@@ -36,19 +36,21 @@ website:
                 - fr/topics/foundations/linear-algebra/vectors-matrices.qmd
                 - fr/topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd
                 - fr/topics/foundations/linear-algebra/vectors-matrices-flashcards.qmd
-                - fr/topics/foundations/linear-algebra/applied-exercises.qmd
                 - fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd
                 - fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd
                 - fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors-flashcards.qmd
                 - fr/topics/foundations/linear-algebra/svd.qmd
                 - fr/topics/foundations/linear-algebra/svd-cheat-sheet.qmd
                 - fr/topics/foundations/linear-algebra/svd-flashcards.qmd
-                - fr/topics/foundations/linear-algebra/linear-algebra-comparisons.qmd
         - section: "Représentation et réduction de dimension"
           contents:
             - fr/topics/representation/pca.qmd
             - fr/topics/representation/pca-cheat-sheet.qmd
             - fr/topics/representation/pca-flashcards.qmd
+        - section: "Révision et comparaisons"
+          contents:
+            - fr/topics/foundations/linear-algebra/applied-exercises.qmd
+            - fr/topics/foundations/linear-algebra/linear-algebra-comparisons.qmd
     - id: en
       title: "ML Lab"
       style: floating
@@ -64,19 +66,21 @@ website:
                 - topics/foundations/linear-algebra/vectors-matrices.qmd
                 - topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd
                 - topics/foundations/linear-algebra/vectors-matrices-flashcards.qmd
-                - topics/foundations/linear-algebra/applied-exercises.qmd
                 - topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd
                 - topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd
                 - topics/foundations/linear-algebra/eigenvalues-eigenvectors-flashcards.qmd
                 - topics/foundations/linear-algebra/svd.qmd
                 - topics/foundations/linear-algebra/svd-cheat-sheet.qmd
                 - topics/foundations/linear-algebra/svd-flashcards.qmd
-                - topics/foundations/linear-algebra/linear-algebra-comparisons.qmd
         - section: "Representation and dimensionality reduction"
           contents:
             - topics/representation/pca.qmd
             - topics/representation/pca-cheat-sheet.qmd
             - topics/representation/pca-flashcards.qmd
+        - section: "Review and comparisons"
+          contents:
+            - topics/foundations/linear-algebra/applied-exercises.qmd
+            - topics/foundations/linear-algebra/linear-algebra-comparisons.qmd
         - section: "Supervised learning"
           contents:
             - topics/supervised-learning/decision-trees.qmd
