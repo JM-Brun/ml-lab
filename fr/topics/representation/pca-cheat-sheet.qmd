@@ -138,3 +138,5 @@ $$
 
 
 [Exercices appliqués](../foundations/linear-algebra/applied-exercises.qmd)
+
+[English version](../../../topics/representation/pca-cheat-sheet.qmd)
