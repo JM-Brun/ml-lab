@@ -20,10 +20,10 @@ lang: fr
 
 | Sujet | Domaine | Intérêt pédagogique | État actuel |
 |---|---|---|---|
-| [Vecteurs et matrices](topics/foundations/linear-algebra/vectors-matrices.qmd) | Fondements | Langage commun à de nombreuses méthodes ML | Brouillon — non validé |
-| [Valeurs propres et vecteurs propres](topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) | Fondements | Structure spectrale et ACP | Brouillon — non validé |
-| [Décomposition en valeurs singulières](topics/foundations/linear-algebra/svd.qmd) | Fondements | Approximation et ACP | Brouillon — non validé |
-| [Analyse en composantes principales](topics/representation/pca.qmd) | Représentation | Géométrie et statistique | Brouillon — non validé |
+| [Vecteurs et matrices](../topics/foundations/linear-algebra/vectors-matrices.qmd) | Fondements | Langage commun à de nombreuses méthodes ML | Brouillon — non validé |
+| [Valeurs propres et vecteurs propres](../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) | Fondements | Structure spectrale et ACP | Brouillon — non validé |
+| [Décomposition en valeurs singulières](../topics/foundations/linear-algebra/svd.qmd) | Fondements | Approximation et ACP | Brouillon — non validé |
+| [Analyse en composantes principales](../topics/representation/pca.qmd) | Représentation | Géométrie et statistique | Brouillon — non validé |
 | Biais–variance | Évaluation | Généralisation | Emplacement planifié — pas de leçon |
 | Régularisation L1/L2 | Supervisé | Géométrie et complexité | Emplacement planifié — pas de leçon |
 | Validation croisée | Évaluation | Évaluation et fuite de données | Emplacement planifié — pas de leçon |
