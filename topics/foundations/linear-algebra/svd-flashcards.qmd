@@ -1,11 +1,11 @@
 ---
+lang: en
 title: "SVD — flashcards"
 subtitle: "Active recall on geometry, singular values, rank and approximation"
-lang: en
 ---
 
 ::: {.callout-warning}
-**Status: pedagogical draft.** Source review is tracked in Wiki Knowledge PR #788.
+**Status: pedagogical draft.** Source curation is recorded in the project registry; independent mathematical and numerical-analysis review remains open.
 :::
 
 <details><summary><strong>1 · What is the geometric meaning of A = UΣVᵀ?</strong></summary>
@@ -30,7 +30,7 @@ $A^TA v_i=\sigma_i^2v_i$ and $AA^Tu_i=\sigma_i^2u_i$.
 
 <details><summary><strong>5 · Thin/economy vs rank-compact SVD?</strong></summary>
 
-Thin/economy keeps $q=\min(m,n)$ singular triplets; rank-compact keeps only the $r$ nonzero triplets for exact rank r. Truncated SVD keeps a chosen leading k subset.
+With $q=\min(m,n)$ and $r=\operatorname{rank}(A)$: economy factors have shapes $U:m\times q$, $\Sigma:q\times q$, $V:n\times q$ and retain zero singular values; rank-compact factors have shapes $U:m\times r$, $\Sigma:r\times r$, $V:n\times r$. Truncated SVD keeps only a chosen leading $k$ directions.
 </details>
 
 <details><summary><strong>6 · What does Eckart–Young–Mirsky guarantee?</strong></summary>
@@ -45,7 +45,7 @@ For full-column-rank $A$, forming $A^TA$ squares the 2-norm condition number: $\
 
 <details><summary><strong>8 · What is the PCA connection?</strong></summary>
 
-For centred observations-by-features data, right singular vectors are principal directions; covariance eigenvalues equal $\sigma_i^2/(n-1)$.
+For centred $X\in\mathbb R^{n\times p}$ with $n>1$, right singular vectors are principal directions and nonzero sample-covariance eigenvalues equal $\sigma_i^2/(n-1)$. Since $X$ is centred, $\operatorname{rank}(X)\le n-1$. If $p>n$, its $p\times p$ sample covariance therefore has at least $p-n+1$ zero eigenvalues; at least $p-n$ of the corresponding feature-space null directions are omitted by the thin SVD. Further rank deficiency can increase the count.
 </details>
 
 
@@ -61,7 +61,7 @@ The number of strictly positive singular values (equivalently, the number of non
 
 <details><summary><strong>11 · What happens to the null space in the SVD?</strong></summary>
 
-In a full SVD, right singular vectors associated with zero singular values span $\ker(A)$. An economy SVD of a wide matrix may omit some of these null-space directions.
+In a full SVD, columns of $V$ associated with zero singular values (including the implicit zeros when $m<n$) form an orthonormal basis of $\ker(A)$. An economy SVD of a wide matrix may omit the additional $n-m$ null-space directions.
 </details>
 
 <details><summary><strong>12 · What is the spectral norm of A?</strong></summary>
