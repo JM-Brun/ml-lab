@@ -117,6 +117,3 @@ La relation avec $A^TA$ explique la théorie, mais les bibliothèques numérique
 - [Andréa Gourion — Interactive Linear Algebra](https://andreagourion.com/animations) : SVD et approximation de rang $k$ (usage non commercial indiqué).
 
 [English version](../../../../topics/foundations/linear-algebra/svd.qmd)
-
-
-[English version](../../../../topics/foundations/linear-algebra/svd.qmd)
