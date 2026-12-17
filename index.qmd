@@ -1,6 +1,7 @@
 ---
 title: "ML Lab — comprendre et visualiser le machine learning"
 lang: fr
+sidebar: fr
 ---
 
 # Comprendre les mécanismes, pas seulement les formules
