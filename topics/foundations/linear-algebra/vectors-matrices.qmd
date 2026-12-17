@@ -1,6 +1,7 @@
 ---
 title: "Vectors and matrices"
 subtitle: "The language of linear models, geometry and data transformations"
+lang: en
 ---
 
 ::: {.callout-warning}
