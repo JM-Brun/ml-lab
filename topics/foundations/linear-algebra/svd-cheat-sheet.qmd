@@ -60,11 +60,13 @@ Thus the map first swaps the input axes, stretches the first resulting coordinat
 
 ## Full, thin and rank-compact are different conventions
 
-| Form | Dimensions ($m\times n$, rank $r$) | Purpose |
-|---|---|---|
-| Full SVD | $U:m\times m,\;V:n\times n$ | Complete orthogonal bases |
-| Thin / economy SVD | Keep $q=\min(m,n)$ columns | Reduce storage without discarding the full singular spectrum |
-| Rank-compact SVD | Keep only $r$ nonzero singular directions | Minimal exact factorisation for exact rank $r$ |
+| Form | $U$ | $\Sigma$ | $V$ | Purpose |
+|---|---:|---:|---:|---|
+| Full SVD | $m\times m$ | $m\times n$ | $n\times n$ | Complete orthogonal bases, including null-space directions |
+| Thin / economy SVD | $m\times q$ | $q\times q$ | $n\times q$ | Keep all $q=\min(m,n)$ singular values, including zeros |
+| Rank-compact SVD | $m\times r$ | $r\times r$ | $n\times r$ | Keep only the $r$ strictly positive singular values |
+
+Here $r=\operatorname{rank}(A)\le q$. The dimensions make the distinction explicit: economy SVD preserves the full singular-value list, whereas rank-compact SVD removes zero singular directions. For a wide matrix ($m<n$), the full $V$ also contains $n-m$ additional right-null-space directions beyond the $q$ singular-value slots.
 
 In floating-point computation, exact rank is often replaced by **numerical rank**, defined using a tolerance. Truncated SVD keeps only the leading $k$ directions, intentionally approximating the matrix.
 
