@@ -1,5 +1,6 @@
 ---
 title: "Topic catalogue"
+lang: en
 ---
 
 # Browse by domain
@@ -35,3 +36,5 @@ The first set is deliberately small. It tests the editorial model across mathema
 | [Random forests](topics/ensemble-learning/random-forests.qmd) | Ensemble | Introduces bagging and variance reduction |
 
 The four linear-algebra and PCA pages now contain substantive pedagogical drafts and compact revision tables. They remain explicitly marked as drafts pending mathematical and documentary review; the remaining pilot links are planned locations.
+
+[Français](fr/catalog.qmd)

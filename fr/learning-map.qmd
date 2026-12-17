@@ -5,29 +5,37 @@ lang: fr
 
 # Concepts et dépendances
 
-Cette carte distingue les prérequis réels des simples rapprochements conceptuels.
+Cette carte n'est pas un programme rigide. Elle distingue les prérequis réels des simples rapprochements conceptuels et situe les brouillons actuellement disponibles.
 
 ## Premier parcours mathématique
 
-1. [Vecteurs et matrices](topics/foundations/linear-algebra/vectors-matrices.qmd) — espaces vectoriels, bases, applications linéaires et rang.
-2. [Valeurs propres et vecteurs propres](topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) — directions invariantes et structure spectrale.
-3. [Décomposition en valeurs singulières](topics/foundations/linear-algebra/svd.qmd) — factorisation orthogonale, matrices rectangulaires et approximation de rang faible.
-4. [Analyse en composantes principales](topics/representation/pca.qmd) — projection maximisant la variance, reliée à la covariance et à la SVD.
+1. [Vecteurs et matrices](../topics/foundations/linear-algebra/vectors-matrices.qmd) — vecteurs, bases, applications linéaires, sous-espaces et rang.
+2. [Valeurs propres et vecteurs propres](../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) — directions invariantes et structure spectrale.
+3. [Décomposition en valeurs singulières](../topics/foundations/linear-algebra/svd.qmd) — factorisation orthogonale des matrices rectangulaires et approximation de rang faible.
+4. [Analyse en composantes principales](../topics/representation/pca.qmd) — projection maximisant la variance, reliée à la diagonalisation de la covariance et à la SVD des données.
 
-L'ACP peut être introduite géométriquement avant une dérivation spectrale complète. La SVD constitue un pont général entre algèbre linéaire et calcul.
+Ces dépendances sont utiles, mais ne sont pas toutes des prérequis absolus : l'ACP peut être introduite géométriquement avant une dérivation spectrale complète. La SVD constitue un pont mathématique et numérique général.
+
+## Parcours statistique transversal
+
+- Probabilités et statistiques → estimation et fonctions de perte.
+- Estimation et fonctions de perte → apprentissage supervisé.
+- Apprentissage supervisé → régularisation, arbres de décision et sélection de modèles.
+- Arbres de décision → forêts aléatoires et autres méthodes ensemblistes.
+- Évaluation des modèles → compromis biais-variance, validation croisée, calibration et maîtrise des fuites de données.
 
 ## Types de relations
 
-- **prérequis** : dépendance nécessaire à l'apprentissage ;
-- **s'appuie sur** : extension ou application d'un concept ;
-- **alternative** : autre méthode répondant à un problème proche ;
+- **prérequis** : dépendance réelle dans le parcours d'apprentissage ;
+- **s'appuie sur** : prolonge ou applique un concept ;
+- **alternative** : répond à un problème proche par une autre méthode ;
 - **comparaison** : contraste utile à la compréhension ;
-- **partie de** : appartenance à une famille plus large.
+- **fait partie de** : appartient à une famille plus large.
 
-Ne pas transformer chaque association en prérequis : cela rendrait le parcours artificiellement rigide.
+Ne pas transformer chaque association en prérequis : cela rendrait le parcours artificiellement restrictif.
 
 ::: {.callout-note}
-Les quatre fiches liées sont des brouillons pédagogiques et non des contenus validés.
+Les quatre fiches liées sont des brouillons pédagogiques, et non des contenus validés ou publiés.
 :::
 
 [English version](../learning-map.qmd)

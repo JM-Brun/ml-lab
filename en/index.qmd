@@ -33,3 +33,5 @@ These are developed pedagogical drafts. They should not be treated as validated 
 ML Lab covers machine learning broadly: mathematical and statistical foundations, representation, supervised and unsupervised learning, ensemble methods, deep learning and evaluation. Material specifically about large language models is primarily published in [LLM Lab](https://jm-brun.github.io/llm-lab/).
 
 Source research, comparison and detailed provenance remain in the private Wiki Knowledge repository. ML Lab publishes the pedagogical syntheses for readers.
+
+[Français](../index.qmd)

@@ -5,6 +5,8 @@ lang: fr
 
 # Parcourir les domaines
 
+Le catalogue est organisé selon le **domaine d'apprentissage principal** de chaque sujet. Les concepts transversaux sont reliés par la carte des apprentissages et les métadonnées des sujets plutôt que dupliqués dans plusieurs rubriques.
+
 | Domaine | Couverture |
 |---|---|
 | Fondements mathématiques | Algèbre linéaire, probabilités, statistiques, optimisation |
@@ -18,17 +20,21 @@ lang: fr
 
 ## Premier ensemble de fiches
 
+Ce premier ensemble sert de pilote éditorial : il couvre les fondements mathématiques, la représentation, l'évaluation et des algorithmes pratiques.
+
 | Sujet | Domaine | Intérêt pédagogique |
 |---|---|---|
-| [Vecteurs et matrices](topics/foundations/linear-algebra/vectors-matrices.qmd) | Fondements | Langage commun à de nombreuses méthodes ML |
-| [Valeurs propres et vecteurs propres](topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) | Fondements | Structure spectrale et ACP |
-| [Décomposition en valeurs singulières](topics/foundations/linear-algebra/svd.qmd) | Fondements | Approximation et ACP |
-| [Analyse en composantes principales](topics/representation/pca.qmd) | Représentation | Géométrie et statistique |
-| Biais–variance | Évaluation | Généralisation |
-| Régularisation L1/L2 | Supervisé | Géométrie et complexité |
-| Validation croisée | Évaluation | Évaluation et fuite de données |
-| K-means | Non supervisé | Mécanisme itératif |
-| Arbres de décision | Supervisé | Critères de séparation |
-| Forêts aléatoires | Ensembles | Bagging et réduction de variance |
+| [Vecteurs et matrices](../topics/foundations/linear-algebra/vectors-matrices.qmd) | Fondements | Langage commun à de nombreuses méthodes ML |
+| [Valeurs propres et vecteurs propres](../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) | Fondements | Structure spectrale et ACP |
+| [Décomposition en valeurs singulières](../topics/foundations/linear-algebra/svd.qmd) | Fondements | Pont entre algèbre linéaire, approximation et ACP |
+| [Analyse en composantes principales](../topics/representation/pca.qmd) | Représentation | Géométrie et interprétation statistique |
+| [Biais–variance](../topics/model-evaluation/bias-variance.qmd) | Évaluation | Raisonnement sur la généralisation |
+| [Régularisation L1/L2](../topics/supervised-learning/regularisation-l1-l2.qmd) | Supervisé | Géométrie, optimisation et complexité |
+| [Validation croisée](../topics/model-evaluation/cross-validation.qmd) | Évaluation | Protocole d'évaluation et risques de fuite |
+| [K-means](../topics/unsupervised-learning/k-means.qmd) | Non supervisé | Mécanisme itératif et hypothèses géométriques |
+| [Arbres de décision](../topics/supervised-learning/decision-trees.qmd) | Supervisé | Modèle interprétable et critères de séparation |
+| [Forêts aléatoires](../topics/ensemble-learning/random-forests.qmd) | Ensembles | Bagging et réduction de variance |
+
+Les quatre premières fiches disposent actuellement de brouillons pédagogiques substantiels, avec ressources de révision et exercices. Elles restent au statut **draft**, en attente de revue et de validation. Les six autres entrées sont des emplacements planifiés : elles ne constituent pas encore des leçons.
 
 [English version](../catalog.qmd)

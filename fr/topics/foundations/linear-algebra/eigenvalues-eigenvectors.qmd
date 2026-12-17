@@ -5,7 +5,7 @@ lang: fr
 ---
 
 ::: {.callout-warning}
-**Statut : brouillon pédagogique.** Les sources sont proposées dans [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788). La revue mathématique reste ouverte.
+**Statut : brouillon pédagogique.** Les sources pédagogiques ont été sélectionnées et documentées dans [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788). La revue mathématique reste ouverte.
 :::
 
 ## Supports de révision
@@ -105,8 +105,5 @@ Le résultat dépend du centrage et de l'échelle des variables. Une variance é
 - [University of Nebraska–Lincoln](https://mathbooks.unl.edu/LinearAlgebra/Section-Describing-Eigenvalues-and-Eigenvectors.html) : exploration interactive.
 - [TU Delft — Eigenvalues and Eigenvectors](https://ocw.tudelft.nl/courses/linear-algebra-1/subjects/eigenvalues-and-eigenvectors/) : espaces propres et diagonalisation.
 - [Andréa Gourion — Interactive Linear Algebra](https://andreagourion.com/animations) : animations (usage non commercial indiqué par l'auteur).
-
-[English version](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
-
 
 [English version](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)

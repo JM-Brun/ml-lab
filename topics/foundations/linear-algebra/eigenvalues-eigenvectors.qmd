@@ -1,10 +1,11 @@
 ---
 title: "Eigenvalues and eigenvectors"
 subtitle: "The directions a linear transformation preserves"
+lang: en
 ---
 
 ::: {.callout-warning}
-**Status: pedagogical draft.** The source shortlist is proposed in [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788). Mathematical review remains open.
+**Status: pedagogical draft.** The pedagogical source shortlist was curated in [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788). Mathematical review remains open.
 :::
 
 ## Revision artefacts
@@ -106,7 +107,7 @@ The result depends on centring and feature scaling. High variance does not imply
 - [TU Delft — Eigenvalues and Eigenvectors](https://ocw.tudelft.nl/courses/linear-algebra-1/subjects/eigenvalues-and-eigenvectors/): eigenspaces, multiplicities and diagonalization.
 - [Andréa Gourion — Interactive Linear Algebra](https://andreagourion.com/animations): visual material shared with SVD (non-commercial-use restriction stated by creator).
 
-Private Wiki Knowledge source IDs (pending PR #788): `src-3blue1brown-eigenvalues-2016`, `src-unl-eigenvalues-interactive-textbook`, `src-tudelft-eigenvalues-course`, `src-gourion-linear-algebra-animations`.
+Wiki Knowledge source IDs (curated in PR #788): `src-3blue1brown-eigenvalues-2016`, `src-unl-eigenvalues-interactive-textbook`, `src-tudelft-eigenvalues-course`, `src-gourion-linear-algebra-animations`.
 
 
 [Français — version traduite](../../../fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)

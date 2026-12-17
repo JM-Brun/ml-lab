@@ -5,7 +5,7 @@ lang: fr
 ---
 
 ::: {.callout-warning}
-**Statut : brouillon pédagogique.** Les sources sont proposées dans [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788). La revue d'analyse numérique reste ouverte.
+**Statut : brouillon pédagogique.** Les sources pédagogiques ont été sélectionnées et documentées dans [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788). La revue d'analyse numérique reste ouverte.
 :::
 
 ## Supports de révision
@@ -115,8 +115,5 @@ La relation avec $A^TA$ explique la théorie, mais les bibliothèques numérique
 - [TU Delft — Singular Value Decomposition](https://interactivetextbooks.tudelft.nl/linear-algebra/Chapter8/SingularValueDecomp.html) : définition et exemple.
 - [EECS 245 — Computing and Visualizing the SVD](https://notes.eecs245.org/singular-value-decomposition/computing-svd/) : décomposition géométrique en trois étapes.
 - [Andréa Gourion — Interactive Linear Algebra](https://andreagourion.com/animations) : SVD et approximation de rang $k$ (usage non commercial indiqué).
-
-[English version](../../../../topics/foundations/linear-algebra/svd.qmd)
-
 
 [English version](../../../../topics/foundations/linear-algebra/svd.qmd)

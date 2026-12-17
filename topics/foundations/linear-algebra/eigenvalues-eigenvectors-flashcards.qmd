@@ -1,6 +1,7 @@
 ---
 title: "Eigenvalues & eigenvectors — flashcards"
 subtitle: "Active recall on invariant directions, multiplicity and symmetry"
+lang: en
 ---
 
 ::: {.callout-warning}
