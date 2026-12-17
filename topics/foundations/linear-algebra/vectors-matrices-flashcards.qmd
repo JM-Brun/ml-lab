@@ -1,6 +1,7 @@
 ---
 title: "Vectors & matrices — flashcards"
 subtitle: "Active recall on spaces, maps, rank and dimensions"
+lang: en
 ---
 
 ::: {.callout-warning}
