@@ -59,7 +59,7 @@ Av_2=Ae_1=\begin{bmatrix}0\\1\end{bmatrix}=u_2.
 $$
 L'application échange donc d'abord les axes d'entrée, dilate d'un facteur 2 la première coordonnée obtenue et laisse la seconde inchangée. La plus grande valeur singulière est le facteur maximal de dilatation.
 
-[Explication complète](svd.qmd) · [Flashcards](svd-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/svd-cheat-sheet.qmd)
+[Explication complète](svd.qmd) · [Flashcards](svd-flashcards.qmd)
 
 ## SVD complète, économique et compacte en rang : trois conventions
 
