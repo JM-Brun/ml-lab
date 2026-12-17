@@ -113,7 +113,7 @@ $$
 
 - **Coefficients des directions :** composantes des vecteurs propres $w_i$ (colonnes de $W$).
 - **Scores :** coordonnées des observations $Z=X_cW_k$ dans l'espace des composantes.
-- **Loadings :** représentation mise à l'échelle des relations variables–composantes ; le terme n'a pas une convention unique. Une convention courante définit les loadings de covariance par $\sqrt{\lambda_i}w_i$ ; les loadings de corrélation divisent ensuite chaque coefficient par l'écart-type de la variable (s'il est non nul). Vérifier la convention du logiciel.
+- **Loadings :** représentation mise à l'échelle des relations variables–composantes ; le terme n'a pas une convention unique. Une convention courante de loadings utilise le vecteur propre mis à l'échelle $\sqrt{\lambda_i}w_i$. Pour une variable $j$ d'écart-type $s_j>0$, sa corrélation avec le score de la composante $i$ vaut $\sqrt{\lambda_i}w_{ji}/s_j$ (sa covariance avec ce score vaut $\lambda_iw_{ji}$). Vérifier la convention du logiciel.
 - **Variance expliquée :** dispersion capturée par chaque composante.
 - **Stabilité :** des valeurs propres proches peuvent rendre les axes instables ; le sous-espace peut rester plus stable.
 - **Utilité aval :** l'évaluer séparément selon la tâche et la cible.
