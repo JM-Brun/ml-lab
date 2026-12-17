@@ -62,7 +62,8 @@ jobs:
           path: _site
 
   deploy:
-    if: github.event_name != 'pull_request'
+    # Manual runs on feature branches may render, but must never publish them.
+    if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
