@@ -24,15 +24,15 @@ $$
 où $U\in\mathbb R^{m\times m}$ et $V\in\mathbb R^{n\times n}$ sont orthogonales ; $\Sigma\in\mathbb R^{m\times n}$ est diagonale au sens rectangulaire. En posant $q=\min(m,n)$, les valeurs singulières sont conventionnellement ordonnées $\sigma_1\ge\cdots\ge\sigma_q\ge0$.
 
 La **SVD mince/économique** supprime uniquement les colonnes structurellement superflues des facteurs complets :
-$
+$$
 A=U_q\Sigma_qV_q^T,
-$
+$$
 avec $U_q\in\mathbb R^{m\times q}$, $\Sigma_q\in\mathbb R^{q\times q}$ et $V_q\in\mathbb R^{n\times q}$. Elle conserve les valeurs singulières nulles lorsque la matrice est de rang déficient.
 
 La **SVD compacte au sens du rang** ne conserve que les $r=\operatorname{rang}(A)$ directions singulières non nulles :
-$
+$$
 A=U_r\Sigma_rV_r^T,
-$
+$$
 avec $U_r\in\mathbb R^{m\times r}$, $\Sigma_r\in\mathbb R^{r\times r}$ et $V_r\in\mathbb R^{n\times r}$. Elle est plus petite que la SVD mince lorsque $r<q$.
 Pour les matrices complexes, les facteurs sont unitaires et la décomposition s'écrit $A=U\Sigma V^*$, où $^*$ désigne la transposée conjuguée. Sauf indication contraire, les calculs qui suivent portent sur des matrices réelles.
 
