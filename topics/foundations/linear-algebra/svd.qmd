@@ -169,7 +169,7 @@ The $A^TA$ relation explains the mathematics, but robust numerical software uses
 - [EECS 245 — Computing and Visualizing the SVD](https://notes.eecs245.org/singular-value-decomposition/computing-svd/): three-stage geometry.
 - [Andréa Gourion — Interactive Linear Algebra](https://andreagourion.com/animations): SVD and rank-$k$ approximation (non-commercial-use restriction stated by creator).
 
-Private Wiki Knowledge source IDs (pending PR #788): `src-illinois-interactive-svd`, `src-tudelft-svd-notes`, `src-eecs245-svd-course-notes`, `src-gourion-linear-algebra-animations`.
+Private Wiki Knowledge source IDs: `src-illinois-interactive-svd`, `src-tudelft-svd-notes`, `src-eecs245-svd-course-notes`, `src-gourion-linear-algebra-animations`. Source curation is integrated; independent mathematical and numerical-analysis review remains open.
 
 ## Further reading
 
