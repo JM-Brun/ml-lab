@@ -1,6 +1,7 @@
 ---
 title: "SVD — flashcards"
 subtitle: "Active recall on geometry, singular values, rank and approximation"
+lang: en
 ---
 
 ::: {.callout-warning}
