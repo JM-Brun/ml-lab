@@ -104,7 +104,7 @@ $$
 | Choix | Conséquence |
 |---|---|
 | Centrer ou non | Change le point de référence et l'interprétation par covariance |
-| ACP covariance ou corrélation | La mise à l'échelle change le poids relatif des variables |
+| ACP covariance ou corrélation | La mise à l'échelle change le poids relatif des variables ; l'ACP corrélation revient à appliquer l'ACP covariance après standardisation des variables non constantes |
 | Retenir $k$ composantes | Compromis compression / erreur de reconstruction |
 | Traiter les valeurs aberrantes | Les observations extrêmes peuvent dominer la variance |
 | Protocole train/test | Ajuster prétraitement et ACP sur l'entraînement uniquement |
