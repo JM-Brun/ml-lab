@@ -29,7 +29,7 @@ $A^TA v_i=\sigma_i^2v_i$ and $AA^Tu_i=\sigma_i^2u_i$.
 
 <details><summary><strong>5 · Thin/economy vs rank-compact SVD?</strong></summary>
 
-Thin/economy keeps $q=\min(m,n)$ singular triplets; rank-compact keeps only the $r$ nonzero triplets for exact rank r. Truncated SVD keeps a chosen leading k subset.
+With $q=\min(m,n)$ and $r=\operatorname{rank}(A)$: economy factors have shapes $U:m\times q$, $\Sigma:q\times q$, $V:n\times q$ and retain zero singular values; rank-compact factors have shapes $U:m\times r$, $\Sigma:r\times r$, $V:n\times r$. Truncated SVD keeps only a chosen leading $k$ directions.
 </details>
 
 <details><summary><strong>6 · What does Eckart–Young–Mirsky guarantee?</strong></summary>
