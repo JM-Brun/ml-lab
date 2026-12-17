@@ -60,10 +60,11 @@ L'ACP minimise également l'erreur quadratique totale de reconstruction parmi le
 
 ## 4. Formulation par SVD
 
-Si $X_c=U\Sigma V^T$, les colonnes de $V$ sont les directions principales et les valeurs propres de covariance sont
-$$
-\lambda_i=\frac{\sigma_i^2}{n-1}.
-$$
+Supposons $n\ge2$ et posons $r=\operatorname{rang}(X_c)\le\min(n-1,p)$. Si $X_c=U\Sigma V^T$, les $r$ premiers vecteurs singuliers droits engendrent les directions associées aux valeurs propres de covariance strictement positives :
+$
+\lambda_i=\frac{\sigma_i^2}{n-1},\quad i=1,\ldots,r.
+$
+Les $p-r$ autres valeurs propres de la matrice de covariance $p\times p$ sont nulles. En particulier, lorsque $p>n$, une SVD mince ne représente pas toutes les $p$ directions de l'espace des variables : elle omet $p-n$ directions supplémentaires du noyau.
 Calculer directement la SVD évite de former explicitement la covariance et est souvent préférable numériquement pour des données denses. Le choix dépend de la taille, de la parcimonie et de la précision recherchée.
 
 ## 5. Variance expliquée
