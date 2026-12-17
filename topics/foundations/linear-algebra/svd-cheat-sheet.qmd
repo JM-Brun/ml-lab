@@ -1,6 +1,7 @@
 ---
 title: "SVD — visual cheat sheet"
 subtitle: "Every matrix as orthogonal change of coordinates, scaling and low-rank structure"
+lang: en
 ---
 
 ::: {.callout-warning}
