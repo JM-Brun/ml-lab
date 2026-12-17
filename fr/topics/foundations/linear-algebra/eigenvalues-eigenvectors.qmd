@@ -156,4 +156,3 @@ Le résultat dépend du centrage et de l'échelle des variables. Une variance é
 [English version](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
 
 
-[English version](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
