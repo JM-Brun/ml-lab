@@ -118,5 +118,3 @@ Les deux droites invariantes sont perpendiculaires. La première est dilatée d'
 
 
 [Exercices appliqués](applied-exercises.qmd)
-
-[English version](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd)
