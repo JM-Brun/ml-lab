@@ -31,7 +31,7 @@ Les scores sont les coordonnées des observations dans l'espace des composantes 
 <details>
 <summary><strong>4 · Quel lien entre valeurs propres de l'ACP et valeurs singulières ?</strong></summary>
 
-Si $X_c=U\Sigma V^T$ et $S=X_c^TX_c/(n-1)$, alors $\lambda_i=\sigma_i^2/(n-1)$. Les colonnes de $V$ sont les directions principales.
+Supposons $n\ge2$ et posons $r=\operatorname{rang}(X_c)$. Pour les $r$ valeurs propres positives de $S=X_c^TX_c/(n-1)$, $\lambda_i=\sigma_i^2/(n-1)$ ; les $p-r$ autres valeurs propres de la covariance $p\times p$ sont nulles. Si $p>n$, une SVD mince omet $p-n$ directions supplémentaires du noyau dans l'espace des variables.
 </details>
 
 <details>
