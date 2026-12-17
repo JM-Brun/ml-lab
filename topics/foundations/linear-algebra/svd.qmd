@@ -127,7 +127,7 @@ This underlies compression, denoising and low-dimensional representation.
 
 ## 6. Connection to PCA
 
-For centred data $X\in\mathbb R^{n\times p}$ with $X=U\Sigma V^T$:
+For a centred data matrix $X\in\mathbb R^{n\times p}$, with $n>1$ and $X=U\Sigma V^T$:
 $$
 \frac{1}{n-1}X^TX
 =V\frac{\Sigma^T\Sigma}{n-1}V^T.
