@@ -1,6 +1,7 @@
 ---
 title: "Eigenvalues & eigenvectors — visual cheat sheet"
 subtitle: "Invariant directions, spectral structure and what eigenvalues actually tell you"
+lang: en
 ---
 
 ::: {.callout-warning}
