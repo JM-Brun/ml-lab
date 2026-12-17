@@ -81,7 +81,7 @@ Une application linéaire conserve l'origine et vérifie additivité et homogén
 
 <details><summary><strong>15 · Que signifie un déterminant nul ?</strong></summary>
 
-Pour une matrice carrée, au moins une direction est annulée : l'application n'est ni injective ni surjective et n'admet pas d'inverse.
+Pour une matrice carrée, au moins une direction non nulle est envoyée sur zéro : l'application n'est ni injective ni surjective et n'admet pas d'inverse.
 </details>
 
 [Fiche visuelle](vectors-matrices-cheat-sheet.qmd) · [Explication complète](vectors-matrices.qmd) · [English](../../../../topics/foundations/linear-algebra/vectors-matrices-flashcards.qmd)
