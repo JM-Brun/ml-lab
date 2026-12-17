@@ -101,7 +101,7 @@ $$
 | Decision | Consequence |
 |---|---|
 | Centre or not | Changes the reference point and covariance interpretation |
-| Covariance vs correlation PCA | Scaling changes which features dominate |
+| Covariance vs correlation PCA | Scaling changes which features dominate; correlation PCA is covariance PCA after standardising non-constant features |
 | Retain $k$ components | Trades compression against reconstruction error |
 | Outlier handling | Extreme observations can dominate variance |
 | Train/test protocol | Fit preprocessing and PCA on training data only |
