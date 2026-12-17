@@ -8,32 +8,96 @@ website:
   description: "Ressources pédagogiques visuelles et rigoureuses pour comprendre le machine learning."
   site-url: "https://jm-brun.github.io/ml-lab/"
   repo-url: "https://github.com/JM-Brun/ml-lab"
+  page-navigation: true
   navbar:
+    search: true
     left:
       - href: index.qmd
-        text: Accueil
+        text: "Accueil / Home"
       - href: fr/catalog.qmd
-        text: Catalogue
+        text: "Catalogue / Topics"
       - href: fr/learning-map.qmd
-        text: Carte des apprentissages
+        text: "Parcours / Learning map"
     right:
-      - text: English
-        href: en/index.qmd
+      - text: "Langue / Language"
+        menu:
+          - text: Français
+            href: index.qmd
+          - text: English
+            href: en/index.qmd
       - icon: github
         href: "https://github.com/JM-Brun/ml-lab"
   sidebar:
-    style: floating
-    search: true
-    contents:
-      - index.qmd
-      - fr/catalog.qmd
-      - fr/learning-map.qmd
-      - section: Fondements mathématiques
-        contents:
-          - auto: fr/topics/foundations/linear-algebra
-      - section: Représentation et réduction de dimension
-        contents:
-          - auto: fr/topics/representation
+    - id: fr
+      title: "ML Lab"
+      style: floating
+      search: true
+      contents:
+        - index.qmd
+        - fr/catalog.qmd
+        - fr/learning-map.qmd
+        - section: "Fondements mathématiques"
+          contents:
+            - section: "Algèbre linéaire"
+              contents:
+                - fr/topics/foundations/linear-algebra/vectors-matrices.qmd
+                - fr/topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd
+                - fr/topics/foundations/linear-algebra/vectors-matrices-flashcards.qmd
+                - fr/topics/foundations/linear-algebra/applied-exercises.qmd
+                - fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd
+                - fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd
+                - fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors-flashcards.qmd
+                - fr/topics/foundations/linear-algebra/svd.qmd
+                - fr/topics/foundations/linear-algebra/svd-cheat-sheet.qmd
+                - fr/topics/foundations/linear-algebra/svd-flashcards.qmd
+                - fr/topics/foundations/linear-algebra/linear-algebra-comparisons.qmd
+        - section: "Représentation et réduction de dimension"
+          contents:
+            - fr/topics/representation/pca.qmd
+            - fr/topics/representation/pca-cheat-sheet.qmd
+            - fr/topics/representation/pca-flashcards.qmd
+    - id: en
+      title: "ML Lab"
+      style: floating
+      search: true
+      contents:
+        - en/index.qmd
+        - catalog.qmd
+        - learning-map.qmd
+        - section: "Mathematical foundations"
+          contents:
+            - section: "Linear algebra"
+              contents:
+                - topics/foundations/linear-algebra/vectors-matrices.qmd
+                - topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd
+                - topics/foundations/linear-algebra/vectors-matrices-flashcards.qmd
+                - topics/foundations/linear-algebra/applied-exercises.qmd
+                - topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd
+                - topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd
+                - topics/foundations/linear-algebra/eigenvalues-eigenvectors-flashcards.qmd
+                - topics/foundations/linear-algebra/svd.qmd
+                - topics/foundations/linear-algebra/svd-cheat-sheet.qmd
+                - topics/foundations/linear-algebra/svd-flashcards.qmd
+                - topics/foundations/linear-algebra/linear-algebra-comparisons.qmd
+        - section: "Representation and dimensionality reduction"
+          contents:
+            - topics/representation/pca.qmd
+            - topics/representation/pca-cheat-sheet.qmd
+            - topics/representation/pca-flashcards.qmd
+        - section: "Supervised learning"
+          contents:
+            - topics/supervised-learning/decision-trees.qmd
+            - topics/supervised-learning/regularisation-l1-l2.qmd
+        - section: "Unsupervised learning"
+          contents:
+            - topics/unsupervised-learning/k-means.qmd
+        - section: "Ensemble learning"
+          contents:
+            - topics/ensemble-learning/random-forests.qmd
+        - section: "Model evaluation"
+          contents:
+            - topics/model-evaluation/bias-variance.qmd
+            - topics/model-evaluation/cross-validation.qmd
 
 format:
   html:
