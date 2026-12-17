@@ -11,13 +11,6 @@ website:
   page-navigation: true
   navbar:
     search: true
-    left:
-      - href: index.qmd
-        text: "Accueil / Home"
-      - href: fr/catalog.qmd
-        text: "Catalogue / Topics"
-      - href: fr/learning-map.qmd
-        text: "Parcours / Learning map"
     right:
       - text: "Langue / Language"
         menu:
