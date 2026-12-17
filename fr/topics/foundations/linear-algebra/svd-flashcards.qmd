@@ -45,7 +45,7 @@ Si $A$ est de rang colonne plein, former $A^TA$ élève au carré le conditionne
 
 <details><summary><strong>8 · Quel est le lien avec l'ACP ?</strong></summary>
 
-Pour $X\in\mathbb R^{n\times p}$ centré, avec $n>1$, les vecteurs singuliers droits sont les directions principales et les valeurs propres non nulles de covariance empirique valent $\sigma_i^2/(n-1)$. Si $p>n$, la covariance possède $p-n$ valeurs propres nulles supplémentaires.
+Pour $X\in\mathbb R^{n\times p}$ centré, avec $n>1$, les vecteurs singuliers droits sont les directions principales et les valeurs propres non nulles de covariance empirique valent $\sigma_i^2/(n-1)$. Comme $X$ est centrée, $\operatorname{rang}(X)\le n-1$. Si $p>n$, sa covariance empirique ($p\times p$) possède donc au moins $p-n+1$ valeurs propres nulles ; au moins $p-n$ directions correspondantes du noyau dans l'espace des variables sont omises par la SVD mince. Une déficience de rang supplémentaire peut augmenter ce nombre.
 </details>
 
 
