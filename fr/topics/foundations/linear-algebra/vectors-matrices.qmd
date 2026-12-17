@@ -5,7 +5,7 @@ lang: fr
 ---
 
 ::: {.callout-warning}
-**Statut : brouillon pédagogique.** Cette fiche constitue une ressource de travail substantielle, pas encore un contenu validé. La revue mathématique et la vérification des références restent à effectuer. Les sources pédagogiques ont été sélectionnées et documentées dans [Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789).
+**Statut : brouillon pédagogique.** Cette fiche constitue une ressource de travail substantielle, pas encore un contenu validé. La revue mathématique et la vérification des références restent à effectuer. La sélection et la documentation des sources pédagogiques ont été intégrées via [Wiki Knowledge PR #789, fusionnée](https://github.com/JM-Brun/wiki-knowledge/pull/789) ; les revues mathématique et pédagogique indépendantes restent à effectuer.
 :::
 
 ## Supports de révision
