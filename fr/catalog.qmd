@@ -18,17 +18,19 @@ lang: fr
 
 ## Premier ensemble de fiches
 
-| Sujet | Domaine | Intérêt pédagogique |
-|---|---|---|
-| [Vecteurs et matrices](topics/foundations/linear-algebra/vectors-matrices.qmd) | Fondements | Langage commun à de nombreuses méthodes ML |
-| [Valeurs propres et vecteurs propres](topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) | Fondements | Structure spectrale et ACP |
-| [Décomposition en valeurs singulières](topics/foundations/linear-algebra/svd.qmd) | Fondements | Approximation et ACP |
-| [Analyse en composantes principales](topics/representation/pca.qmd) | Représentation | Géométrie et statistique |
-| Biais–variance | Évaluation | Généralisation |
-| Régularisation L1/L2 | Supervisé | Géométrie et complexité |
-| Validation croisée | Évaluation | Évaluation et fuite de données |
-| K-means | Non supervisé | Mécanisme itératif |
-| Arbres de décision | Supervisé | Critères de séparation |
-| Forêts aléatoires | Ensembles | Bagging et réduction de variance |
+| Sujet | Domaine | Intérêt pédagogique | État actuel |
+|---|---|---|---|
+| [Vecteurs et matrices](topics/foundations/linear-algebra/vectors-matrices.qmd) | Fondements | Langage commun à de nombreuses méthodes ML | Brouillon — non validé |
+| [Valeurs propres et vecteurs propres](topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) | Fondements | Structure spectrale et ACP | Brouillon — non validé |
+| [Décomposition en valeurs singulières](topics/foundations/linear-algebra/svd.qmd) | Fondements | Approximation et ACP | Brouillon — non validé |
+| [Analyse en composantes principales](topics/representation/pca.qmd) | Représentation | Géométrie et statistique | Brouillon — non validé |
+| Biais–variance | Évaluation | Généralisation | Emplacement planifié — pas de leçon |
+| Régularisation L1/L2 | Supervisé | Géométrie et complexité | Emplacement planifié — pas de leçon |
+| Validation croisée | Évaluation | Évaluation et fuite de données | Emplacement planifié — pas de leçon |
+| K-means | Non supervisé | Mécanisme itératif | Emplacement planifié — pas de leçon |
+| Arbres de décision | Supervisé | Critères de séparation | Emplacement planifié — pas de leçon |
+| Forêts aléatoires | Ensembles | Bagging et réduction de variance | Emplacement planifié — pas de leçon |
+
+Seuls les quatre premiers sujets disposent actuellement de brouillons pédagogiques substantiels en français et en anglais. Ils ne sont pas validés. Les six autres entrées sont de simples emplacements prévus dans le catalogue, pas des leçons ni des chantiers actifs. Aucun nouveau sujet ou aucune nouvelle leçon ne sera développé pendant le gel de validation.
 
 [English version](../catalog.qmd)
