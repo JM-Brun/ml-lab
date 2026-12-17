@@ -99,7 +99,7 @@ A^TA v_i=\sigma_i^2v_i,
 \qquad
 AA^Tu_i=\sigma_i^2u_i.
 $$
-For centred observations-by-features data $X_c\in\mathbb R^{n\times p}$ with $n>1$, the right singular vectors are PCA directions and the nonzero sample-covariance eigenvalues are $\sigma_i^2/(n-1)$. If $p>n$, there are also $p-n$ zero covariance eigenvalues outside the thin SVD's feature directions.
+For centred observations-by-features data $X_c\in\mathbb R^{n\times p}$ with $n>1$, the right singular vectors are PCA directions and the nonzero sample-covariance eigenvalues are $\sigma_i^2/(n-1)$. Since $X_c$ is centred, $\operatorname{rank}(X_c)\le n-1$. For $p>n$, the $p\times p$ covariance therefore has at least $p-n+1$ zero eigenvalues: one or more occur among the $n$ thin-SVD values, while at least $p-n$ additional feature-space null directions are omitted by the thin SVD. Further rank deficiency can increase this count.
 
 This identity explains the theory; explicitly forming $A^TA$ is usually not the preferred numerical route because it squares the condition number.
 
