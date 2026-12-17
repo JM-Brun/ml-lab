@@ -6,28 +6,28 @@ topics:
     title: Vectors and matrices
     category: foundations
     path: topics/foundations/linear-algebra/vectors-matrices.qmd
-    status: planned
+    status: draft
     formats: [synthesis, cheat-sheet]
     tags: [linear-algebra, notation]
   - id: eigenvalues-eigenvectors
     title: Eigenvalues and eigenvectors
     category: foundations
     path: topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd
-    status: planned
+    status: draft
     formats: [synthesis, cheat-sheet]
     tags: [linear-algebra, spectral-methods]
   - id: svd
     title: Singular value decomposition
     category: foundations
     path: topics/foundations/linear-algebra/svd.qmd
-    status: planned
+    status: draft
     formats: [synthesis, cheat-sheet, comparison]
     tags: [linear-algebra, matrix-decomposition, low-rank-approximation]
   - id: pca
     title: Principal component analysis
     category: representation
     path: topics/representation/pca.qmd
-    status: planned
+    status: draft
     formats: [synthesis, cheat-sheet, comparison, interactive]
     tags: [dimensionality-reduction, projection, covariance]
   - id: bias-variance
