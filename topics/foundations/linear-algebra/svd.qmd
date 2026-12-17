@@ -23,15 +23,15 @@ $$
 where $U\in\mathbb R^{m\times m}$ and $V\in\mathbb R^{n\times n}$ are orthogonal; $\Sigma\in\mathbb R^{m\times n}$ is diagonal-shaped. Writing $q=\min(m,n)$, the singular values are conventionally ordered $\sigma_1\ge\cdots\ge\sigma_q\ge0$.
 
 The **thin/economy SVD** removes only the structurally unnecessary columns of the full factors:
-$
+$$
 A=U_q\Sigma_qV_q^T,
-$
+$$
 with $U_q\in\mathbb R^{m\times q}$, $\Sigma_q\in\mathbb R^{q\times q}$ and $V_q\in\mathbb R^{n\times q}$. It retains zero singular values when the matrix is rank-deficient.
 
 The **rank-compact SVD** retains only the $r=\operatorname{rank}(A)$ nonzero singular directions:
-$
+$$
 A=U_r\Sigma_rV_r^T,
-$
+$$
 with $U_r\in\mathbb R^{m\times r}$, $\Sigma_r\in\mathbb R^{r\times r}$ and $V_r\in\mathbb R^{n\times r}$. It is smaller than the thin SVD when $r<q$.
 For complex matrices, the corresponding factors are unitary and the decomposition is $A=U\Sigma V^*$, where $^*$ denotes conjugate transpose. Unless stated otherwise, the calculations below use real matrices.
 
