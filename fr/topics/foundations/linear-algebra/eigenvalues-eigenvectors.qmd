@@ -123,7 +123,7 @@ Les matrices de covariance sont symétriques et semi-définies positives : leurs
 
 ## 6. Lien avec l'ACP
 
-Pour des données centrées $X\in\mathbb R^{n\times p}$, la covariance empirique est $S=X^TX/(n-1)$. Ses vecteurs propres donnent les directions principales dans l'espace des variables ; ses valeurs propres mesurent la variance dans ces directions. L'ACP les ordonne par valeur propre décroissante.
+Pour des données centrées $X\in\mathbb R^{n\times p}$ avec $n\ge2$, la covariance empirique est $S=X^TX/(n-1)$. Les vecteurs propres donnent les directions dans l'espace des variables et les valeurs propres leurs variances. Ses vecteurs propres donnent les directions principales dans l'espace des variables ; ses valeurs propres mesurent la variance dans ces directions. L'ACP les ordonne par valeur propre décroissante.
 
 Le résultat dépend du centrage et de l'échelle des variables. Une variance élevée n'implique pas une utilité prédictive.
 
