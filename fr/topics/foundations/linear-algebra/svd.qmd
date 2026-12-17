@@ -148,7 +148,7 @@ Pour une matrice de données centrées $X\in\mathbb R^{n\times p}$, avec $n>1$ e
 $$
 \frac{1}{n-1}X^TX=V\frac{\Sigma^T\Sigma}{n-1}V^T.
 $$
-Les vecteurs singuliers droits sont les directions principales ; les valeurs propres de covariance valent $\sigma_i^2/(n-1)$.
+Les vecteurs singuliers droits sont les directions principales ; les valeurs propres non nulles de la covariance valent $\sigma_i^2/(n-1)$. Si $p>n$, la matrice de covariance possède $p-n$ valeurs propres nulles supplémentaires, dont les directions appartiennent à la partie de l'espace des variables qui n'est pas représentée par la SVD mince.
 
 ## 7. Calcul numérique
 
