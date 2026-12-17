@@ -69,10 +69,11 @@ Calculer directement la SVD évite de former explicitement la covariance et est 
 
 ## 5. Variance expliquée
 
-Le ratio de variance expliquée est
-$$
-\operatorname{EVR}_i=\frac{\lambda_i}{\sum_j\lambda_j}.
-$$
+Lorsque la variance totale $\sum_{j=1}^{p}\lambda_j=\operatorname{tr}(S)$ est strictement positive, le ratio de variance expliquée vaut
+$
+\operatorname{EVR}_i=\frac{\lambda_i}{\sum_{j=1}^{p}\lambda_j}.
+$
+Si toutes les variables centrées sont constantes, la variance totale est nulle et ces ratios ne sont pas définis.
 Le ratio cumulé des $k$ premières composantes est $\sum_{i=1}^k\operatorname{EVR}_i$. Un seuil de conservation est une convention, pas une loi universelle.
 
 ## 6. Hypothèses et limites
