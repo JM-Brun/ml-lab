@@ -24,7 +24,7 @@ The covariance matrix is real symmetric, so it admits an orthonormal eigenbasis.
 <details>
 <summary><strong>3 · What is the difference between scores and loadings?</strong></summary>
 
-Scores are observation coordinates in component space ($Z=X_cW_k$). Loadings describe how original variables contribute to the component directions; exact scaling conventions vary by definition and software.
+Scores are observation coordinates in component space ($Z=X_cW_k$); the columns $w_i$ of $W$ are direction coefficients. Loadings are scaled feature–component quantities, not a unique synonym for $w_i$: one common convention uses covariance loadings $\sqrt{\lambda_i}w_i$, while correlation loadings divide each entry by the feature standard deviation (when nonzero). Software conventions must be checked.
 </details>
 
 <details>
