@@ -123,7 +123,7 @@ Covariance matrices and many Hessians are symmetric. Covariance matrices are als
 
 ## 6. Connection to PCA
 
-For centred data $X\in\mathbb R^{n\times p}$ with $n\ge2$, the sample covariance is $S=X^TX/(n-1)$. The eigenvectors give feature-space directions and the eigenvalues give their variances. Its eigenvectors give orthogonal feature-space directions; its eigenvalues give variance along those directions. PCA orders these directions by decreasing eigenvalue.
+For centred data $X\in\mathbb R^{n\times p}$ with $n\ge2$, the sample covariance is $S=X^TX/(n-1)$. The eigenvectors give feature-space directions and the eigenvalues give their variances. PCA orders these directions by decreasing eigenvalue.
 
 The result depends on centring and feature scaling. High variance does not imply predictive usefulness.
 
