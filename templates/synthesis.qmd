@@ -1,55 +1,60 @@
 ---
 title: "Synthesis — topic title"
+lang: en
 ---
 
 ::: {.callout-note}
-**Learning objective** — State what the reader should be able to explain, derive or decide after this page.
+**Learning objective** — State what the reader should be able to explain, derive or decide after this page. Make it observable and specific.
 :::
+
+## Scope and prerequisites
+
+Define the scope, intended level and knowledge genuinely needed to follow the page. Separate prerequisites from useful background.
 
 ## 1. The problem
 
-What problem does the concept or method solve? Why is it needed?
+What problem does the concept or method solve? Why is it needed? Identify the setting and the object being modelled.
 
 ## 2. Intuition
 
-Give the simplest faithful mental model. State where the intuition stops being valid.
+Give the simplest faithful mental model. State where the intuition stops being valid; do not let an analogy replace the definition.
 
 ## 3. Visual mechanism
 
-Use a diagram, geometry, animation or interactive view only when it clarifies a transformation, dependency or trade-off. Caption every figure.
+Use a diagram, geometry, animation or interactive view only when it clarifies a transformation, dependency or trade-off. Caption every figure and explain its conventions in the text.
 
 ## 4. Formal definition
 
-Define notation, dimensions, objects and conventions before using them.
+Define notation, dimensions, domains and conventions before using them. State whether vectors are columns or rows and distinguish transpose from conjugate transpose where relevant.
 
 ## 5. Mathematical formulation
 
-Present the objective, assumptions and derivation at the level required to understand the method. Distinguish equivalent formulations from approximations.
+Present the objective, assumptions and derivation at the level required to understand the method. Distinguish equivalent formulations, approximations and numerical procedures.
 
 ## 6. Algorithm or mechanism
 
-Explain the steps and what each step changes.
+Explain the steps and what each step changes. State stopping criteria or computational choices when they affect the result.
 
 ## 7. Worked example
 
-Use a small example that exposes the mechanism. Label it as illustrative, not universal.
+Use a small example that exposes the mechanism. Show enough intermediate steps to verify the result. Label it as illustrative, not universal.
 
 ## 8. Assumptions and limitations
 
-State sensitivity, failure cases, edge conditions and interpretation constraints.
+State sensitivity, failure cases, edge conditions, identifiability issues and interpretation constraints. Distinguish mathematical guarantees from empirical tendencies.
 
 ## 9. Related methods
 
-Compare alternatives and explain when the choice changes.
+Compare alternatives on the same problem and explain when the choice changes.
 
 ## 10. Practical interpretation
 
-Explain what outputs mean, how to diagnose a result and what not to conclude.
+Explain what outputs mean, how to diagnose a result and what not to conclude. Include data preprocessing or evaluation caveats when material.
 
 ## 11. Recall
 
-End with key ideas and questions for active retrieval.
+End with a compact set of key ideas and questions for active retrieval. Avoid duplicating the separate flashcard resource.
 
-## References
+## References and provenance
 
-List sources with enough bibliographic detail and links to verify the claims.
+Cite sources close to substantive claims where possible. Give enough bibliographic detail to verify them; distinguish primary sources, authoritative references and pedagogical inspirations.

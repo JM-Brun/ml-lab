@@ -1,10 +1,11 @@
 ---
 title: "Comparison — topic A vs topic B"
+lang: en
 ---
 
-## Shared problem
+## Shared problem and comparison setting
 
-What do the methods have in common, and what decision are they intended to support?
+What do the methods have in common, and what decision are they intended to support? Fix the task, data conditions and evaluation setting before comparing them.
 
 ## Side-by-side comparison
 
@@ -13,20 +14,23 @@ What do the methods have in common, and what decision are they intended to suppo
 | Objective | | |
 | Core mechanism | | |
 | Assumptions | | |
+| Data requirements | | |
 | Main strengths | | |
 | Main limitations | | |
 | Computational profile | | |
 | Interpretability | | |
 | Typical failure modes | | |
 
+Compare like with like: distinguish theoretical properties from empirical observations, and report the conditions under which a computational or performance claim holds.
+
 ## The decisive distinction
 
-Explain the differences that most affect method choice.
+Explain the differences that most affect method choice. Avoid superficial feature lists.
 
 ## When to choose which
 
-Use conditional guidance, not a universal ranking.
+Use conditional guidance tied to the task, data, constraints and evaluation objective—not a universal ranking. State when the evidence is insufficient to prefer either method.
 
 ## Sources and qualifications
 
-Trace substantive comparisons to sources and identify context-dependent claims.
+Trace substantive comparisons to sources. Identify context-dependent claims, incompatible assumptions and differences in experimental protocol.

@@ -1,5 +1,6 @@
 ---
 title: "Cheat sheet — topic title"
+lang: en
 ---
 
 # At a glance
@@ -7,26 +8,31 @@ title: "Cheat sheet — topic title"
 **Purpose:**  
 **Core idea:**  
 **Use when:**  
-**Avoid or qualify when:**
+**Avoid or qualify when:**  
+**Prerequisites:**  
 
 ## Essential notation
 
 | Symbol | Meaning | Dimensions / domain |
 |---|---|---|
 
+Define conventions that could change the formula (for example, sample versus population variance).
+
 ## Core equations
 
-State each equation with its assumptions and define every symbol.
+State each equation with its assumptions and define every symbol. Include dimensions or domain constraints where they prevent ambiguity. Keep derivations in the synthesis page.
 
 ## Mechanism in one diagram
 
-One compact visual with a caption explaining what it encodes.
+One compact visual with a caption explaining what it encodes. Do not use a decorative image.
 
 ## Procedure
 
 1. 
 2. 
 3. 
+
+Keep only the steps needed to apply or recognise the method.
 
 ## Assumptions and limits
 
@@ -38,9 +44,11 @@ One compact visual with a caption explaining what it encodes.
 | Do not confuse | Distinction |
 |---|---|
 
+Prioritise errors that change interpretation or implementation.
+
 ## Related concepts
 
-Link prerequisites, alternatives and extensions.
+Link prerequisites, alternatives and extensions; label the relationship rather than implying every link is a prerequisite.
 
 ## Sources
 
