@@ -57,10 +57,11 @@ Computing SVD directly avoids explicitly forming the covariance matrix and is of
 
 ## 5. Explained variance
 
-The explained-variance ratio is
-$$
-\operatorname{EVR}_i=\frac{\lambda_i}{\sum_j\lambda_j}.
-$$
+When total variance $\sum_{j=1}^{p}\lambda_j=\operatorname{tr}(S)$ is positive, the explained-variance ratio is
+$
+\operatorname{EVR}_i=\frac{\lambda_i}{\sum_{j=1}^{p}\lambda_j}.
+$
+If every centred feature is constant, total variance is zero and these ratios are undefined.
 The cumulative ratio for the first $k$ components is $\sum_{i=1}^k\operatorname{EVR}_i$. A threshold is a convention, not a universal law.
 
 ## 6. Assumptions and limitations
