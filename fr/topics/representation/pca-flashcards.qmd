@@ -43,7 +43,7 @@ Non. L'ACP est non supervisée et optimise la variance / l'erreur quadratique de
 <details>
 <summary><strong>6 · Pourquoi la standardisation n'est-elle pas automatique ?</strong></summary>
 
-Elle modifie la géométrie en changeant le poids des variables. Elle est pertinente si les différences d'échelle sont parasites, mais peut être trompeuse si unités et amplitudes portent une information relative utile.
+Elle modifie la géométrie en changeant le poids des variables. Elle est pertinente si les différences d'échelle sont parasites, mais peut être trompeuse si unités et amplitudes portent une information relative utile. Une variable constante a un écart-type nul : elle doit être traitée avant une standardisation par division par l'écart-type.
 </details>
 
 <details>
