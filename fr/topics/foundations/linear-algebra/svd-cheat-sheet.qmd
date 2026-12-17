@@ -121,3 +121,5 @@ Cette identité explique la théorie ; former explicitement $A^TA$ n'est génér
 
 
 [Exercices appliqués](applied-exercises.qmd)
+
+[English version](../../../../topics/foundations/linear-algebra/svd-cheat-sheet.qmd)
