@@ -60,7 +60,7 @@ For an eigenvalue, $1\leq \dim E_\lambda\leq$ its algebraic multiplicity.
 
 <details><summary><strong>11 · Can a real matrix have complex eigenvalues?</strong></summary>
 
-Yes. Non-real eigenvalues occur in conjugate pairs for real matrices; real eigenvectors are not guaranteed.
+Yes. Non-real eigenvalues occur in conjugate pairs for real matrices. An eigenvector associated with a non-real eigenvalue cannot be a nonzero real vector.
 </details>
 
 <details><summary><strong>12 · What does a negative real eigenvalue do?</strong></summary>
