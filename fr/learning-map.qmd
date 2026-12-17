@@ -9,10 +9,10 @@ Cette carte n'est pas un programme rigide. Elle distingue les prérequis réels 
 
 ## Premier parcours mathématique
 
-1. [Vecteurs et matrices](topics/foundations/linear-algebra/vectors-matrices.qmd) — vecteurs, bases, applications linéaires, sous-espaces et rang.
-2. [Valeurs propres et vecteurs propres](topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) — directions invariantes et structure spectrale.
-3. [Décomposition en valeurs singulières](topics/foundations/linear-algebra/svd.qmd) — factorisation orthogonale des matrices rectangulaires et approximation de rang faible.
-4. [Analyse en composantes principales](topics/representation/pca.qmd) — projection maximisant la variance, reliée à la diagonalisation de la covariance et à la SVD des données.
+1. [Vecteurs et matrices](../topics/foundations/linear-algebra/vectors-matrices.qmd) — vecteurs, bases, applications linéaires, sous-espaces et rang.
+2. [Valeurs propres et vecteurs propres](../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) — directions invariantes et structure spectrale.
+3. [Décomposition en valeurs singulières](../topics/foundations/linear-algebra/svd.qmd) — factorisation orthogonale des matrices rectangulaires et approximation de rang faible.
+4. [Analyse en composantes principales](../topics/representation/pca.qmd) — projection maximisant la variance, reliée à la diagonalisation de la covariance et à la SVD des données.
 
 Ces dépendances sont utiles, mais ne sont pas toutes des prérequis absolus : l'ACP peut être introduite géométriquement avant une dérivation spectrale complète. La SVD constitue un pont mathématique et numérique général.
 
