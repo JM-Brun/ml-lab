@@ -3,8 +3,27 @@ name: Publish Quarto site
 on:
   push:
     branches: [main]
+    paths:
+      - '**.qmd'
+      - '**.yml'
+      - '**.yaml'
+      - '**.scss'
+      - '**.css'
+      - 'assets/**'
+      - 'templates/**'
+      - 'registry/**'
   pull_request:
     branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths:
+      - '**.qmd'
+      - '**.yml'
+      - '**.yaml'
+      - '**.scss'
+      - '**.css'
+      - 'assets/**'
+      - 'templates/**'
+      - 'registry/**'
   workflow_dispatch:
 
 permissions:
@@ -12,12 +31,17 @@ permissions:
   pages: write
   id-token: write
 
+# Isolate each PR's render from other PRs and from main deployments.
+# New commits supersede an in-flight render only on the same PR.
 concurrency:
-  group: pages
+  group: pages-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 jobs:
   build:
+    # Draft PRs are intentionally not rendered. The ready_for_review event
+    # renders the latest head once the author marks the PR ready.
+    if: github.event_name != 'pull_request' || github.event.pull_request.draft == false
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
