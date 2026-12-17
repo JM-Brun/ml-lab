@@ -151,7 +151,7 @@ $$
 \frac{1}{n-1}X^TX
 =V\frac{\Sigma^T\Sigma}{n-1}V^T.
 $$
-The right singular vectors are principal directions; the nonzero covariance eigenvalues are $\sigma_i^2/(n-1)$. If $p>n$, the covariance matrix has an additional $p-n$ zero eigenvalues whose directions lie in the part of feature space not represented by the thin SVD.
+The right singular vectors are principal directions; the nonzero covariance eigenvalues are $\sigma_i^2/(n-1)$. Because $X$ is centred, $\operatorname{rank}(X)\le n-1$. Thus, when $p>n$, the $p\times p$ sample covariance has at least $p-n+1$ zero eigenvalues: at least one zero singular value is already among the $n$ thin-SVD values, and the remaining $p-n$ feature-space null directions are omitted by the thin SVD. The count can be larger if $X$ has further rank deficiency.
 
 ## 7. Numerical computation
 
