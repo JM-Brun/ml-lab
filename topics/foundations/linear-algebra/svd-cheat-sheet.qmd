@@ -1,11 +1,11 @@
 ---
+lang: en
 title: "SVD — visual cheat sheet"
 subtitle: "Every matrix as orthogonal change of coordinates, scaling and low-rank structure"
-lang: en
 ---
 
 ::: {.callout-warning}
-**Status: pedagogical draft.** Original synthesis; the source shortlist remains under review in [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788).
+**Status: pedagogical draft.** Original synthesis; source curation is recorded in the project registry. Independent mathematical and pedagogical review remains open.
 :::
 
 ::: {.callout-tip .key-takeaway}
@@ -61,11 +61,13 @@ Thus the map first swaps the input axes, stretches the first resulting coordinat
 
 ## Full, thin and rank-compact are different conventions
 
-| Form | Dimensions ($m\times n$, rank $r$) | Purpose |
-|---|---|---|
-| Full SVD | $U:m\times m,\;V:n\times n$ | Complete orthogonal bases |
-| Thin / economy SVD | Keep $q=\min(m,n)$ columns | Reduce storage without discarding the full singular spectrum |
-| Rank-compact SVD | Keep only $r$ nonzero singular directions | Minimal exact factorisation for exact rank $r$ |
+| Form | $U$ | $\Sigma$ | $V$ | Purpose |
+|---|---:|---:|---:|---|
+| Full SVD | $m\times m$ | $m\times n$ | $n\times n$ | Complete orthogonal bases, including null-space directions |
+| Thin / economy SVD | $m\times q$ | $q\times q$ | $n\times q$ | Keep all $q=\min(m,n)$ singular values, including zeros |
+| Rank-compact SVD | $m\times r$ | $r\times r$ | $n\times r$ | Keep only the $r$ strictly positive singular values |
+
+Here $r=\operatorname{rank}(A)\le q$. The dimensions make the distinction explicit: economy SVD preserves the full singular-value list, whereas rank-compact SVD removes zero singular directions. For a wide matrix ($m<n$), the full $V$ also contains $n-m$ additional right-null-space directions beyond the $q$ singular-value slots.
 
 In floating-point computation, exact rank is often replaced by **numerical rank**, defined using a tolerance. Truncated SVD keeps only the leading $k$ directions, intentionally approximating the matrix.
 
@@ -98,7 +100,7 @@ A^TA v_i=\sigma_i^2v_i,
 \qquad
 AA^Tu_i=\sigma_i^2u_i.
 $$
-For centred observations-by-features data $X_c$, the right singular vectors are PCA directions and sample-covariance eigenvalues are $\sigma_i^2/(n-1)$.
+For centred observations-by-features data $X_c\in\mathbb R^{n\times p}$ with $n>1$, the right singular vectors are PCA directions and the nonzero sample-covariance eigenvalues are $\sigma_i^2/(n-1)$. Since $X_c$ is centred, $\operatorname{rank}(X_c)\le n-1$. For $p>n$, the $p\times p$ covariance therefore has at least $p-n+1$ zero eigenvalues: one or more occur among the $n$ thin-SVD values, while at least $p-n$ additional feature-space null directions are omitted by the thin SVD. Further rank deficiency can increase this count.
 
 This identity explains the theory; explicitly forming $A^TA$ is usually not the preferred numerical route because it squares the condition number.
 
