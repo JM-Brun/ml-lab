@@ -30,7 +30,7 @@ Scores are observation coordinates in component space ($Z=X_cW_k$); the columns 
 <details>
 <summary><strong>4 · How are PCA eigenvalues related to singular values?</strong></summary>
 
-For $X_c=U\Sigma V^T$ and sample covariance $S=X_c^TX_c/(n-1)$, $\lambda_i=\sigma_i^2/(n-1)$. Columns of $V$ are principal directions.
+Assume $n\ge2$ and let $r=\operatorname{rank}(X_c)$. For the $r$ positive eigenvalues of $S=X_c^TX_c/(n-1)$, $\lambda_i=\sigma_i^2/(n-1)$; the remaining $p-r$ eigenvalues of the $p\times p$ covariance matrix are zero. If $p>n$, a thin SVD omits $p-n$ additional feature-space null directions.
 </details>
 
 <details>
