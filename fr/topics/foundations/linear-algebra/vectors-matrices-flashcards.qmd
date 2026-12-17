@@ -5,7 +5,7 @@ lang: fr
 ---
 
 ::: {.callout-warning}
-**Statut : brouillon pédagogique.** Ces cartes complètent l'explication détaillée ; les sources sont suivies dans Wiki Knowledge PR #789.
+**Statut : brouillon pédagogique.** Ces cartes complètent l'explication détaillée ; la curation des sources est consignée dans Wiki Knowledge PR #789, fusionnée. Les revues mathématique et pédagogique indépendantes restent ouvertes.
 :::
 
 <details><summary><strong>1 · Que représente une matrice m × n ?</strong></summary>

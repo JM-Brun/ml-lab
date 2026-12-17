@@ -5,7 +5,7 @@ lang: en
 ---
 
 ::: {.callout-warning}
-**Status: pedagogical draft.** Cards complement the full explanation; source review is tracked in Wiki Knowledge PR #789.
+**Status: pedagogical draft.** Cards complement the full explanation; source curation is recorded in merged Wiki Knowledge PR #789. Independent mathematical and pedagogical review remains open.
 :::
 
 <details><summary><strong>1 · What does an m × n matrix represent?</strong></summary>

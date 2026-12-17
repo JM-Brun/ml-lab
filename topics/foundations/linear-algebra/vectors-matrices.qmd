@@ -5,7 +5,7 @@ lang: en
 ---
 
 ::: {.callout-warning}
-**Status: pedagogical draft.** This is a substantive learning sheet, not yet a validated release. Mathematical review remains open. Its pedagogical source shortlist was curated in [Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789).
+**Status: pedagogical draft.** This is a substantive learning sheet, not yet a validated release. Mathematical review remains open. Its pedagogical source shortlist was curated and ingested through [merged Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789); independent mathematical and pedagogical review remains open.
 :::
 
 ## Revision artefacts

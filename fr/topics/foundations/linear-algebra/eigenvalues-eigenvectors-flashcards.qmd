@@ -5,7 +5,7 @@ lang: fr
 ---
 
 ::: {.callout-warning}
-**Statut : brouillon pédagogique.** La revue des sources est suivie dans Wiki Knowledge PR #788.
+**Statut : brouillon pédagogique.** La curation des sources est consignée dans le registre du projet ; les revues mathématique et pédagogique indépendantes restent ouvertes.
 :::
 
 <details><summary><strong>1 · Quand v est-il un vecteur propre de A ?</strong></summary>

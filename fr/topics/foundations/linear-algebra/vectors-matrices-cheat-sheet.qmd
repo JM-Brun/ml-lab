@@ -5,7 +5,7 @@ lang: fr
 ---
 
 ::: {.callout-warning}
-**Statut : brouillon pédagogique.** Synthèse originale ; la sélection de sources est encore en revue dans [Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789).
+**Statut : brouillon pédagogique.** Synthèse originale ; la curation des sources est consignée dans [Wiki Knowledge PR #789, fusionnée](https://github.com/JM-Brun/wiki-knowledge/pull/789). Les revues mathématique et pédagogique indépendantes restent ouvertes.
 :::
 
 ::: {.callout-tip .key-takeaway}

@@ -79,7 +79,7 @@ PCA describes variation around the mean. Without centring, the leading direction
 <details>
 <summary><strong>12 · What does an explained-variance ratio measure?</strong></summary>
 
-For component $i$, it is $\lambda_i/\sum_j\lambda_j$: the fraction of total variance represented by that component.
+For component $i$, it is $\lambda_i/\sum_j\lambda_j$ when total variance is positive: the fraction of total variance represented by that component. If all centred features are constant, the denominator is zero and the ratio is undefined.
 </details>
 
 <details>

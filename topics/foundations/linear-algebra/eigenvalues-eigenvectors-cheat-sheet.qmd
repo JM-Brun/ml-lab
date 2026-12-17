@@ -4,7 +4,7 @@ subtitle: "Invariant directions, spectral structure and what eigenvalues actuall
 ---
 
 ::: {.callout-warning}
-**Status: pedagogical draft.** Original synthesis; the source shortlist remains under review in [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788).
+**Status: pedagogical draft.** Original synthesis; source curation is recorded in the project registry. Independent mathematical and pedagogical review remains open.
 :::
 
 ::: {.callout-tip .key-takeaway}

@@ -80,7 +80,7 @@ L'ACP décrit la variation autour de la moyenne. Sans centrage, la première dir
 <details>
 <summary><strong>12 · Que mesure un ratio de variance expliquée ?</strong></summary>
 
-Pour la composante $i$, il vaut $\lambda_i/\sum_j\lambda_j$ : la fraction de la variance totale représentée par cette composante.
+Pour la composante $i$, il vaut $\lambda_i/\sum_j\lambda_j$ lorsque la variance totale est positive : la fraction de variance totale représentée par cette composante. Si toutes les variables centrées sont constantes, le dénominateur est nul et le ratio est indéfini.
 </details>
 
 <details>

@@ -7,28 +7,28 @@ topics:
     category: foundations
     path: topics/foundations/linear-algebra/vectors-matrices.qmd
     status: draft
-    formats: [synthesis, cheat-sheet]
+    formats: [synthesis, cheat-sheet, flashcards, applied-exercises]
     tags: [linear-algebra, notation]
   - id: eigenvalues-eigenvectors
     title: Eigenvalues and eigenvectors
     category: foundations
     path: topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd
     status: draft
-    formats: [synthesis, cheat-sheet]
+    formats: [synthesis, cheat-sheet, flashcards, applied-exercises, comparison]
     tags: [linear-algebra, spectral-methods]
   - id: svd
     title: Singular value decomposition
     category: foundations
     path: topics/foundations/linear-algebra/svd.qmd
     status: draft
-    formats: [synthesis, cheat-sheet, comparison]
+    formats: [synthesis, cheat-sheet, flashcards, applied-exercises, comparison]
     tags: [linear-algebra, matrix-decomposition, low-rank-approximation]
   - id: pca
     title: Principal component analysis
     category: representation
     path: topics/representation/pca.qmd
     status: draft
-    formats: [synthesis, cheat-sheet, comparison, interactive]
+    formats: [synthesis, cheat-sheet, flashcards, applied-exercises, comparison]
     tags: [dimensionality-reduction, projection, covariance]
   - id: bias-variance
     title: Bias–variance trade-off

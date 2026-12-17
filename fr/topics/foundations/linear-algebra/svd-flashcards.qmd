@@ -5,7 +5,7 @@ lang: fr
 ---
 
 ::: {.callout-warning}
-**Statut : brouillon pédagogique.** La revue des sources est suivie dans Wiki Knowledge PR #788.
+**Statut : brouillon pédagogique.** La curation des sources est consignée dans le registre du projet ; les revues mathématique et d'analyse numérique indépendantes restent ouvertes.
 :::
 
 <details><summary><strong>1 · Quel est le sens géométrique de A = UΣVᵀ ?</strong></summary>

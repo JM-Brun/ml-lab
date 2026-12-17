@@ -5,7 +5,7 @@ lang: en
 ---
 
 ::: {.callout-warning}
-**Status: pedagogical draft.** Original synthesis; the source shortlist remains under review in [Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789).
+**Status: pedagogical draft.** Original synthesis; source curation is recorded in merged [Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789). Independent mathematical and pedagogical review remains open.
 :::
 
 ::: {.callout-tip .key-takeaway}

@@ -4,7 +4,7 @@ subtitle: "Active recall on geometry, singular values, rank and approximation"
 ---
 
 ::: {.callout-warning}
-**Status: pedagogical draft.** Source review is tracked in Wiki Knowledge PR #788.
+**Status: pedagogical draft.** Source curation is recorded in the project registry; independent mathematical and numerical-analysis review remains open.
 :::
 
 <details><summary><strong>1 · What is the geometric meaning of A = UΣVᵀ?</strong></summary>
