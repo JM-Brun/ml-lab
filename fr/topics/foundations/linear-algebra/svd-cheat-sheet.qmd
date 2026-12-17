@@ -102,7 +102,7 @@ A^TAv_i=\sigma_i^2v_i,
 \qquad
 AA^Tu_i=\sigma_i^2u_i.
 $$
-Pour des données centrées $X_c\in\mathbb R^{n\times p}$ (observations en lignes, $n>1$), les vecteurs singuliers droits sont les directions de l'ACP et les valeurs propres non nulles de la covariance empirique valent $\sigma_i^2/(n-1)$. Si $p>n$, il existe aussi $p-n$ valeurs propres nulles hors des directions des variables représentées par la SVD mince.
+Pour des données centrées $X_c\in\mathbb R^{n\times p}$ (observations en lignes, $n>1$), les vecteurs singuliers droits sont les directions de l'ACP et les valeurs propres non nulles de la covariance empirique valent $\sigma_i^2/(n-1)$. Comme $X_c$ est centrée, $\operatorname{rang}(X_c)\le n-1$. Pour $p>n$, la covariance ($p\times p$) possède donc au moins $p-n+1$ valeurs propres nulles : une valeur singulière nulle au moins figure parmi les $n$ valeurs de la SVD mince, tandis qu'au moins $p-n$ directions supplémentaires du noyau dans l'espace des variables sont omises par cette SVD. Une déficience de rang supplémentaire peut augmenter ce nombre.
 
 Cette identité explique la théorie ; former explicitement $A^TA$ n'est généralement pas la meilleure méthode numérique, car cela élève au carré le conditionnement.
 
