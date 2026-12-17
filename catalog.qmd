@@ -21,17 +21,17 @@ The catalogue is organised by a topic's **primary learning domain**. Cross-cutti
 
 The first set is deliberately small. It tests the editorial model across mathematical foundations, statistical learning, evaluation and practical algorithms.
 
-| Topic | Domain | Rationale |
-|---|---|---|
-| [Vectors and matrices](topics/foundations/linear-algebra/vectors-matrices.qmd) | Foundations | Shared language for most ML methods |
-| [Eigenvalues and eigenvectors](topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) | Foundations | Spectral interpretation and PCA |
-| [Singular value decomposition](topics/foundations/linear-algebra/svd.qmd) | Foundations | Bridge between linear algebra, approximation and PCA |
-| [Principal component analysis](topics/representation/pca.qmd) | Representation | Strong geometric and statistical visualisation candidate |
-| [Bias–variance trade-off](topics/model-evaluation/bias-variance.qmd) | Evaluation | Core reasoning about generalisation |
-| [L1 and L2 regularisation](topics/supervised-learning/regularisation-l1-l2.qmd) | Supervised | Connects geometry, optimisation and model complexity |
-| [Cross-validation](topics/model-evaluation/cross-validation.qmd) | Evaluation | Essential evaluation protocol and leakage risks |
-| [K-means](topics/unsupervised-learning/k-means.qmd) | Unsupervised | Clear iterative mechanism and geometric assumptions |
-| [Decision trees](topics/supervised-learning/decision-trees.qmd) | Supervised | Interpretable model with explicit splitting criteria |
-| [Random forests](topics/ensemble-learning/random-forests.qmd) | Ensemble | Introduces bagging and variance reduction |
+| Topic | Domain | Rationale | Current state |
+|---|---|---|---|
+| [Vectors and matrices](topics/foundations/linear-algebra/vectors-matrices.qmd) | Foundations | Shared language for most ML methods | Draft — not validated |
+| [Eigenvalues and eigenvectors](topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) | Foundations | Spectral interpretation and PCA | Draft — not validated |
+| [Singular value decomposition](topics/foundations/linear-algebra/svd.qmd) | Foundations | Bridge between linear algebra, approximation and PCA | Draft — not validated |
+| [Principal component analysis](topics/representation/pca.qmd) | Representation | Geometric and statistical representation | Draft — not validated |
+| Bias–variance trade-off | Evaluation | Core reasoning about generalisation | Planned placeholder — no lesson |
+| L1 and L2 regularisation | Supervised | Connects geometry, optimisation and model complexity | Planned placeholder — no lesson |
+| Cross-validation | Evaluation | Essential evaluation protocol and leakage risks | Planned placeholder — no lesson |
+| K-means | Unsupervised | Clear iterative mechanism and geometric assumptions | Planned placeholder — no lesson |
+| Decision trees | Supervised | Interpretable model with explicit splitting criteria | Planned placeholder — no lesson |
+| Random forests | Ensemble | Introduces bagging and variance reduction | Planned placeholder — no lesson |
 
-The four linear-algebra and PCA pages now contain substantive pedagogical drafts and compact revision tables. They remain explicitly marked as drafts pending mathematical and documentary review; the remaining pilot links are planned locations.
+Only the first four topics currently have substantive bilingual pedagogical drafts. They remain unvalidated. The other six entries are placeholders in the catalogue, not lessons or active work items. No new topic or lesson is being developed during the validation freeze.
