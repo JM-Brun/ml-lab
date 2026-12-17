@@ -116,3 +116,5 @@ The two invariant lines are perpendicular. The first is stretched by 3; the seco
 
 
 [Applied exercises](applied-exercises.qmd)
+
+[Français](../../../fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors-cheat-sheet.qmd)
