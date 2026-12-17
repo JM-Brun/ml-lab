@@ -1,44 +1,35 @@
 ---
-title: "Machine learning, understood and visualised"
+title: "ML Lab — comprendre et visualiser le machine learning"
+lang: fr
 ---
 
-# Learn the mechanism, not just the formula
+# Comprendre les mécanismes, pas seulement les formules
 
-[Français](fr/index.qmd) · English
-
-ML Lab is a structured collection of visual learning resources for machine learning. Each topic connects intuition, mathematics, algorithmic mechanics and practical interpretation.
+ML Lab rassemble des ressources pédagogiques pour comprendre le machine learning en reliant intuition, mathématiques, mécanismes algorithmiques et interprétation pratique.
 
 ::: {.callout-note}
-**Editorial standard.** A formula without its assumptions is incomplete; a visual without an explanatory purpose is decoration; a summary without traceable references is not a reliable learning resource.
+**Exigence scientifique.** Une formule doit préciser ses objets et ses hypothèses ; un schéma doit expliquer un mécanisme ; une affirmation doit pouvoir être reliée à une référence vérifiable. Les simplifications pédagogiques et leurs limites doivent rester explicites.
 :::
 
-## Start with the mathematical foundations
+## Commencer par les fondements
 
-::: {.callout-tip .key-takeaway}
-**The learning loop:** intuition → formal model → worked example → limits → retrieval practice. Visuals must explain a mechanism, not merely decorate a page.
-:::
+Le parcours initial relie quatre notions mathématiques qui interviennent dans de nombreuses méthodes de machine learning :
 
-The first learning sequence is now available as pedagogical drafts:
+1. [Vecteurs et matrices](fr/topics/foundations/linear-algebra/vectors-matrices.qmd) — représenter des données et des transformations linéaires.
+2. [Valeurs propres et vecteurs propres](fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) — comprendre les directions invariantes et la structure spectrale.
+3. [Décomposition en valeurs singulières (SVD)](fr/topics/foundations/linear-algebra/svd.qmd) — factoriser une application linéaire et construire des approximations de rang faible.
+4. [Analyse en composantes principales (ACP)](fr/topics/representation/pca.qmd) — réduire la dimension en explicitant le rôle de la variance et de la projection.
 
-- [Vectors and matrices](topics/foundations/linear-algebra/vectors-matrices.qmd)
-- [Eigenvalues and eigenvectors](topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
-- [Singular value decomposition](topics/foundations/linear-algebra/svd.qmd)
-- [Principal component analysis](topics/representation/pca.qmd)
+Ces fiches constituent des brouillons pédagogiques enrichis. Elles ne doivent pas être considérées comme validées tant que les revues mathématique, pédagogique et documentaire ne sont pas terminées.
 
-Each page includes a synthesis, a compact revision table, limitations and a curated list of pedagogical inspirations. Draft status is visible on each page.
+## Explorer et apprendre
 
-## Explore the library
+- [Parcourir le catalogue](fr/catalog.qmd) pour découvrir les sujets par domaine.
+- [Suivre la carte des apprentissages](fr/learning-map.qmd) pour distinguer prérequis, prolongements et rapprochements conceptuels.
+- Depuis chaque fiche, retrouver les supports associés : synthèse, fiche de révision, cartes de rappel et exercices lorsqu'ils sont disponibles.
 
-- [Browse topics](catalog.qmd) by domain and maturity.
-- [Follow the learning map](learning-map.qmd) to understand conceptual dependencies.
-- Use synthesis sheets to build understanding, cheat sheets to revise, flashcards to practise retrieval and comparisons to distinguish related methods.
+## Périmètre du laboratoire
 
-## How a topic is built
+ML Lab couvre le machine learning au sens large : fondements mathématiques et statistiques, représentation, apprentissage supervisé et non supervisé, méthodes ensemblistes, deep learning et évaluation. Les contenus spécifiquement consacrés aux grands modèles de langage sont principalement publiés dans [LLM Lab](https://jm-brun.github.io/llm-lab/).
 
-Research and source comparison are conducted in the private Wiki Knowledge repository. ML Lab publishes the validated pedagogical synthesis, with references and limitations visible to readers.
-
-A topic is published only after mathematical, pedagogical and documentary review. Planned and draft topics are not presented as validated knowledge.
-
-## Scope
-
-The library spans mathematical foundations, statistical learning, representation and dimensionality reduction, supervised and unsupervised learning, ensemble methods, deep learning, evaluation and advanced paradigms. LLM-specific material belongs primarily in [LLM Lab](https://github.com/JM-Brun/llm-lab).
+Les recherches documentaires, la comparaison des sources et la provenance détaillée restent dans le dépôt privé Wiki Knowledge. ML Lab publie les synthèses pédagogiques destinées aux lecteurs.

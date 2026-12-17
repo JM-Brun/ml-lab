@@ -1,0 +1,35 @@
+---
+title: "ML Lab — machine learning, understood and visualised"
+lang: en
+---
+
+# Learn the mechanism, not just the formula
+
+ML Lab is a structured collection of visual learning resources for machine learning. Each topic connects intuition, mathematics, algorithmic mechanics and practical interpretation.
+
+::: {.callout-note}
+**Scientific standard.** A formula must define its objects and assumptions; a diagram must explain a mechanism; a claim must be traceable to a verifiable reference. Pedagogical simplifications and their limits must remain explicit.
+:::
+
+## Start with the foundations
+
+The initial learning sequence connects four mathematical topics used across machine learning:
+
+1. [Vectors and matrices](../topics/foundations/linear-algebra/vectors-matrices.qmd) — represent data and linear transformations.
+2. [Eigenvalues and eigenvectors](../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) — understand invariant directions and spectral structure.
+3. [Singular value decomposition (SVD)](../topics/foundations/linear-algebra/svd.qmd) — factor linear maps and construct low-rank approximations.
+4. [Principal component analysis (PCA)](../topics/representation/pca.qmd) — reduce dimensionality while making the role of variance and projection explicit.
+
+These are developed pedagogical drafts. They should not be treated as validated until mathematical, pedagogical and documentary reviews are complete.
+
+## Explore and learn
+
+- [Browse the topic catalogue](../catalog.qmd) to discover subjects by domain.
+- [Follow the learning map](../learning-map.qmd) to distinguish prerequisites, extensions and conceptual connections.
+- Each topic links to associated resources where available: synthesis, revision sheet, retrieval cards and exercises.
+
+## Scope
+
+ML Lab covers machine learning broadly: mathematical and statistical foundations, representation, supervised and unsupervised learning, ensemble methods, deep learning and evaluation. Material specifically about large language models is primarily published in [LLM Lab](https://jm-brun.github.io/llm-lab/).
+
+Source research, comparison and detailed provenance remain in the private Wiki Knowledge repository. ML Lab publishes the pedagogical syntheses for readers.
