@@ -122,5 +122,3 @@ This identity explains the theory; explicitly forming $A^TA$ is usually not the 
 
 
 [Applied exercises](applied-exercises.qmd)
-
-[Français](../../../fr/topics/foundations/linear-algebra/svd-cheat-sheet.qmd)
