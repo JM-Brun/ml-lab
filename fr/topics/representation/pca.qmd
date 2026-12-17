@@ -90,7 +90,7 @@ Le ratio cumulé des $k$ premières composantes est $\sum_{i=1}^k\operatorname{E
 ## 7. Démarche fiable
 
 1. Examiner unités, valeurs manquantes et valeurs aberrantes.
-2. Choisir centrage et mise à l'échelle selon le sens des mesures.
+2. Choisir centrage et mise à l'échelle selon le sens des mesures ; traiter les variables constantes avant toute standardisation fondée sur la variance.
 3. En évaluation prédictive, ajuster l'ACP sur les seules données d'entraînement.
 4. Examiner scree plot et variance expliquée cumulée.
 5. Interpréter loadings et scores, pas seulement le pourcentage conservé.
