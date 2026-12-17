@@ -42,7 +42,7 @@ No. PCA is unsupervised and optimises variance / squared reconstruction, not pre
 <details>
 <summary><strong>6 · Why is feature standardisation not automatic?</strong></summary>
 
-It changes the geometry by changing feature weights. It is appropriate when scale differences are nuisance effects, but may be misleading when units and magnitudes carry meaningful relative information.
+It changes the geometry by changing feature weights. It is appropriate when scale differences are nuisance effects, but may be misleading when units and magnitudes carry meaningful relative information. A constant feature has zero standard deviation and must be handled before standardising by division by the standard deviation.
 </details>
 
 <details>
