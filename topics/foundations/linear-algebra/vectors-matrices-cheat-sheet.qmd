@@ -110,3 +110,5 @@ Equivalently, this is $2a_1-a_2$, a linear combination of the columns. The two c
 
 
 [Applied exercises](applied-exercises.qmd)
+
+[Français](../../../fr/topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd)
