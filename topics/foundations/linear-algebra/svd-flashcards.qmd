@@ -44,7 +44,7 @@ For full-column-rank $A$, forming $A^TA$ squares the 2-norm condition number: $\
 
 <details><summary><strong>8 · What is the PCA connection?</strong></summary>
 
-For centred $X\in\mathbb R^{n\times p}$ with $n>1$, right singular vectors are principal directions and nonzero sample-covariance eigenvalues equal $\sigma_i^2/(n-1)$. If $p>n$, the covariance has an additional $p-n$ zero eigenvalues.
+For centred $X\in\mathbb R^{n\times p}$ with $n>1$, right singular vectors are principal directions and nonzero sample-covariance eigenvalues equal $\sigma_i^2/(n-1)$. Since $X$ is centred, $\operatorname{rank}(X)\le n-1$. If $p>n$, its $p\times p$ sample covariance therefore has at least $p-n+1$ zero eigenvalues; at least $p-n$ of the corresponding feature-space null directions are omitted by the thin SVD. Further rank deficiency can increase the count.
 </details>
 
 
