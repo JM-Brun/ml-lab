@@ -81,7 +81,7 @@ A linear map preserves the origin and satisfies additivity and homogeneity. An a
 
 <details><summary><strong>15 · What does a zero determinant tell you?</strong></summary>
 
-For a square matrix, at least one direction is collapsed: the map is not injective or surjective, and no inverse exists.
+For a square matrix, at least one nonzero direction is mapped to zero: the map is neither injective nor surjective, and no inverse exists.
 </details>
 
 [Visual cheat sheet](vectors-matrices-cheat-sheet.qmd) · [Full explanation](vectors-matrices.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/vectors-matrices-flashcards.qmd)
