@@ -114,6 +114,8 @@ En effet, $A^T(1,-1,-1)^T=0$. Ce vecteur est une normale au plan atteignable : t
 2. Quel sous-espace contient les entrées envoyées sur zéro ? **Le noyau.**
 3. Pourquoi $BA$ signifie-t-il « A puis B » ? **L'application la plus à droite agit en premier.**
 4. Le rang colonne maximal implique-t-il un noyau trivial ? **Oui, par le théorème du rang.**
+5. Pour une matrice $m\times n$, où se trouve le noyau à gauche ? **Dans $\mathbb R^m$, l'espace de sortie.**
+6. Quel est son rôle géométrique ? **Il est orthogonal à l'espace colonne ; ses vecteurs sont donc des normales à l'espace des sorties atteignables.**
 
 ## Références mathématiques
 
