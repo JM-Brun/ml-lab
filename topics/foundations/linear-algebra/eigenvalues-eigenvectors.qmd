@@ -1,6 +1,7 @@
 ---
 title: "Eigenvalues and eigenvectors"
 subtitle: "The directions a linear transformation preserves"
+lang: en
 ---
 
 ::: {.callout-warning}
