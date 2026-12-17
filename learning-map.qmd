@@ -38,4 +38,4 @@ Do not encode every association as a prerequisite. That would make the learning 
 The four linked pages are pedagogical drafts, not yet validated releases. Each page carries its own status and source inspirations.
 :::
 
-[Français]( ../fr/learning-map.qmd )
+[Français](fr/learning-map.qmd)
