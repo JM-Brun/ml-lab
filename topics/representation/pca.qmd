@@ -48,10 +48,11 @@ PCA is equivalently the orthogonal projection minimising total squared reconstru
 
 ## 4. SVD formulation
 
-If $X_c=U\Sigma V^T$, the columns of $V$ are the principal directions and covariance eigenvalues are
-$$
-\lambda_i=\frac{\sigma_i^2}{n-1}.
-$$
+Assume $n\ge2$ and let $r=\operatorname{rank}(X_c)\le\min(n-1,p)$. If $X_c=U\Sigma V^T$, the first $r$ right singular vectors span the directions with positive covariance eigenvalues:
+$
+\lambda_i=\frac{\sigma_i^2}{n-1},\quad i=1,\ldots,r.
+$
+The remaining $p-r$ eigenvalues of the $p\times p$ covariance matrix are zero. In particular, when $p>n$, a thin SVD does not display all $p$ feature-space directions: it omits $p-n$ additional null-space directions.
 Computing SVD directly avoids explicitly forming the covariance matrix and is often preferable numerically for dense data. The algorithm choice depends on size, sparsity and accuracy needs.
 
 ## 5. Explained variance
