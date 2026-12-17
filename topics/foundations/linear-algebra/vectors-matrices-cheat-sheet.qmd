@@ -111,6 +111,8 @@ Indeed, $A^T(1,-1,-1)^T=0$. This vector is a normal to the reachable plane: ever
 2. Which subspace contains all inputs sent to zero? **The null space.**
 3. Why is $BA$ the composition “first A, then B”? **Because the rightmost map acts first.**
 4. Does full column rank imply a trivial null space? **Yes, by rank–nullity.**
+5. For an $m\times n$ matrix, where does the left null space live? **In $\mathbb R^m$, the output space.**
+6. What is its geometric role? **It is orthogonal to the column space, so its vectors are normals to the reachable-output space.**
 
 ## Mathematical references
 
@@ -122,5 +124,4 @@ Indeed, $A^T(1,-1,-1)^T=0$. This vector is a normal to the reachable plane: ever
 
 
 [Applied exercises](applied-exercises.qmd)
-
-[Français](../../../fr/topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd)
+ 
