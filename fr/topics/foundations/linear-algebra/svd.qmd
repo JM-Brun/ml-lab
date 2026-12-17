@@ -125,7 +125,7 @@ $$
 
 ## 6. Lien avec l'ACP
 
-Pour des données centrées $X=U\Sigma V^T$ :
+Pour une matrice de données centrées $X\in\mathbb R^{n\times p}$, avec $n>1$ et $X=U\Sigma V^T$ :
 $$
 \frac{1}{n-1}X^TX=V\frac{\Sigma^T\Sigma}{n-1}V^T.
 $$
