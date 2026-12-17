@@ -5,20 +5,20 @@ project:
 
 website:
   title: "ML Lab"
-  description: "Visual, rigorous and traceable learning resources for machine learning."
+  description: "Ressources pédagogiques visuelles et rigoureuses pour comprendre le machine learning."
   site-url: "https://jm-brun.github.io/ml-lab/"
   repo-url: "https://github.com/JM-Brun/ml-lab"
   navbar:
     left:
       - href: index.qmd
-        text: Home
-      - href: catalog.qmd
-        text: Topics
-      - href: learning-map.qmd
-        text: Learning map
+        text: Accueil
+      - href: fr/catalog.qmd
+        text: Catalogue
+      - href: fr/learning-map.qmd
+        text: Carte des apprentissages
     right:
-      - text: Français
-        href: fr/index.qmd
+      - text: English
+        href: en/index.qmd
       - icon: github
         href: "https://github.com/JM-Brun/ml-lab"
   sidebar:
@@ -26,25 +26,14 @@ website:
     search: true
     contents:
       - index.qmd
-      - catalog.qmd
-      - learning-map.qmd
-      - text: "Version française"
-        href: fr/index.qmd
-      - section: Foundations
+      - fr/catalog.qmd
+      - fr/learning-map.qmd
+      - section: Fondements mathématiques
         contents:
-          - auto: topics/foundations
-      - section: Representation and dimensionality reduction
+          - auto: fr/topics/foundations/linear-algebra
+      - section: Représentation et réduction de dimension
         contents:
-          - auto: topics/representation
-      - section: Learning methods
-        contents:
-          - auto: topics/supervised-learning
-          - auto: topics/unsupervised-learning
-          - auto: topics/ensemble-learning
-          - auto: topics/deep-learning
-      - section: Evaluation
-        contents:
-          - auto: topics/model-evaluation
+          - auto: fr/topics/representation
 
 format:
   html:
