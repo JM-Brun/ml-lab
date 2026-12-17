@@ -169,4 +169,3 @@ La relation avec $A^TA$ explique la théorie, mais les bibliothèques numérique
 [English version](../../../../topics/foundations/linear-algebra/svd.qmd)
 
 
-[English version](../../../../topics/foundations/linear-algebra/svd.qmd)
