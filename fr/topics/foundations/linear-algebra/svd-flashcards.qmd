@@ -45,7 +45,7 @@ Si $A$ est de rang colonne plein, former $A^TA$ élève au carré le conditionne
 
 <details><summary><strong>8 · Quel est le lien avec l'ACP ?</strong></summary>
 
-Pour des données centrées avec observations en lignes, les vecteurs singuliers droits sont les directions principales ; les valeurs propres de covariance valent $\sigma_i^2/(n-1)$.
+Pour $X\in\mathbb R^{n\times p}$ centré, avec $n>1$, les vecteurs singuliers droits sont les directions principales et les valeurs propres non nulles de covariance empirique valent $\sigma_i^2/(n-1)$. Si $p>n$, la covariance possède $p-n$ valeurs propres nulles supplémentaires.
 </details>
 
 
