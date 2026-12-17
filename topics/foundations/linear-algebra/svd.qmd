@@ -112,6 +112,25 @@ The dimensions are $3\times3$, $3\times2$ and $2\times2$, respectively, and dire
 
 Here $\operatorname{rank}(A)=2$. The rank-compact SVD drops the third column of $U$ and the zero row of $\Sigma$: $U_r$ is $3\times2$, $\Sigma_r$ is $2\times2$, and $V_r$ is $2\times2$. This illustrates why full and compact SVD have different shapes even though both reconstruct the same matrix.
 
+
+### A rank-deficient example: thin versus rank-compact SVD
+
+For
+$$
+B=\begin{bmatrix}3&0\\0&0\end{bmatrix},
+$$
+the thin SVD has $U_q=I_2$, $\Sigma_q=\operatorname{diag}(3,0)$ and $V_q=I_2$. It retains the zero singular value because $q=2$.
+
+The rank-compact SVD uses only the nonzero singular direction:
+$$
+U_r=\begin{bmatrix}1\\0\end{bmatrix},
+\qquad
+\Sigma_r=[3],
+\qquad
+V_r=\begin{bmatrix}1\\0\end{bmatrix}.
+$$
+Here $r=1<q=2$. Both factorizations reconstruct $B$, but the rank-compact factors omit the null singular direction.
+
 ## 5. Rank and low-rank approximation
 
 The SVD is a sum of rank-one matrices:
