@@ -74,7 +74,7 @@ X_c^TX_c=\begin{bmatrix}2&0\\0&8\end{bmatrix},
 S=\frac{X_c^TX_c}{n-1}
 =\begin{bmatrix}2/3&0\\0&8/3\end{bmatrix}.
 $$
-Les couples propres sont $(2/3,e_1)$ et $(8/3,e_2)$. La première composante principale est donc $e_2$, et non $e_1$, et son vecteur de scores vaut
+Les couples (valeur propre, vecteur propre) sont $(2/3,e_1)$ et $(8/3,e_2)$. La première composante principale est donc $e_2$, et non $e_1$, et son vecteur de scores vaut
 $$
 X_ce_2=\begin{bmatrix}0\\0\\-2\\2\end{bmatrix}.
 $$
