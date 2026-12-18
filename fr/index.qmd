@@ -27,4 +27,4 @@ Ces quatre fiches sont des brouillons pédagogiques : elles ne sont pas encore d
 
 Les recherches documentaires et la comparaison des sources sont réalisées dans le dépôt privé Wiki Knowledge. ML Lab publie la synthèse pédagogique, ses références et ses limites.
 
-[English version](../index.qmd)
+[English version](../en/index.qmd)
