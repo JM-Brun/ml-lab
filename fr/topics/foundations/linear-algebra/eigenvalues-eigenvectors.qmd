@@ -119,7 +119,7 @@ A=Q\Lambda Q^T,
 $$
 où $Q$ est orthogonale et $\Lambda$ diagonale réelle.
 
-Les matrices de covariance sont symétriques et semi-définies positives : leurs valeurs propres sont donc non négatives. Cette propriété ne vaut pas pour toute matrice carrée.
+Les matrices de covariance et de nombreux hessiennes sont symétriques. Les matrices de covariance sont également semi-définies positives : leurs valeurs propres sont donc non négatives. Cette garantie ne vaut pas pour toute matrice carrée.
 
 ## 6. Lien avec l'ACP
 
