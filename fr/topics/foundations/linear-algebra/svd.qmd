@@ -140,7 +140,9 @@ $$
 Conserver les $k$ premiers termes donne $A_k=\sum_{i=1}^{k}\sigma_i u_iv_i^T$. Le théorème d'Eckart–Young–Mirsky établit que cette approximation tronquée est optimale parmi les matrices de rang au plus $k$, en normes spectrale et de Frobenius. En norme de Frobenius :
 $$
 \|A-A_k\|_F^2=\sum_{i=k+1}^{r}\sigma_i^2.
-$$
+$
+
+Cette propriété fonde notamment la compression, le débruitage et les représentations de dimension réduite.
 
 ## 6. Lien avec l'ACP
 
