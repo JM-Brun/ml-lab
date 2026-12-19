@@ -4,7 +4,7 @@ ML Lab is a Quarto website published at https://jm-brun.github.io/ml-lab/.
 
 ## Build and deployment
 
-The canonical publication workflow is [\.github/workflows/publish.yml](.github/workflows/publish.yml).
+The canonical publication workflow is [the GitHub Actions publication workflow](https://github.com/JM-Brun/ml-lab/blob/main/.github/workflows/publish.yml).
 
 - Pull requests to `main`: render the Quarto project and verify that the generated site can be built; do not deploy.
 - Pushes to `main`: render the complete site to `_site/`, upload the Pages artifact and deploy it.
