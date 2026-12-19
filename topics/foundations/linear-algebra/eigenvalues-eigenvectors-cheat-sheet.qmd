@@ -1,11 +1,11 @@
 ---
+lang: en
 title: "Eigenvalues & eigenvectors — visual cheat sheet"
 subtitle: "Invariant directions, spectral structure and what eigenvalues actually tell you"
-lang: en
 ---
 
 ::: {.callout-warning}
-**Status: pedagogical draft.** Original synthesis; the source shortlist remains under review in [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788).
+**Status: pedagogical draft.** Original synthesis; source curation is recorded in the project registry. Independent mathematical and pedagogical review remains open.
 :::
 
 ::: {.callout-tip .key-takeaway}
@@ -37,7 +37,7 @@ A nonzero solution exists exactly when $\det(A-\lambda I)=0$.
 2. For each eigenvalue, solve $(A-\lambda I)v=0$.
 3. The full solution space is the eigenspace $E_\lambda=\ker(A-\lambda I)$.
 
-An eigenvector is never zero and is not unique: all its nonzero scalar multiples represent the same one-dimensional eigenspace. For a real matrix, non-real eigenvalues occur in conjugate pairs and their eigenvectors are generally complex.
+An eigenvector is never zero. All its nonzero scalar multiples span the same invariant line, which is contained in the eigenspace; the full eigenspace may have dimension greater than one. For a real matrix, non-real eigenvalues occur in conjugate pairs, and eigenvectors associated with them cannot be nonzero real vectors.
 
 ## Multiplicity is not one concept
 
