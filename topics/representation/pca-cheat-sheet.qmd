@@ -1,4 +1,5 @@
 ---
+lang: en
 title: "PCA — visual cheat sheet"
 subtitle: "The geometry, objective, computation and interpretation on one page"
 ---
@@ -58,7 +59,7 @@ flowchart TB
 
 The SVD route avoids explicitly forming $X_c^TX_c$ and is often preferable numerically. For very large or sparse data, specialised truncated or iterative methods may be more appropriate.
 
-Here $r=\operatorname{rank}(X_c)$ is the number of positive covariance eigenvalues (in exact arithmetic). The sample-covariance convention assumes $n\ge2$. If all centred features have zero variance, the total variance is zero and the explained-variance ratios are undefined.
+Assume $n\ge2$ and let $r=\operatorname{rank}(X_c)\le\min(n-1,p)$. The $r$ positive covariance eigenvalues satisfy $\lambda_i=\sigma_i^2/(n-1)$; the remaining $p-r$ eigenvalues of the $p\times p$ covariance matrix are zero. If $p>n$, the thin SVD omits $p-n$ additional feature-space null directions. If all centred features have zero variance, total variance is zero and explained-variance ratios are undefined.
 
 ## Worked example: covariance, eigenvalues and retained variance
 
@@ -101,15 +102,16 @@ $$
 | Decision | Consequence |
 |---|---|
 | Centre or not | Changes the reference point and covariance interpretation |
-| Covariance vs correlation PCA | Scaling changes which features dominate |
+| Covariance vs correlation PCA | Scaling changes which features dominate; correlation PCA is covariance PCA after standardising non-constant features |
 | Retain $k$ components | Trades compression against reconstruction error |
 | Outlier handling | Extreme observations can dominate variance |
 | Train/test protocol | Fit preprocessing and PCA on training data only |
 
 ## Interpretation checklist
 
-- **Loadings / directions:** how each feature contributes to an axis (mind the chosen convention).
-- **Scores:** where observations lie in the component coordinate system.
+- **Direction coefficients:** entries of the eigenvectors $w_i$ (columns of $W$).
+- **Scores:** observation coordinates $Z=X_cW_k$ in component space.
+- **Loadings:** a scaled representation of feature–component relationships, not a unique term. One common loading convention uses the scaled eigenvector $\sqrt{\lambda_i}w_i$. For feature $j$ with standard deviation $s_j>0$, its correlation with component score $i$ is $\sqrt{\lambda_i}w_{ji}/s_j$ (its covariance with that score is $\lambda_iw_{ji}$). Check the convention used by the software.
 - **Explained variance:** dispersion captured by each component.
 - **Stability:** near-equal eigenvalues can make individual axes unstable; the subspace may be more stable.
 - **Downstream utility:** assess separately against the task and target.
