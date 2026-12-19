@@ -65,8 +65,6 @@ $$
 \max_{\|w\|_2=1} w^TSw.
 $$
 
-The unit-norm constraint rules out the trivial zero vector. We identify the stationary directions with a Lagrange multiplier; the Rayleigh quotient then identifies the global maximiser.
-
 A Lagrange-multiplier derivation makes the eigenvector result explicit. Maximise $w^TSw$ subject to $w^Tw=1$, and define
 $$
 \mathcal L(w,\lambda)=w^TSw-\lambda(w^Tw-1).
