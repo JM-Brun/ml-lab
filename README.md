@@ -32,7 +32,7 @@ Source ingestion, provenance, source comparison and critical synthesis remain in
 
 ## Navigate
 
-- [Start here](index.qmd)
+- [Start here](en/index.qmd)
 - [Topic catalogue](catalog.qmd)
 - [Learning map](learning-map.qmd)
 - [Editorial templates](templates/)
