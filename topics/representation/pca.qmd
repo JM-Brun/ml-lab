@@ -13,6 +13,17 @@ lang: en
 - [Visual cheat sheet](pca-cheat-sheet.qmd)
 - [Flashcards — retrieval practice](pca-flashcards.qmd)
 
+## Learning objectives and prerequisites
+
+After this lesson, you should be able to:
+- formulate the first principal component as a constrained variance-maximisation problem;
+- derive the eigenvector solution using the Rayleigh quotient;
+- compute scores, orthogonal projections and rank-$k$ reconstructions;
+- interpret explained variance and connect PCA to the SVD;
+- identify when scaling, leakage or unstable eigenspaces affect interpretation.
+
+**Prerequisites:** means and sample covariance; matrix multiplication and transpose; orthogonality, eigenvalues/eigenvectors and basic optimisation under a unit-norm constraint. Review [vectors and matrices](../foundations/linear-algebra/vectors-matrices.qmd) and [eigenvalues and eigenvectors](../foundations/linear-algebra/eigenvalues-eigenvectors.qmd) if needed.
+
 ## 1. The problem
 
 Principal component analysis (PCA) constructs a lower-dimensional orthogonal representation that preserves as much total variance as possible under a linear projection.
