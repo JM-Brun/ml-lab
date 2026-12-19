@@ -95,9 +95,11 @@ u_1=\begin{bmatrix}0\\0\\1\end{bmatrix},
 u_2=\frac1{\sqrt2}\begin{bmatrix}1\\1\\0\end{bmatrix}.
 $$
 On complète $U$ par un troisième vecteur orthonormé :
-$$
+$
 u_3=\frac1{\sqrt2}\begin{bmatrix}1\\-1\\0\end{bmatrix}.
-$$
+$
+Ce vecteur est orthogonal à $u_1$ et $u_2$ et sa norme vaut un : les trois colonnes forment donc une base orthonormée de l'espace de sortie. Son signe pourrait être inversé sans invalider la SVD.
+
 Une SVD complète est alors
 $$
 U=\begin{bmatrix}
@@ -108,7 +110,15 @@ U=\begin{bmatrix}
 \Sigma=\begin{bmatrix}2&0\\0&\sqrt2\\0&0\end{bmatrix},\quad
 V=\begin{bmatrix}0&1\\1&0\end{bmatrix}.
 $$
-Les dimensions sont respectivement $3\times3$, $3\times2$ et $2\times2$ ; leur produit redonne bien $A=U\Sigma V^T$.
+Les dimensions sont respectivement $3\times3$, $3\times2$ et $2\times2$. Vérifions explicitement la reconstruction :
+$
+U\Sigma V^T=
+\begin{bmatrix}0&1\\0&1\\2&0\end{bmatrix}
+\begin{bmatrix}0&1\\1&0\end{bmatrix}
+=
+\begin{bmatrix}1&0\\1&0\\0&2\end{bmatrix}=A.
+$
+Cette vérification contrôle à la fois l'ordre des valeurs singulières, les dimensions et l'orientation des vecteurs singuliers.
 
 Ici, $\operatorname{rang}(A)=2$. La SVD compacte au sens du rang supprime la troisième colonne de $U$ et la ligne nulle de $\Sigma$ : $U_r$ est de dimension $3\times2$, $\Sigma_r$ de dimension $2\times2$ et $V_r$ de dimension $2\times2$. La SVD complète et la SVD compacte reconstruisent donc la même matrice, mais leurs dimensions diffèrent.
 
