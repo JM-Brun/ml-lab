@@ -5,7 +5,7 @@ lang: fr
 ---
 
 ::: {.callout-warning}
-**Statut : brouillon pédagogique.** Les sources pédagogiques ont été sélectionnées et documentées dans [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788). La revue mathématique reste ouverte.
+**Statut : brouillon pédagogique.** La curation des sources est consignée dans le registre du projet ; les revues mathématique et pédagogique indépendantes restent à mener.
 :::
 
 ## Supports de révision
@@ -47,13 +47,60 @@ On résout d'abord l'équation caractéristique, puis le système $(A-\lambda I)
 
 Le corps de calcul compte : une matrice réelle peut avoir des valeurs propres complexes et ne posséder aucune direction propre réelle correspondante.
 
-## 3. Exemple
+## 3. Exemple calculé : une matrice symétrique non diagonale
 
-Pour
+Considérons
 $$
-A=\begin{bmatrix}3&0\\0&1\end{bmatrix},
+A=\begin{bmatrix}2&1\\1&2\end{bmatrix}.
 $$
-le polynôme caractéristique est $(3-\lambda)(1-\lambda)$. Les valeurs propres sont 3 et 1 ; les sous-espaces propres sont engendrés par $(1,0)^T$ et $(0,1)^T$. Le premier axe est dilaté par 3, le second reste inchangé.
+L'équation caractéristique est
+$$
+\det(A-\lambda I)
+=\begin{vmatrix}2-\lambda&1\\1&2-\lambda\end{vmatrix}
+=(2-\lambda)^2-1
+=(3-\lambda)(1-\lambda)=0.
+$$
+Les valeurs propres sont donc $\lambda_1=3$ et $\lambda_2=1$.
+
+Pour $\lambda_1=3$,
+$$
+(A-3I)v=0
+\Longrightarrow
+\begin{bmatrix}-1&1\\1&-1\end{bmatrix}
+\begin{bmatrix}x\\y\end{bmatrix}=0,
+$$
+d'où $x=y$. Un vecteur propre unitaire est
+$$
+q_1=\frac{1}{\sqrt2}\begin{bmatrix}1\\1\end{bmatrix}.
+$$
+Pour $\lambda_2=1$, les équations donnent $x=-y$, donc
+$$
+q_2=\frac{1}{\sqrt2}\begin{bmatrix}1\\-1\end{bmatrix}.
+$$
+Ces vecteurs sont orthonormés, conformément au théorème spectral. Ainsi
+$$
+Q=\frac{1}{\sqrt2}\begin{bmatrix}1&1\\1&-1\end{bmatrix},
+\qquad
+\Lambda=\begin{bmatrix}3&0\\0&1\end{bmatrix},
+\qquad A=Q\Lambda Q^T.
+$$
+Les directions diagonale et anti-diagonale sont préservées ; leurs facteurs d'échelle sont respectivement 3 et 1.
+
+### Une valeur propre répétée n'implique pas la diagonalisabilité
+
+Considérons
+$$
+J=\begin{bmatrix}1&1\\0&1\end{bmatrix}.
+$$
+Son polynôme caractéristique est $(1-\lambda)^2$ : la valeur propre 1 est de multiplicité algébrique 2. Pourtant,
+$$
+(J-I)v=0
+\Longrightarrow
+\begin{bmatrix}0&1\\0&0\end{bmatrix}
+\begin{bmatrix}x\\y\end{bmatrix}=0
+\Longrightarrow y=0.
+$$
+Le sous-espace propre est de dimension 1. Il n'existe donc pas de base formée de deux vecteurs propres indépendants : $J$ n'est pas diagonalisable. Cet exemple justifie la distinction entre multiplicités algébrique et géométrique.
 
 ## 4. Sous-espaces et multiplicités
 
@@ -72,11 +119,11 @@ A=Q\Lambda Q^T,
 $$
 où $Q$ est orthogonale et $\Lambda$ diagonale réelle.
 
-Les matrices de covariance sont symétriques et semi-définies positives : leurs valeurs propres sont donc non négatives. Cette propriété ne vaut pas pour toute matrice carrée.
+Les matrices de covariance et de nombreuses matrices hessiennes sont symétriques. Les matrices de covariance sont également semi-définies positives : leurs valeurs propres sont donc non négatives. Cette garantie ne vaut pas pour toute matrice carrée.
 
 ## 6. Lien avec l'ACP
 
-Pour des données centrées $X\in\mathbb R^{n\times p}$, la covariance empirique est $S=X^TX/(n-1)$. Ses vecteurs propres donnent les directions principales dans l'espace des variables ; ses valeurs propres mesurent la variance dans ces directions. L'ACP les ordonne par valeur propre décroissante.
+Pour des données centrées $X\in\mathbb R^{n\times p}$ avec $n\ge2$, la covariance empirique est $S=X^TX/(n-1)$. Les vecteurs propres donnent les directions dans l'espace des variables et les valeurs propres leurs variances. L'ACP les ordonne par valeur propre décroissante.
 
 Le résultat dépend du centrage et de l'échelle des variables. Une variance élevée n'implique pas une utilité prédictive.
 
@@ -107,3 +154,5 @@ Le résultat dépend du centrage et de l'échelle des variables. Une variance é
 - [Andréa Gourion — Interactive Linear Algebra](https://andreagourion.com/animations) : animations (usage non commercial indiqué par l'auteur).
 
 [English version](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd)
+
+
