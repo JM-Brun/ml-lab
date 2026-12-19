@@ -22,7 +22,7 @@ lang: fr
 - interpréter la variance expliquée et relier l'ACP à la SVD ;
 - repérer les effets de la mise à l'échelle, de la fuite de données et de l'instabilité des sous-espaces propres.
 
-**Prérequis :** moyennes et covariance empirique ; produit matriciel et transposition ; orthogonalité, valeurs propres et vecteurs propres ; optimisation élémentaire sous contrainte de norme unitaire. Revoir au besoin [vecteurs et matrices](../../topics/foundations/linear-algebra/vectors-matrices.qmd) et [valeurs propres et vecteurs propres](../../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd).
+**Prérequis :** moyennes et covariance empirique ; produit matriciel et transposition ; orthogonalité, valeurs propres et vecteurs propres ; optimisation élémentaire sous contrainte de norme unitaire. Revoir au besoin [vecteurs et matrices](../foundations/linear-algebra/vectors-matrices.qmd) et [valeurs propres et vecteurs propres](../foundations/linear-algebra/eigenvalues-eigenvectors.qmd).
 
 ## 1. Le problème
 
