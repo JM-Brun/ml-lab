@@ -68,15 +68,15 @@ $$
 By the Rayleigh quotient, a maximiser is an eigenvector associated with the largest eigenvalue of $S$. Further directions are orthonormal eigenvectors ordered by decreasing eigenvalue. Since $S$ is positive semidefinite, its eigenvalues are nonnegative.
 
 A Lagrange-multiplier derivation makes the eigenvector result explicit. Maximise $w^TSw$ subject to $w^Tw=1$, and define
-$
+$$
 \mathcal L(w,\lambda)=w^TSw-\lambda(w^Tw-1).
-$
+$$
 Since $S$ is symmetric, stationarity gives
-$
+$$
 \nabla_w\mathcal L=2Sw-2\lambda w=0
 \quad\Longrightarrow\quad
 Sw=\lambda w.
-$
+$$
 Thus every stationary direction is an eigenvector, and its objective value is its eigenvalue. The Rayleigh quotient shows that the global maximum is the largest eigenvalue. Subsequent components maximise variance under orthogonality constraints to the preceding directions; symmetry of $S$ permits an orthonormal eigenbasis.
 
 If the largest eigenvalue is repeated, the first direction is not unique: any unit vector in its leading eigenspace is optimal. The corresponding subspace is more fundamental than a particular basis chosen within it.
