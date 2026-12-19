@@ -24,10 +24,10 @@ Ce premier ensemble sert de pilote éditorial : il couvre les fondements mathém
 
 | Sujet | Domaine | Intérêt pédagogique |
 |---|---|---|
-| [Vecteurs et matrices](../topics/foundations/linear-algebra/vectors-matrices.qmd) | Fondements | Langage commun à de nombreuses méthodes ML |
-| [Valeurs propres et vecteurs propres](../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) | Fondements | Structure spectrale et ACP |
-| [Décomposition en valeurs singulières](../topics/foundations/linear-algebra/svd.qmd) | Fondements | Pont entre algèbre linéaire, approximation et ACP |
-| [Analyse en composantes principales](../topics/representation/pca.qmd) | Représentation | Géométrie et interprétation statistique |
+| [Vecteurs et matrices](topics/foundations/linear-algebra/vectors-matrices.qmd) | Fondements | Langage commun à de nombreuses méthodes ML |
+| [Valeurs propres et vecteurs propres](topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd) | Fondements | Structure spectrale et ACP |
+| [Décomposition en valeurs singulières](topics/foundations/linear-algebra/svd.qmd) | Fondements | Pont entre algèbre linéaire, approximation et ACP |
+| [Analyse en composantes principales](topics/representation/pca.qmd) | Représentation | Géométrie et interprétation statistique |
 | [Biais–variance](../topics/model-evaluation/bias-variance.qmd) | Évaluation | Raisonnement sur la généralisation |
 | [Régularisation L1/L2](../topics/supervised-learning/regularisation-l1-l2.qmd) | Supervisé | Géométrie, optimisation et complexité |
 | [Validation croisée](../topics/model-evaluation/cross-validation.qmd) | Évaluation | Protocole d'évaluation et risques de fuite |
