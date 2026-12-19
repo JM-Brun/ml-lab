@@ -6,9 +6,12 @@ ML Lab is a Quarto website published at https://jm-brun.github.io/ml-lab/.
 
 The canonical publication workflow is [the GitHub Actions Quarto workflow](https://github.com/JM-Brun/ml-lab/blob/main/.github/workflows/publish.yml).
 
-- Pull requests to `main`: render the Quarto project and verify that the generated site can be built; do not deploy.
-- Pushes to `main`: render the complete site to `_site/`, upload the Pages artifact and deploy it.
-- Manual run: available through GitHub Actions workflow dispatch on `main`.
+- Non-draft pull requests to `main`, when they touch paths watched by the workflow, render the Quarto project and verify that the generated site can be built; they do not deploy.
+- Draft pull requests are intentionally not rendered. Marking a PR ready for review triggers the build for its latest head.
+- Pushes to `main` that touch watched paths render the complete site to `_site/`, upload the Pages artifact and deploy it.
+- Manual workflow runs can render a branch, but deploy only when dispatched on `main`.
+
+The workflow currently watches Quarto, YAML, SCSS/CSS, assets, templates and registry paths. Documentation-only changes outside those paths do not trigger a render.
 
 **GitHub Pages must use `GitHub Actions` as its deployment source.** Do not use `Deploy from a branch`.
 
