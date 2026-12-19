@@ -1,7 +1,7 @@
 ---
 lang: en
 title: "Eigenvalues and eigenvectors"
-subtitle: "The directions a linear transformation preserves"
+subtitle: "The invariant lines of a linear transformation"
 ---
 
 ::: {.callout-warning}
@@ -24,7 +24,7 @@ The scalar $\lambda$ is the eigenvalue. It describes signed scaling: negative va
 An eigenvector is not unique: every nonzero scalar multiple is also an eigenvector. The zero vector is never called an eigenvector.
 
 ::: {.callout-tip .key-takeaway}
-**Core idea:** an eigenvector keeps its direction under the transformation; the eigenvalue tells how it is scaled.
+**Core idea:** an eigenvector spans a line invariant under the transformation; the eigenvalue gives the signed scaling along that line.
 :::
 
 ```{mermaid}
