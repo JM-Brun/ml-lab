@@ -5,7 +5,7 @@ lang: fr
 ---
 
 ::: {.callout-warning}
-**Statut : brouillon pédagogique.** Synthèse originale ; la sélection de sources reste en revue dans [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788).
+**Statut : brouillon pédagogique.** Synthèse originale ; la curation des sources est consignée dans le registre du projet. Les revues mathématique et pédagogique indépendantes restent ouvertes.
 :::
 
 ::: {.callout-tip .key-takeaway}
@@ -59,15 +59,17 @@ Av_2=Ae_1=\begin{bmatrix}0\\1\end{bmatrix}=u_2.
 $$
 L'application échange donc d'abord les axes d'entrée, dilate d'un facteur 2 la première coordonnée obtenue et laisse la seconde inchangée. La plus grande valeur singulière est le facteur maximal de dilatation.
 
-[Explication complète](svd.qmd) · [Flashcards](svd-flashcards.qmd) · [English](../../../../topics/foundations/linear-algebra/svd-cheat-sheet.qmd)
+[Explication complète](svd.qmd) · [Flashcards](svd-flashcards.qmd)
 
 ## SVD complète, économique et compacte en rang : trois conventions
 
-| Forme | Dimensions ($m\times n$, rang $r$) | Objectif |
-|---|---|---|
-| SVD complète | $U:m\times m,\;V:n\times n$ | Bases orthogonales complètes |
-| SVD mince / économique | Conserver $q=\min(m,n)$ colonnes | Réduire le stockage sans supprimer le spectre singulier complet |
-| SVD compacte de rang | Conserver les $r$ directions singulières non nulles | Factorisation exacte minimale si le rang exact vaut $r$ |
+| Forme | $U$ | $\Sigma$ | $V$ | Objectif |
+|---|---:|---:|---:|---|
+| SVD complète | $m\times m$ | $m\times n$ | $n\times n$ | Bases orthogonales complètes, incluant les directions des noyaux |
+| SVD mince / économique | $m\times q$ | $q\times q$ | $n\times q$ | Conserver les $q=\min(m,n)$ valeurs singulières, y compris les zéros |
+| SVD compacte en rang | $m\times r$ | $r\times r$ | $n\times r$ | Conserver uniquement les $r$ valeurs singulières strictement positives |
+
+Ici $r=\operatorname{rang}(A)\le q$. Les dimensions rendent la distinction explicite : la SVD économique conserve toute la liste des valeurs singulières, tandis que la SVD compacte en rang supprime les directions singulières nulles. Pour une matrice large ($m<n$), la matrice $V$ complète contient aussi $n-m$ directions supplémentaires du noyau à droite, au-delà des $q$ emplacements associés aux valeurs singulières.
 
 En calcul flottant, le rang exact est souvent remplacé par un **rang numérique**, défini avec une tolérance. La SVD tronquée ne conserve que les $k$ premières directions : elle approxime volontairement la matrice.
 
@@ -79,10 +81,14 @@ A=\sum_{i=1}^{r}\sigma_i u_iv_i^T,
 A_k=\sum_{i=1}^{k}\sigma_i u_iv_i^T.
 $$
 
-Le théorème d'Eckart–Young–Mirsky garantit que $A_k$ minimise l'erreur parmi les matrices de rang au plus $k$, en normes spectrale et de Frobenius. En norme de Frobenius :
-$$
-\|A-A_k\|_F^2=\sum_{i=k+1}^{r}\sigma_i^2.
-$$
+Pour $0\le k<r$, le théorème d'Eckart–Young–Mirsky établit que $A_k$ minimise l'erreur d'approximation parmi toutes les matrices $B$ telles que $\operatorname{rang}(B)\le k$, en normes spectrale et de Frobenius. Les erreurs optimales sont
+$
+\boxed{\|A-A_k\|_2=\sigma_{k+1}},
+\qquad
+\boxed{\|A-A_k\|_F=
+\left(\sum_{i=k+1}^{r}\sigma_i^2\right)^{1/2}}.
+$
+La norme spectrale est déterminée par la plus grande valeur singulière écartée ; la norme de Frobenius cumule les carrés de toutes les valeurs singulières écartées.
 
 ```{mermaid}
 flowchart TB
@@ -100,7 +106,7 @@ A^TAv_i=\sigma_i^2v_i,
 \qquad
 AA^Tu_i=\sigma_i^2u_i.
 $$
-Pour des données centrées $X_c$ (observations en lignes), les vecteurs singuliers droits sont les directions de l'ACP et les valeurs propres de covariance empirique valent $\sigma_i^2/(n-1)$.
+Pour des données centrées $X_c\in\mathbb R^{n\times p}$ (observations en lignes, $n>1$), les vecteurs singuliers droits sont les directions de l'ACP et les valeurs propres non nulles de la covariance empirique valent $\sigma_i^2/(n-1)$. Comme $X_c$ est centrée, $\operatorname{rang}(X_c)\le n-1$. Pour $p>n$, la covariance ($p\times p$) possède donc au moins $p-n+1$ valeurs propres nulles : une valeur singulière nulle au moins figure parmi les $n$ valeurs de la SVD mince, tandis qu'au moins $p-n$ directions supplémentaires du noyau dans l'espace des variables sont omises par cette SVD. Une déficience de rang supplémentaire peut augmenter ce nombre.
 
 Cette identité explique la théorie ; former explicitement $A^TA$ n'est généralement pas la meilleure méthode numérique, car cela élève au carré le conditionnement.
 
@@ -121,3 +127,5 @@ Cette identité explique la théorie ; former explicitement $A^TA$ n'est génér
 
 
 [Exercices appliqués](applied-exercises.qmd)
+
+[English version](../../../../topics/foundations/linear-algebra/svd-cheat-sheet.qmd)
