@@ -13,6 +13,16 @@ lang: fr
 - [Fiche visuelle](svd-cheat-sheet.qmd)
 - [Flashcards — rappel actif](svd-flashcards.qmd)
 
+## Objectifs d'apprentissage et prérequis
+
+À l'issue de cette leçon, vous devriez pouvoir :
+- distinguer les SVD complète, mince/économique, compacte au sens du rang et tronquée par leurs dimensions et leurs usages ;
+- interpréter géométriquement les vecteurs singuliers gauches et droits ;
+- relier les valeurs singulières au spectre de $A^TA$ et vérifier une factorisation ;
+- expliquer l'approximation de faible rang et le lien entre SVD et ACP.
+
+**Prérequis :** produit matriciel et transposition ; orthogonalité et bases orthonormées ; valeurs propres et vecteurs propres des matrices symétriques ; rang et normes matriciels. Revoir au besoin [vecteurs et matrices](vectors-matrices.qmd) et [valeurs propres et vecteurs propres](eigenvalues-eigenvectors.qmd).
+
 ## 1. Pourquoi la SVD ?
 
 La diagonalisation spectrale ne fournit pas une diagonalisation orthogonale pour toute matrice. La décomposition en valeurs singulières (SVD) existe pour toute matrice réelle ou complexe, y compris rectangulaire ou de rang déficient.
