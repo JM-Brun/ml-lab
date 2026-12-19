@@ -2,33 +2,35 @@
 
 ML Lab is a Quarto website published at https://jm-brun.github.io/ml-lab/.
 
-## Build and deployment
+## Single publication path
 
-The canonical publication workflow is [the GitHub Actions publication workflow](https://github.com/JM-Brun/ml-lab/blob/main/.github/workflows/publish.yml).
+The canonical publication workflow is [the GitHub Actions Quarto workflow](https://github.com/JM-Brun/ml-lab/blob/main/.github/workflows/publish.yml).
 
 - Pull requests to `main`: render the Quarto project and verify that the generated site can be built; do not deploy.
 - Pushes to `main`: render the complete site to `_site/`, upload the Pages artifact and deploy it.
-- Manual run: available through GitHub Actions workflow dispatch.
+- Manual run: available through GitHub Actions workflow dispatch on `main`.
 
-The workflow uses standard GitHub-hosted Linux runners. GitHub documents standard runners in public repositories as free, independently of private-repository included compute usage: https://docs.github.com/en/actions/concepts/billing-and-usage.
+**GitHub Pages must use `GitHub Actions` as its deployment source.** Do not use `Deploy from a branch`.
 
-## Required repository setting
+When Pages is configured to deploy from a branch, GitHub also starts its automatic `pages build and deployment` workflow. That workflow builds the repository with Jekyll rather than publishing Quarto's generated `_site/`. It competes with the Quarto workflow and can overwrite the correct website with a Jekyll rendering of the repository sources. This is the deployment conflict diagnosed on 19 December 2026.
 
-In GitHub repository Settings → Pages, select **GitHub Actions** as the build and deployment source. The workflow cannot publish until this setting is active.
+Required setting: repository **Settings → Pages → Build and deployment → Source → GitHub Actions**.
 
 ## Publishing contract
 
 - Quarto sources (`.qmd`) are canonical.
 - `_site/` is generated output and is not committed.
+- The Quarto workflow is the only publisher.
 - A successful pull-request build validates rendering, not the mathematical content.
 - A page is pedagogically validated only after mathematical, pedagogical and documentary review.
 - Draft callouts remain visible until the topic is approved for release.
 
-## Verification after deployment
+## Verification after switching the Pages source
 
-Check the latest successful `Publish Quarto site` run and confirm:
-- the homepage loads;
-- the topic catalogue and learning map link to the four initial sheets;
-- the foundations sidebar contains vectors/matrices, eigenvalues and SVD;
-- the representation sidebar contains PCA;
-- each page renders equations and tables correctly.
+1. Trigger the Quarto workflow on `main` (or push the next approved change).
+2. Confirm `Publish Quarto site` completes both build and deploy.
+3. Confirm no competing branch-based `pages build and deployment` run is created for the same push.
+4. Check the homepage, French and English catalogues, learning maps and the four initial topic sheets.
+5. Check equations, tables, diagrams, navigation and responsive layout in a browser.
+
+A successful Quarto render or PR build alone does not prove that the public Pages site is serving that artifact.
