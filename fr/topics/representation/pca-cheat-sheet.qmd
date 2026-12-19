@@ -59,7 +59,7 @@ flowchart TB
 
 La SVD évite de former explicitement $X_c^TX_c$ et est souvent préférable numériquement. Pour des données très volumineuses ou creuses, des méthodes tronquées ou itératives peuvent être plus adaptées.
 
-Ici, $r=\operatorname{rang}(X_c)$ est le nombre de valeurs propres strictement positives de la covariance (en arithmétique exacte). La convention de covariance empirique suppose $n\ge2$. Si toutes les variables centrées ont une variance nulle, la variance totale est nulle et les ratios de variance expliquée ne sont pas définis.
+Supposons $n\ge2$ et posons $r=\operatorname{rang}(X_c)\le\min(n-1,p)$. Les $r$ valeurs propres positives de la covariance vérifient $\lambda_i=\sigma_i^2/(n-1)$ ; les $p-r$ autres valeurs propres de la matrice de covariance $p\times p$ sont nulles. Si $p>n$, la SVD mince omet $p-n$ directions supplémentaires du noyau dans l'espace des variables. Si toutes les variables centrées ont une variance nulle, la variance totale est nulle et les ratios de variance expliquée ne sont pas définis.
 
 ## Exemple calculé : covariance, valeurs propres et variance conservée
 
@@ -74,7 +74,7 @@ X_c^TX_c=\begin{bmatrix}2&0\\0&8\end{bmatrix},
 S=\frac{X_c^TX_c}{n-1}
 =\begin{bmatrix}2/3&0\\0&8/3\end{bmatrix}.
 $$
-Les couples propres sont $(2/3,e_1)$ et $(8/3,e_2)$. La première composante principale est donc $e_2$, et non $e_1$, et son vecteur de scores vaut
+Les couples (valeur propre, vecteur propre) sont $(2/3,e_1)$ et $(8/3,e_2)$. La première composante principale est donc $e_2$, et non $e_1$, et son vecteur de scores vaut
 $$
 X_ce_2=\begin{bmatrix}0\\0\\-2\\2\end{bmatrix}.
 $$
@@ -104,15 +104,16 @@ $$
 | Choix | Conséquence |
 |---|---|
 | Centrer ou non | Change le point de référence et l'interprétation par covariance |
-| ACP covariance ou corrélation | La mise à l'échelle change le poids relatif des variables |
+| ACP covariance ou corrélation | La mise à l'échelle change le poids relatif des variables ; l'ACP corrélation revient à appliquer l'ACP covariance après standardisation des variables non constantes |
 | Retenir $k$ composantes | Compromis compression / erreur de reconstruction |
 | Traiter les valeurs aberrantes | Les observations extrêmes peuvent dominer la variance |
 | Protocole train/test | Ajuster prétraitement et ACP sur l'entraînement uniquement |
 
 ## Liste de contrôle pour l'interprétation
 
-- **Loadings / directions :** contribution des variables à un axe (attention à la convention choisie).
-- **Scores :** position des observations dans le repère des composantes.
+- **Coefficients des directions :** composantes des vecteurs propres $w_i$ (colonnes de $W$).
+- **Scores :** coordonnées des observations $Z=X_cW_k$ dans l'espace des composantes.
+- **Loadings :** représentation mise à l'échelle des relations variables–composantes ; le terme n'a pas une convention unique. Une convention courante de loadings utilise le vecteur propre mis à l'échelle $\sqrt{\lambda_i}w_i$. Pour une variable $j$ d'écart-type $s_j>0$, sa corrélation avec le score de la composante $i$ vaut $\sqrt{\lambda_i}w_{ji}/s_j$ (sa covariance avec ce score vaut $\lambda_iw_{ji}$). Vérifier la convention du logiciel.
 - **Variance expliquée :** dispersion capturée par chaque composante.
 - **Stabilité :** des valeurs propres proches peuvent rendre les axes instables ; le sous-espace peut rester plus stable.
 - **Utilité aval :** l'évaluer séparément selon la tâche et la cible.
@@ -138,3 +139,5 @@ $$
 
 
 [Exercices appliqués](../foundations/linear-algebra/applied-exercises.qmd)
+
+[English version](../../../topics/representation/pca-cheat-sheet.qmd)

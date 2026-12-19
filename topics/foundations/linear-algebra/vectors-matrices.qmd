@@ -5,7 +5,7 @@ lang: en
 ---
 
 ::: {.callout-warning}
-**Status: pedagogical draft.** This is a substantive learning sheet, not yet a validated release. Mathematical review remains open. Its pedagogical source shortlist was curated in [Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789).
+**Status: pedagogical draft.** This is a substantive learning sheet, not yet a validated release. Mathematical review remains open. Its pedagogical source shortlist was curated and ingested through [merged Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789); independent mathematical and pedagogical review remains open.
 :::
 
 ## Revision artefacts
@@ -75,7 +75,7 @@ If $A:U\to V$ and $B:V\to W$, then $BA:U\to W$:
 $$
 x\mapsto Ax\mapsto B(Ax).
 $$
-The order is right-to-left. If $A$ is $m\times n$ and $B$ is $p\times m$, then $BA$ is $p\times n$. In general, $AB\ne BA$ and one product may not be defined.
+The order is right-to-left. If $A$ is $m\times n$ and $B$ is $p\times m$, then $BA$ is $p\times n$. In general, $AB\ne BA$ and one product may not be defined. The product $Ax$ can also be read as a linear combination of the columns of $A$, weighted by the coordinates of $x$.
 
 ## 6. Inner products and orthogonality
 
@@ -94,7 +94,7 @@ Ax=2\begin{bmatrix}1\\0\\1\end{bmatrix}
 -\begin{bmatrix}2\\1\\1\end{bmatrix}
 =\begin{bmatrix}0\\-1\\1\end{bmatrix}.
 $$
-The columns are the images of the standard basis vectors. They are independent, so $\operatorname{rank}(A)=2$; since the input dimension is two, the null space is trivial.
+The columns are the images of the standard basis vectors. They are linearly independent, so $\operatorname{rank}(A)=2$. Rank–nullity gives $\dim\mathcal N(A)=2-2=0$, so the null space contains only the zero vector and the map is injective. Its image is a plane in $\mathbb R^3$, not all of $\mathbb R^3$: it is not surjective. Thus a map can be injective without being surjective when the input and output dimensions differ.
 
 ## 8. Why this matters in ML
 
