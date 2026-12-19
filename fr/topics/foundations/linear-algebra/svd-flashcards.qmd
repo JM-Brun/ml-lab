@@ -35,7 +35,7 @@ Avec $q=\min(m,n)$ et $r=\operatorname{rang}(A)$ : les facteurs économiques ont
 
 <details><summary><strong>6 · Que garantit Eckart–Young–Mirsky ?</strong></summary>
 
-La SVD tronquée fournit la meilleure approximation de rang au plus k en normes spectrale et de Frobenius.
+Pour $0\le k<r$, $A_k=\sum_{i=1}^{k}\sigma_i u_iv_i^T$ minimise $\|A-B\|_2$ et $\|A-B\|_F$ parmi les matrices $B$ de rang au plus $k$. Les erreurs optimales valent $\|A-A_k\|_2=\sigma_{k+1}$ et $\|A-A_k\|_F=\bigl(\sum_{i=k+1}^{r}\sigma_i^2\bigr)^{1/2}$.
 </details>
 
 <details><summary><strong>7 · Pourquoi éviter de calculer la SVD via AᵀA ?</strong></summary>
