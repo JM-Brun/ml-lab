@@ -82,12 +82,12 @@ A_k=\sum_{i=1}^{k}\sigma_i u_iv_i^T.
 $$
 
 Pour $0\le k<r$, le théorème d'Eckart–Young–Mirsky établit que $A_k$ minimise l'erreur d'approximation parmi toutes les matrices $B$ telles que $\operatorname{rang}(B)\le k$, en normes spectrale et de Frobenius. Les erreurs optimales sont
-$
+$$
 \boxed{\|A-A_k\|_2=\sigma_{k+1}},
 \qquad
 \boxed{\|A-A_k\|_F=
 \left(\sum_{i=k+1}^{r}\sigma_i^2\right)^{1/2}}.
-$
+$$
 La norme spectrale est déterminée par la plus grande valeur singulière écartée ; la norme de Frobenius cumule les carrés de toutes les valeurs singulières écartées.
 
 ```{mermaid}
