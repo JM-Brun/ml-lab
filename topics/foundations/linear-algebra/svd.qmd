@@ -96,9 +96,11 @@ u_1=\begin{bmatrix}0\\0\\1\end{bmatrix},
 u_2=\frac1{\sqrt2}\begin{bmatrix}1\\1\\0\end{bmatrix}.
 $$
 A third orthonormal column completes $U$:
-$$
+$
 u_3=\frac1{\sqrt2}\begin{bmatrix}1\\-1\\0\end{bmatrix}.
-$$
+$
+This vector is perpendicular to both $u_1$ and $u_2$ and has unit norm, so the three columns form an orthonormal basis of the output space. Its sign could be reversed without changing the validity of the SVD.
+
 Thus one full SVD is
 $$
 U=\begin{bmatrix}
@@ -109,7 +111,15 @@ U=\begin{bmatrix}
 \Sigma=\begin{bmatrix}2&0\\0&\sqrt2\\0&0\end{bmatrix},\quad
 V=\begin{bmatrix}0&1\\1&0\end{bmatrix}.
 $$
-The dimensions are $3\times3$, $3\times2$ and $2\times2$, respectively, and direct multiplication recovers $A=U\Sigma V^T$.
+The dimensions are $3\times3$, $3\times2$ and $2\times2$, respectively. Verify the reconstruction explicitly:
+$
+U\Sigma V^T=
+\begin{bmatrix}0&1\\0&1\\2&0\end{bmatrix}
+\begin{bmatrix}0&1\\1&0\end{bmatrix}
+=
+\begin{bmatrix}1&0\\1&0\\0&2\end{bmatrix}=A.
+$
+This check simultaneously verifies the singular-value ordering, matrix dimensions and orientation of the singular vectors.
 
 Here $\operatorname{rank}(A)=2$. The rank-compact SVD drops the third column of $U$ and the zero row of $\Sigma$: $U_r$ is $3\times2$, $\Sigma_r$ is $2\times2$, and $V_r$ is $2\times2$. This illustrates why full and compact SVD have different shapes even though both reconstruct the same matrix.
 
