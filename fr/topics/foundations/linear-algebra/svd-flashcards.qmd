@@ -5,7 +5,7 @@ lang: fr
 ---
 
 ::: {.callout-warning}
-**Statut : brouillon pédagogique.** La revue des sources est suivie dans Wiki Knowledge PR #788.
+**Statut : brouillon pédagogique.** La curation des sources est consignée dans le registre du projet ; les revues mathématique et d'analyse numérique indépendantes restent ouvertes.
 :::
 
 <details><summary><strong>1 · Quel est le sens géométrique de A = UΣVᵀ ?</strong></summary>
@@ -30,12 +30,12 @@ $A^TA v_i=\sigma_i^2v_i$ et $AA^Tu_i=\sigma_i^2u_i$.
 
 <details><summary><strong>5 · SVD économique ou compacte en rang ?</strong></summary>
 
-La forme économique conserve $q=\min(m,n)$ triplets singuliers ; la forme compacte en rang ne garde que les $r$ triplets non nuls si le rang exact vaut r. La SVD tronquée conserve un nombre choisi k de termes dominants.
+Avec $q=\min(m,n)$ et $r=\operatorname{rang}(A)$ : les facteurs économiques ont pour dimensions $U:m\times q$, $\Sigma:q\times q$, $V:n\times q$ et conservent les valeurs singulières nulles ; les facteurs compacts en rang ont pour dimensions $U:m\times r$, $\Sigma:r\times r$, $V:n\times r$. La SVD tronquée ne conserve qu'un nombre choisi $k$ de directions dominantes.
 </details>
 
 <details><summary><strong>6 · Que garantit Eckart–Young–Mirsky ?</strong></summary>
 
-La SVD tronquée fournit la meilleure approximation de rang au plus k en normes spectrale et de Frobenius.
+Pour $0\le k<r$, $A_k=\sum_{i=1}^{k}\sigma_i u_iv_i^T$ minimise $\|A-B\|_2$ et $\|A-B\|_F$ parmi les matrices $B$ de rang au plus $k$. Les erreurs optimales valent $\|A-A_k\|_2=\sigma_{k+1}$ et $\|A-A_k\|_F=\bigl(\sum_{i=k+1}^{r}\sigma_i^2\bigr)^{1/2}$.
 </details>
 
 <details><summary><strong>7 · Pourquoi éviter de calculer la SVD via AᵀA ?</strong></summary>
@@ -45,7 +45,7 @@ Si $A$ est de rang colonne plein, former $A^TA$ élève au carré le conditionne
 
 <details><summary><strong>8 · Quel est le lien avec l'ACP ?</strong></summary>
 
-Pour des données centrées avec observations en lignes, les vecteurs singuliers droits sont les directions principales ; les valeurs propres de covariance valent $\sigma_i^2/(n-1)$.
+Pour $X\in\mathbb R^{n\times p}$ centré, avec $n>1$, les vecteurs singuliers droits sont les directions principales et les valeurs propres non nulles de covariance empirique valent $\sigma_i^2/(n-1)$. Comme $X$ est centrée, $\operatorname{rang}(X)\le n-1$. Si $p>n$, sa covariance empirique ($p\times p$) possède donc au moins $p-n+1$ valeurs propres nulles ; au moins $p-n$ directions correspondantes du noyau dans l'espace des variables sont omises par la SVD mince. Une déficience de rang supplémentaire peut augmenter ce nombre.
 </details>
 
 
@@ -61,7 +61,7 @@ Au nombre de valeurs singulières strictement positives (ou de triplets singulie
 
 <details><summary><strong>11 · Que devient le noyau dans la SVD ?</strong></summary>
 
-Dans une SVD complète, les vecteurs singuliers droits associés aux valeurs singulières nulles engendrent $\ker(A)$. Une SVD économique d'une matrice large peut omettre certaines de ces directions du noyau.
+Dans une SVD complète, les colonnes de $V$ associées aux valeurs singulières nulles (y compris les zéros implicites lorsque $m<n$) forment une base orthonormée de $\ker(A)$. Une SVD économique d'une matrice large peut omettre les $n-m$ directions supplémentaires du noyau.
 </details>
 
 <details><summary><strong>12 · Quelle est la norme spectrale de A ?</strong></summary>
