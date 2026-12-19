@@ -69,15 +69,15 @@ $$
 Le quotient de Rayleigh montre qu'un maximiseur est un vecteur propre associé à la plus grande valeur propre de $S$. Les directions suivantes sont des vecteurs propres orthonormés, classés par valeurs propres décroissantes. Comme $S$ est semi-définie positive, ses valeurs propres sont non négatives.
 
 La dérivation par multiplicateur de Lagrange rend explicite le lien avec les vecteurs propres. On maximise $w^TSw$ sous la contrainte $w^Tw=1$, en posant
-$
+$$
 \mathcal L(w,\lambda)=w^TSw-\lambda(w^Tw-1).
-$
+$$
 Comme $S$ est symétrique, la condition de stationnarité donne
-$
+$$
 \nabla_w\mathcal L=2Sw-2\lambda w=0
 \quad\Longrightarrow\quad
 Sw=\lambda w.
-$
+$$
 Toute direction stationnaire est donc un vecteur propre, et la valeur de l'objectif est la valeur propre associée. Le quotient de Rayleigh établit que le maximum global est la plus grande valeur propre. Les composantes suivantes maximisent la variance sous des contraintes d'orthogonalité aux directions précédentes ; la symétrie de $S$ garantit l'existence d'une base propre orthonormée.
 
 Si la plus grande valeur propre est multiple, la première direction n'est pas unique : tout vecteur unitaire du sous-espace propre dominant est optimal. Le sous-espace est alors plus fondamental qu'une base particulière choisie en son sein.
