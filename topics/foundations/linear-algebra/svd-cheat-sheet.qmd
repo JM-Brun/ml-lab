@@ -79,10 +79,14 @@ A=\sum_{i=1}^{r}\sigma_i u_iv_i^T,
 A_k=\sum_{i=1}^{k}\sigma_i u_iv_i^T.
 $$
 
-Eckart–Young–Mirsky: $A_k$ minimises the approximation error among matrices of rank at most $k$, in both spectral and Frobenius norms. In Frobenius norm:
-$$
-\|A-A_k\|_F^2=\sum_{i=k+1}^{r}\sigma_i^2.
-$$
+For $0\le k<r$, the Eckart–Young–Mirsky theorem states that $A_k$ minimises the approximation error among all matrices $B$ with $\operatorname{rank}(B)\le k$, in both spectral and Frobenius norms. The optimal errors are
+$
+\boxed{\|A-A_k\|_2=\sigma_{k+1}},
+\qquad
+\boxed{\|A-A_k\|_F=
+\left(\sum_{i=k+1}^{r}\sigma_i^2\right)^{1/2}}.
+$
+The spectral norm is controlled by the largest discarded singular value; the Frobenius norm accumulates the squared discarded singular values.
 
 ```{mermaid}
 flowchart TB
