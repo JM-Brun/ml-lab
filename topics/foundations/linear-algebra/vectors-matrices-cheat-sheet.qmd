@@ -119,7 +119,7 @@ Indeed, $A^T(1,-1,-1)^T=0$. This vector is a normal to the reachable plane: ever
 - Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5th ed.: vector spaces, linear transformations, orthogonality and the four fundamental subspaces.
 - Gilbert Strang, [The Four Fundamental Subspaces: 4 Lines](https://web.mit.edu/~linalg/webpage/Essays/newpaper_ver3.pdf): formal statement and geometric relationships among the four subspaces.
 
-[Full explanation](vectors-matrices.qmd) · [Flashcards](vectors-matrices-flashcards.qmd) · [Français](../../../../fr/topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.html)
+[Full explanation](vectors-matrices.qmd) · [Flashcards](vectors-matrices-flashcards.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.html)
 
 **Compare the concepts:** [PCA vs SVD, eigenvalues vs singular values, and numerical rank](linear-algebra-comparisons.qmd)
 
