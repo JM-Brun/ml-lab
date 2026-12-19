@@ -1,11 +1,11 @@
 ---
+lang: en
 title: "Singular value decomposition"
 subtitle: "A universal orthogonal factorisation of a matrix"
-lang: en
 ---
 
 ::: {.callout-warning}
-**Status: pedagogical draft.** The pedagogical source shortlist was curated in [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788). Numerical-analysis review remains open.
+**Status: pedagogical draft.** Source curation is recorded in the project registry; independent mathematical and numerical-analysis review remains open.
 :::
 
 ## Revision artefacts
@@ -21,10 +21,20 @@ For $A\in\mathbb R^{m\times n}$, the full SVD is
 $$
 A=U\Sigma V^T,
 $$
-where $U\in\mathbb R^{m\times m}$ and $V\in\mathbb R^{n\times n}$ are orthogonal; $\Sigma\in\mathbb R^{m\times n}$ is diagonal-shaped with nonnegative singular values. The compact SVD retains only the $r=\operatorname{rank}(A)$ nonzero singular directions:
+where $U\in\mathbb R^{m\times m}$ and $V\in\mathbb R^{n\times n}$ are orthogonal; $\Sigma\in\mathbb R^{m\times n}$ is diagonal-shaped. Writing $q=\min(m,n)$, the singular values are conventionally ordered $\sigma_1\ge\cdots\ge\sigma_q\ge0$.
+
+The **thin/economy SVD** removes only the structurally unnecessary columns of the full factors:
 $$
-A=U_r\Sigma_rV_r^T.
+A=U_q\Sigma_qV_q^T,
 $$
+with $U_q\in\mathbb R^{m\times q}$, $\Sigma_q\in\mathbb R^{q\times q}$ and $V_q\in\mathbb R^{n\times q}$. It retains zero singular values when the matrix is rank-deficient.
+
+The **rank-compact SVD** retains only the $r=\operatorname{rank}(A)$ nonzero singular directions:
+$$
+A=U_r\Sigma_rV_r^T,
+$$
+with $U_r\in\mathbb R^{m\times r}$, $\Sigma_r\in\mathbb R^{r\times r}$ and $V_r\in\mathbb R^{n\times r}$. It is smaller than the thin SVD when $r<q$.
+For complex matrices, the corresponding factors are unitary and the decomposition is $A=U\Sigma V^*$, where $^*$ denotes conjugate transpose. Unless stated otherwise, the calculations below use real matrices.
 
 ::: {.callout-tip .key-takeaway}
 **Core idea:** every matrix acts as an orthogonal change of input coordinates, a nonnegative stretch, then an orthogonal change of output coordinates.
@@ -59,9 +69,78 @@ Nonzero left singular vectors are eigenvectors of $AA^T$.
 
 This is a conceptual derivation, not a recommendation to compute SVD by explicitly forming $A^TA$: doing so can square the condition number and worsen numerical accuracy.
 
-## 4. Worked example
+## 4. Worked example: a rectangular matrix
 
-For $A=\begin{bmatrix}3&0\\0&1\end{bmatrix}$, one SVD is $U=I$, $V=I$ and $\Sigma=\operatorname{diag}(3,1)$. The coordinate axes are left and right singular directions. For a general matrix, input and output directions differ and $U$ need not equal $V$.
+Let
+$$
+A=\begin{bmatrix}
+1&0\\
+1&0\\
+0&2
+\end{bmatrix}\in\mathbb R^{3\times2}.
+$$
+First compute
+$$
+A^TA=\begin{bmatrix}2&0\\0&4\end{bmatrix}.
+$$
+Its eigenvalues are 4 and 2, so the singular values, ordered decreasingly, are $\sigma_1=2$ and $\sigma_2=\sqrt2$. Corresponding right singular vectors are
+$$
+v_1=\begin{bmatrix}0\\1\end{bmatrix},
+\qquad
+v_2=\begin{bmatrix}1\\0\end{bmatrix}.
+$$
+Using $u_i=Av_i/\sigma_i$ gives
+$$
+u_1=\begin{bmatrix}0\\0\\1\end{bmatrix},
+\qquad
+u_2=\frac1{\sqrt2}\begin{bmatrix}1\\1\\0\end{bmatrix}.
+$$
+A third orthonormal column completes $U$:
+$$
+u_3=\frac1{\sqrt2}\begin{bmatrix}1\\-1\\0\end{bmatrix}.
+$$
+This vector is perpendicular to both $u_1$ and $u_2$ and has unit norm, so the three columns form an orthonormal basis of the output space. Its sign could be reversed without changing the validity of the SVD.
+
+Thus one full SVD is
+$$
+U=\begin{bmatrix}
+0&1/\sqrt2&1/\sqrt2\\
+0&1/\sqrt2&-1/\sqrt2\\
+1&0&0
+\end{bmatrix},\quad
+\Sigma=\begin{bmatrix}2&0\\0&\sqrt2\\0&0\end{bmatrix},\quad
+V=\begin{bmatrix}0&1\\1&0\end{bmatrix}.
+$$
+The dimensions are $3\times3$, $3\times2$ and $2\times2$, respectively. Verify the reconstruction explicitly:
+$$
+U\Sigma V^T=
+\begin{bmatrix}0&1\\0&1\\2&0\end{bmatrix}
+\begin{bmatrix}0&1\\1&0\end{bmatrix}
+=
+\begin{bmatrix}1&0\\1&0\\0&2\end{bmatrix}=A.
+$$
+This check simultaneously verifies the singular-value ordering, matrix dimensions and orientation of the singular vectors.
+
+Here $\operatorname{rank}(A)=2$. The rank-compact SVD drops the third column of $U$ and the zero row of $\Sigma$: $U_r$ is $3\times2$, $\Sigma_r$ is $2\times2$, and $V_r$ is $2\times2$. This illustrates why full and compact SVD have different shapes even though both reconstruct the same matrix.
+
+
+### A rank-deficient example: thin versus rank-compact SVD
+
+For
+$$
+B=\begin{bmatrix}3&0\\0&0\end{bmatrix},
+$$
+the thin SVD has $U_q=I_2$, $\Sigma_q=\operatorname{diag}(3,0)$ and $V_q=I_2$. It retains the zero singular value because $q=2$.
+
+The rank-compact SVD uses only the nonzero singular direction:
+$$
+U_r=\begin{bmatrix}1\\0\end{bmatrix},
+\qquad
+\Sigma_r=[3],
+\qquad
+V_r=\begin{bmatrix}1\\0\end{bmatrix}.
+$$
+Here $r=1<q=2$. Both factorizations reconstruct $B$, but the rank-compact factors omit the null singular direction.
 
 ## 5. Rank and low-rank approximation
 
@@ -78,17 +157,17 @@ This underlies compression, denoising and low-dimensional representation.
 
 ## 6. Connection to PCA
 
-For centred data $X\in\mathbb R^{n\times p}$ with $X=U\Sigma V^T$:
+For a centred data matrix $X\in\mathbb R^{n\times p}$, with $n>1$ and $X=U\Sigma V^T$:
 $$
 \frac{1}{n-1}X^TX
 =V\frac{\Sigma^T\Sigma}{n-1}V^T.
 $$
-The right singular vectors are principal directions; covariance eigenvalues are $\sigma_i^2/(n-1)$.
+The right singular vectors are principal directions; the nonzero covariance eigenvalues are $\sigma_i^2/(n-1)$. Because $X$ is centred, $\operatorname{rank}(X)\le n-1$. Thus, when $p>n$, the $p\times p$ sample covariance has at least $p-n+1$ zero eigenvalues: at least one zero singular value is already among the $n$ thin-SVD values, and the remaining $p-n$ feature-space null directions are omitted by the thin SVD. The count can be larger if $X$ has further rank deficiency.
 
 ## 7. Numerical computation
 
 The $A^TA$ relation explains the mathematics, but robust numerical software uses algorithms designed for the SVD itself (e.g. bidiagonal reduction followed by iterative diagonalisation). Distinguish:
-- full, compact/economy and truncated SVD;
+- full, thin/economy, rank-compact and truncated SVD;
 - exact rank from numerical rank under a tolerance;
 - exact truncated methods from approximate randomized algorithms.
 
@@ -120,7 +199,7 @@ The $A^TA$ relation explains the mathematics, but robust numerical software uses
 - [EECS 245 — Computing and Visualizing the SVD](https://notes.eecs245.org/singular-value-decomposition/computing-svd/): three-stage geometry.
 - [Andréa Gourion — Interactive Linear Algebra](https://andreagourion.com/animations): SVD and rank-$k$ approximation (non-commercial-use restriction stated by creator).
 
-Wiki Knowledge source IDs (curated in PR #788): `src-illinois-interactive-svd`, `src-tudelft-svd-notes`, `src-eecs245-svd-course-notes`, `src-gourion-linear-algebra-animations`.
+Private Wiki Knowledge source IDs: `src-illinois-interactive-svd`, `src-tudelft-svd-notes`, `src-eecs245-svd-course-notes`, `src-gourion-linear-algebra-animations`. Source curation is integrated; independent mathematical and numerical-analysis review remains open.
 
 ## Further reading
 
