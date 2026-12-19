@@ -1,11 +1,11 @@
 ---
+lang: en
 title: "Eigenvalues & eigenvectors — flashcards"
 subtitle: "Active recall on invariant directions, multiplicity and symmetry"
-lang: en
 ---
 
 ::: {.callout-warning}
-**Status: pedagogical draft.** Source review is tracked in Wiki Knowledge PR #788.
+**Status: pedagogical draft.** Source curation is recorded in the project registry; independent mathematical and pedagogical review remains open.
 :::
 
 <details><summary><strong>1 · What makes v an eigenvector of A?</strong></summary>
@@ -61,7 +61,7 @@ For an eigenvalue, $1\leq \dim E_\lambda\leq$ its algebraic multiplicity.
 
 <details><summary><strong>11 · Can a real matrix have complex eigenvalues?</strong></summary>
 
-Yes. Non-real eigenvalues occur in conjugate pairs for real matrices; real eigenvectors are not guaranteed.
+Yes. Non-real eigenvalues occur in conjugate pairs for real matrices. An eigenvector associated with a non-real eigenvalue cannot be a nonzero real vector.
 </details>
 
 <details><summary><strong>12 · What does a negative real eigenvalue do?</strong></summary>
