@@ -13,6 +13,17 @@ lang: fr
 - [Fiche visuelle](pca-cheat-sheet.qmd)
 - [Flashcards — rappel actif](pca-flashcards.qmd)
 
+## Objectifs d'apprentissage et prérequis
+
+À l'issue de cette leçon, vous devriez pouvoir :
+- formuler la première composante principale comme un problème de maximisation de variance sous contrainte ;
+- obtenir la solution par vecteur propre à l'aide du quotient de Rayleigh ;
+- calculer les scores, les projections orthogonales et les reconstructions de rang $k$ ;
+- interpréter la variance expliquée et relier l'ACP à la SVD ;
+- repérer les effets de la mise à l'échelle, de la fuite de données et de l'instabilité des sous-espaces propres.
+
+**Prérequis :** moyennes et covariance empirique ; produit matriciel et transposition ; orthogonalité, valeurs propres et vecteurs propres ; optimisation élémentaire sous contrainte de norme unitaire. Revoir au besoin [vecteurs et matrices](../../topics/foundations/linear-algebra/vectors-matrices.qmd) et [valeurs propres et vecteurs propres](../../topics/foundations/linear-algebra/eigenvalues-eigenvectors.qmd).
+
 ## 1. Le problème
 
 L'analyse en composantes principales (ACP) construit une représentation linéaire de dimension réduite qui préserve autant que possible la variance totale sous projection orthogonale.
