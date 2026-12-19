@@ -1,4 +1,5 @@
 ---
+lang: en
 title: "PCA — flashcards"
 subtitle: "Retrieval practice: explain the mechanism, not just the acronym"
 ---
@@ -24,13 +25,13 @@ The covariance matrix is real symmetric, so it admits an orthonormal eigenbasis.
 <details>
 <summary><strong>3 · What is the difference between scores and loadings?</strong></summary>
 
-Scores are observation coordinates in component space ($Z=X_cW_k$). Loadings describe how original variables contribute to the component directions; exact scaling conventions vary by definition and software.
+Scores are observation coordinates in component space ($Z=X_cW_k$); the columns $w_i$ of $W$ are direction coefficients. Loadings are scaled feature–component quantities, not a unique synonym for $w_i$: one common loading convention uses the scaled eigenvector $\sqrt{\lambda_i}w_i$. For feature $j$ with standard deviation $s_j>0$, its correlation with component score $i$ is $\sqrt{\lambda_i}w_{ji}/s_j$ (its covariance with that score is $\lambda_iw_{ji}$). Software conventions must be checked.
 </details>
 
 <details>
 <summary><strong>4 · How are PCA eigenvalues related to singular values?</strong></summary>
 
-For $X_c=U\Sigma V^T$ and sample covariance $S=X_c^TX_c/(n-1)$, $\lambda_i=\sigma_i^2/(n-1)$. Columns of $V$ are principal directions.
+Assume $n\ge2$ and let $r=\operatorname{rank}(X_c)$. For the $r$ positive eigenvalues of $S=X_c^TX_c/(n-1)$, $\lambda_i=\sigma_i^2/(n-1)$; the remaining $p-r$ eigenvalues of the $p\times p$ covariance matrix are zero. If $p>n$, a thin SVD omits $p-n$ additional feature-space null directions.
 </details>
 
 <details>
@@ -42,7 +43,7 @@ No. PCA is unsupervised and optimises variance / squared reconstruction, not pre
 <details>
 <summary><strong>6 · Why is feature standardisation not automatic?</strong></summary>
 
-It changes the geometry by changing feature weights. It is appropriate when scale differences are nuisance effects, but may be misleading when units and magnitudes carry meaningful relative information.
+It changes the geometry by changing feature weights. It is appropriate when scale differences are nuisance effects, but may be misleading when units and magnitudes carry meaningful relative information. A constant feature has zero standard deviation and must be handled before standardising by division by the standard deviation.
 </details>
 
 <details>
@@ -79,7 +80,7 @@ PCA describes variation around the mean. Without centring, the leading direction
 <details>
 <summary><strong>12 · What does an explained-variance ratio measure?</strong></summary>
 
-For component $i$, it is $\lambda_i/\sum_j\lambda_j$: the fraction of total variance represented by that component.
+For component $i$, it is $\lambda_i/\sum_j\lambda_j$ when total variance is positive: the fraction of total variance represented by that component. If all centred features are constant, the denominator is zero and the ratio is undefined.
 </details>
 
 <details>

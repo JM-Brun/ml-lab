@@ -44,8 +44,8 @@ topics:
         intended_use: "Model the central visual explanation of matrix-vector multiplication."
         caveat: "Main exposition uses 2D examples; complement with rectangular maps and abstract spaces."
     format_gaps:
-      flashcards: "No independent deck selected; create original cards after mathematical validation."
-      cheat_sheet: "No single external reference covers the full foundations scope; create a compact in-repository revision card."
+      flashcards: "No external deck selected; original ML Lab flashcards exist and await independent mathematical and pedagogical validation."
+      cheat_sheet: "No single external reference covers the full foundations scope; the existing in-repository visual cheat sheet fills this format and awaits independent mathematical and pedagogical validation."
   eigenvalues-eigenvectors:
     status: ingested
     wiki_concept_id: null
@@ -92,7 +92,7 @@ topics:
         intended_use: "Cross-topic inspiration for a consistent visual language."
         caveat: "Non-commercial use only is stated; link to the original and do not adapt assets without permission."
     format_gaps:
-      flashcards: "No dedicated eigenvalue flashcard deck selected; create original cards after mathematical validation."
+      flashcards: "No external eigenvalue deck selected; original ML Lab flashcards exist and await independent validation."
   svd:
     status: ingested
     wiki_concept_id: null
@@ -139,8 +139,8 @@ topics:
         intended_use: "Cross-topic inspiration shared with the eigenvalue topic."
         caveat: "Non-commercial use only is stated; do not adapt assets without permission."
     format_gaps:
-      flashcards: "No dedicated SVD flashcard deck selected; create original cards after mathematical validation."
-      cheat_sheet: "No standalone SVD cheat sheet selected as a primary teaching resource; build the revision summary from the validated synthesis."
+      flashcards: "No external SVD deck selected; original ML Lab flashcards exist and await independent mathematical and numerical-analysis validation."
+      cheat_sheet: "No external standalone SVD cheat sheet selected; the in-repository visual cheat sheet exists and awaits independent validation."
   pca:
     status: ingested
     wiki_concept_id: principal-component-analysis
@@ -197,7 +197,7 @@ topics:
         intended_use: "Reference for the mathematical narrative and PCA–SVD connection."
         caveat: "Assumes working knowledge of linear algebra; complement with statistical references."
     format_gaps:
-      flashcards: "No dedicated PCA flashcard deck selected after review; create original cards from the validated ML Lab synthesis."
+      flashcards: "No external PCA deck selected after review; original ML Lab flashcards exist and await independent validation."
     not_selected:
       - url: "https://www.studley.ai/study-sets/mathematics/principal-component-analysis/flashcards"
         reason: "Deck title suggests PCA, but much of its content concerns SVD, matrix norms and matrix completion; too mixed for a PCA-specific recommendation."

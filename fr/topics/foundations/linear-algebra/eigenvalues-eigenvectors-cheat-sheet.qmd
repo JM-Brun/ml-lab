@@ -5,7 +5,7 @@ lang: fr
 ---
 
 ::: {.callout-warning}
-**Statut : brouillon pédagogique.** Synthèse originale ; la sélection de sources reste en revue dans [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788).
+**Statut : brouillon pédagogique.** Synthèse originale ; la curation des sources est consignée dans le registre du projet. Les revues mathématique et pédagogique indépendantes restent ouvertes.
 :::
 
 ::: {.callout-tip .key-takeaway}
@@ -37,7 +37,7 @@ Une solution non nulle existe exactement lorsque $\det(A-\lambda I)=0$.
 2. Pour chaque valeur propre, résoudre $(A-\lambda I)v=0$.
 3. L'ensemble des solutions forme le sous-espace propre $E_\lambda=\ker(A-\lambda I)$.
 
-Un vecteur propre est non nul et n'est pas unique : tous ses multiples non nuls engendrent le même sous-espace propre de dimension 1. Pour une matrice réelle, les valeurs propres non réelles apparaissent par paires conjuguées et leurs vecteurs propres sont généralement complexes.
+Un vecteur propre est non nul. Tous ses multiples non nuls engendrent la même droite invariante, incluse dans le sous-espace propre ; ce dernier peut avoir une dimension supérieure à un. Pour une matrice réelle, les valeurs propres non réelles apparaissent par paires conjuguées et les vecteurs propres qui leur sont associés ne peuvent pas être réels non nuls.
 
 ## La multiplicité a deux sens
 

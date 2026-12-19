@@ -5,7 +5,7 @@ lang: en
 ---
 
 ::: {.callout-warning}
-**Status: pedagogical draft.** Original synthesis; the source shortlist remains under review in [Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789).
+**Status: pedagogical draft.** Original synthesis; source curation is recorded in merged [Wiki Knowledge PR #789](https://github.com/JM-Brun/wiki-knowledge/pull/789). Independent mathematical and pedagogical review remains open.
 :::
 
 ::: {.callout-tip .key-takeaway}
@@ -92,21 +92,37 @@ Ax=\begin{bmatrix}
 $$
 Equivalently, this is $2a_1-a_2$, a linear combination of the columns. The two columns are independent, so $\operatorname{rank}(A)=2$; rank–nullity then gives $\dim\ker(A)=2-2=0$. The map is injective, but it cannot reach every point of $\mathbb R^3$: its image is a plane.
 
+
+### Read all four fundamental subspaces in this example
+
+The two independent columns span the reachable-output plane:
+$$
+\operatorname{Col}(A)=\{y\in\mathbb R^3:y_1-y_2-y_3=0\}.
+$$
+Because $A$ has full column rank, $\ker(A)=\{0\}$ and the row space is all of $\mathbb R^2$. The orthogonal complement of the column space is one-dimensional:
+$$
+\ker(A^T)=\operatorname{span}\{(1,-1,-1)^T\}.
+$$
+Indeed, $A^T(1,-1,-1)^T=0$. This vector is a normal to the reachable plane: every output $y=Ax$ satisfies $y_1-y_2-y_3=0$. The example therefore shows why the null space lives in the input space, while the left null space lives in the output space.
+
 ## Check yourself
 
 1. An $m\times n$ matrix maps which space to which? **$\mathbb R^n\to\mathbb R^m$.**
 2. Which subspace contains all inputs sent to zero? **The null space.**
 3. Why is $BA$ the composition “first A, then B”? **Because the rightmost map acts first.**
 4. Does full column rank imply a trivial null space? **Yes, by rank–nullity.**
+5. For an $m\times n$ matrix, where does the left null space live? **In $\mathbb R^m$, the output space.**
+6. What is its geometric role? **It is orthogonal to the column space, so its vectors are normals to the reachable-output space.**
 
 ## Mathematical references
 
 - Gilbert Strang, *[Introduction to Linear Algebra](https://wellesleycambridge.com/books/introduction-to-linear-algebra-5th-edition)*, 5th ed.: vector spaces, linear transformations, orthogonality and the four fundamental subspaces.
 - Gilbert Strang, [The Four Fundamental Subspaces: 4 Lines](https://web.mit.edu/~linalg/webpage/Essays/newpaper_ver3.pdf): formal statement and geometric relationships among the four subspaces.
 
-[Full explanation](vectors-matrices.qmd) · [Flashcards](vectors-matrices-flashcards.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd)
+[Full explanation](vectors-matrices.qmd) · [Flashcards](vectors-matrices-flashcards.qmd)
 
 **Compare the concepts:** [PCA vs SVD, eigenvalues vs singular values, and numerical rank](linear-algebra-comparisons.qmd)
 
 
 [Applied exercises](applied-exercises.qmd)
+ 

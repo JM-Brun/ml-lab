@@ -5,7 +5,7 @@ lang: fr
 ---
 
 ::: {.callout-warning}
-**Statut : brouillon pédagogique.** Les sources pédagogiques ont été sélectionnées et documentées dans [Wiki Knowledge PR #788](https://github.com/JM-Brun/wiki-knowledge/pull/788). La revue d'analyse numérique reste ouverte.
+**Statut : brouillon pédagogique.** La curation des sources est consignée dans le registre du projet ; les revues mathématique et d'analyse numérique indépendantes restent à mener.
 :::
 
 ## Supports de révision
@@ -21,10 +21,20 @@ Pour $A\in\mathbb R^{m\times n}$, la SVD complète s'écrit
 $$
 A=U\Sigma V^T,
 $$
-où $U$ et $V$ sont orthogonales et $\Sigma$ est diagonale au sens rectangulaire, avec des valeurs singulières non négatives. La SVD compacte de rang $r=\operatorname{rang}(A)$ est
+où $U\in\mathbb R^{m\times m}$ et $V\in\mathbb R^{n\times n}$ sont orthogonales ; $\Sigma\in\mathbb R^{m\times n}$ est diagonale au sens rectangulaire. En posant $q=\min(m,n)$, les valeurs singulières sont conventionnellement ordonnées $\sigma_1\ge\cdots\ge\sigma_q\ge0$.
+
+La **SVD mince/économique** supprime uniquement les colonnes structurellement superflues des facteurs complets :
 $$
-A=U_r\Sigma_rV_r^T.
+A=U_q\Sigma_qV_q^T,
 $$
+avec $U_q\in\mathbb R^{m\times q}$, $\Sigma_q\in\mathbb R^{q\times q}$ et $V_q\in\mathbb R^{n\times q}$. Elle conserve les valeurs singulières nulles lorsque la matrice est de rang déficient.
+
+La **SVD compacte au sens du rang** ne conserve que les $r=\operatorname{rang}(A)$ directions singulières non nulles :
+$$
+A=U_r\Sigma_rV_r^T,
+$$
+avec $U_r\in\mathbb R^{m\times r}$, $\Sigma_r\in\mathbb R^{r\times r}$ et $V_r\in\mathbb R^{n\times r}$. Elle est plus petite que la SVD mince lorsque $r<q$.
+Pour les matrices complexes, les facteurs sont unitaires et la décomposition s'écrit $A=U\Sigma V^*$, où $^*$ désigne la transposée conjuguée. Sauf indication contraire, les calculs qui suivent portent sur des matrices réelles.
 
 ::: {.callout-tip .key-takeaway}
 **Idée centrale :** toute matrice agit par changement orthogonal de coordonnées, dilatation non négative, puis changement orthogonal de base de sortie.
@@ -58,9 +68,68 @@ Les vecteurs singuliers gauches non nuls sont les vecteurs propres de $AA^T$.
 
 C'est une dérivation conceptuelle, pas une recommandation de calculer la SVD en formant explicitement $A^TA$ : cette opération peut mettre le carré du conditionnement et dégrader la précision numérique.
 
-## 4. Exemple
+## 4. Exemple calculé : une matrice rectangulaire
 
-Pour $A=\begin{bmatrix}3&0\\0&1\end{bmatrix}$, une SVD est $U=I$, $V=I$ et $\Sigma=\operatorname{diag}(3,1)$. Pour une matrice générale, les directions d'entrée et de sortie diffèrent et $U$ n'est pas nécessairement égal à $V$.
+Considérons
+$$
+A=\begin{bmatrix}
+1&0\\
+1&0\\
+0&2
+\end{bmatrix}\in\mathbb R^{3\times2}.
+$$
+Calculons d'abord
+$$
+A^TA=\begin{bmatrix}2&0\\0&4\end{bmatrix}.
+$$
+Ses valeurs propres sont 4 et 2 ; les valeurs singulières, classées par ordre décroissant, sont donc $\sigma_1=2$ et $\sigma_2=\sqrt2$. Les vecteurs singuliers droits associés sont
+$$
+v_1=\begin{bmatrix}0\\1\end{bmatrix},
+\qquad
+v_2=\begin{bmatrix}1\\0\end{bmatrix}.
+$$
+En utilisant $u_i=Av_i/\sigma_i$, on obtient
+$$
+u_1=\begin{bmatrix}0\\0\\1\end{bmatrix},
+\qquad
+u_2=\frac1{\sqrt2}\begin{bmatrix}1\\1\\0\end{bmatrix}.
+$$
+On complète $U$ par un troisième vecteur orthonormé :
+$$
+u_3=\frac1{\sqrt2}\begin{bmatrix}1\\-1\\0\end{bmatrix}.
+$$
+Une SVD complète est alors
+$$
+U=\begin{bmatrix}
+0&1/\sqrt2&1/\sqrt2\\
+0&1/\sqrt2&-1/\sqrt2\\
+1&0&0
+\end{bmatrix},\quad
+\Sigma=\begin{bmatrix}2&0\\0&\sqrt2\\0&0\end{bmatrix},\quad
+V=\begin{bmatrix}0&1\\1&0\end{bmatrix}.
+$$
+Les dimensions sont respectivement $3\times3$, $3\times2$ et $2\times2$ ; leur produit redonne bien $A=U\Sigma V^T$.
+
+Ici, $\operatorname{rang}(A)=2$. La SVD compacte au sens du rang supprime la troisième colonne de $U$ et la ligne nulle de $\Sigma$ : $U_r$ est de dimension $3\times2$, $\Sigma_r$ de dimension $2\times2$ et $V_r$ de dimension $2\times2$. La SVD complète et la SVD compacte reconstruisent donc la même matrice, mais leurs dimensions diffèrent.
+
+
+### Exemple de rang déficient : SVD mince et compacte au sens du rang
+
+Considérons
+$$
+B=\begin{bmatrix}3&0\\0&0\end{bmatrix}.
+$$
+La SVD mince utilise $U_q=I_2$, $\Sigma_q=\operatorname{diag}(3,0)$ et $V_q=I_2$. Elle conserve la valeur singulière nulle puisque $q=2$.
+
+La SVD compacte au sens du rang ne conserve que la direction singulière non nulle :
+$$
+U_r=\begin{bmatrix}1\\0\end{bmatrix},
+\qquad
+\Sigma_r=[3],
+\qquad
+V_r=\begin{bmatrix}1\\0\end{bmatrix}.
+$$
+Ici, $r=1<q=2$. Les deux factorisations reconstruisent $B$, mais les facteurs compacts omettent la direction singulière associée au noyau.
 
 ## 5. Rang et approximation
 
@@ -73,13 +142,15 @@ $$
 \|A-A_k\|_F^2=\sum_{i=k+1}^{r}\sigma_i^2.
 $$
 
+Cette propriété fonde notamment la compression, le débruitage et les représentations de dimension réduite.
+
 ## 6. Lien avec l'ACP
 
-Pour des données centrées $X=U\Sigma V^T$ :
+Pour une matrice de données centrées $X\in\mathbb R^{n\times p}$, avec $n>1$ et $X=U\Sigma V^T$ :
 $$
 \frac{1}{n-1}X^TX=V\frac{\Sigma^T\Sigma}{n-1}V^T.
 $$
-Les vecteurs singuliers droits sont les directions principales ; les valeurs propres de covariance valent $\sigma_i^2/(n-1)$.
+Les vecteurs singuliers droits sont les directions principales ; les valeurs propres non nulles de la covariance valent $\sigma_i^2/(n-1)$. Comme $X$ est centrée, $\operatorname{rang}(X)\le n-1$. Lorsque $p>n$, la covariance empirique ($p\times p$) possède donc au moins $p-n+1$ valeurs propres nulles : au moins une valeur singulière nulle figure déjà parmi les $n$ valeurs de la SVD mince, et les $p-n$ autres directions du noyau dans l'espace des variables sont omises par cette SVD. Une déficience de rang supplémentaire augmente ce nombre.
 
 ## 7. Calcul numérique
 
@@ -117,3 +188,5 @@ La relation avec $A^TA$ explique la théorie, mais les bibliothèques numérique
 - [Andréa Gourion — Interactive Linear Algebra](https://andreagourion.com/animations) : SVD et approximation de rang $k$ (usage non commercial indiqué).
 
 [English version](../../../../topics/foundations/linear-algebra/svd.qmd)
+
+
