@@ -126,5 +126,3 @@ En effet, $A^T(1,-1,-1)^T=0$. Ce vecteur est une normale au plan atteignable : t
 
 
 [Exercices appliqués](applied-exercises.qmd)
-
-[English version](../../../../topics/foundations/linear-algebra/vectors-matrices-cheat-sheet.qmd)
