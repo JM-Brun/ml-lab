@@ -35,7 +35,7 @@ With $q=\min(m,n)$ and $r=\operatorname{rank}(A)$: economy factors have shapes $
 
 <details><summary><strong>6 · What does Eckart–Young–Mirsky guarantee?</strong></summary>
 
-The truncated SVD is a best rank-at-most-k approximation in spectral and Frobenius norms.
+For $0\le k<r$, $A_k=\sum_{i=1}^{k}\sigma_i u_iv_i^T$ minimises $\|A-B\|_2$ and $\|A-B\|_F$ over all matrices $B$ with $\operatorname{rank}(B)\le k$. The optimal errors are $\|A-A_k\|_2=\sigma_{k+1}$ and $\|A-A_k\|_F=\bigl(\sum_{i=k+1}^{r}\sigma_i^2\bigr)^{1/2}$.
 </details>
 
 <details><summary><strong>7 · Why avoid computing SVD through AᵀA?</strong></summary>
