@@ -1,6 +1,6 @@
 ---
 title: "Valeurs propres et vecteurs propres"
-subtitle: "Les directions préservées par une transformation linéaire"
+subtitle: "Les droites invariantes d’une transformation linéaire"
 lang: fr
 ---
 
