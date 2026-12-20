@@ -71,7 +71,7 @@ If $A:U\to V$ and $B:V\to W$, then $BA:U\to W$: composition is read right to lef
 - **Span:** all linear combinations; the subspace reachable from a set of vectors.
 - **Basis:** an independent spanning family; coordinates depend on the chosen basis.
 - **Rank:** number of independent output directions.
-- **Orthogonal matrix:** $Q^TQ=I$; preserves lengths and angles.
+- **Orthogonal matrix:** a square matrix $Q$ with $Q^TQ=QQ^T=I$; preserves lengths and angles.
 - **Affine vs linear:** $Ax+b$ is linear only when $b=0$.
 
 ## A worked example, step by step
