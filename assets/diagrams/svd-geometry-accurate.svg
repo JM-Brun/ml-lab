@@ -1,9 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" role="img" aria-labelledby="title desc">
 <title id="title">The three geometric stages of the singular value decomposition</title>
-<desc id="desc">A unit circle is reoriented by V transpose, stretched along orthogonal axes by singular values in Sigma to form an ellipse, then reoriented by U into the output ellipse.</desc>
-<defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#176b87" stroke-width="1.2"/></marker></defs>
-<g fill="none" stroke="#176b87" stroke-width="3"><circle cx="125" cy="145" r="68"/><ellipse cx="450" cy="145" rx="105" ry="48"/><ellipse cx="775" cy="145" rx="105" ry="48" transform="rotate(-28 775 145)"/></g>
-<g stroke="#9aabb4" stroke-width="1.6" fill="none"><path d="M125 145L193 145M125 145L125 77M450 145L555 145M450 145L450 97M775 145L867 96M775 145L730 85"/></g>
-<g stroke="#176b87" stroke-width="2.5" fill="none" marker-end="url(#arr)"><path d="M220 145H325M575 145H675"/></g>
-<g fill="#344b59" font-family="sans-serif" font-size="18" text-anchor="middle"><text x="125" y="250">Input unit circle</text><text x="450" y="250">Σ: axis-wise scaling</text><text x="775" y="250">Output ellipse</text><text x="270" y="125" font-size="16">Vᵀ</text><text x="625" y="125" font-size="16">U</text><text x="450" y="285" font-size="14">Both singular values are nonnegative; σ₁ is the larger.</text><text x="450" y="310" font-size="12">Orthogonal changes of coordinates preserve lengths and angles</text></g>
+<desc id="desc">The input unit circle is expressed in the right-singular-vector basis v1 and v2 by V transpose. Sigma scales these perpendicular directions by the nonnegative singular values sigma1 and sigma2, with sigma1 at least sigma2, producing an axis-aligned ellipse. U then rotates the ellipse into the output orientation, whose principal directions are u1 and u2.</desc>
+<defs>
+  <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#176b87" stroke-width="1.2"/></marker>
+</defs>
+<g fill="none" stroke="#176b87" stroke-width="3">
+  <circle cx="125" cy="145" r="68"/>
+  <ellipse cx="450" cy="145" rx="105" ry="48"/>
+  <ellipse cx="775" cy="145" rx="105" ry="48" transform="rotate(-28 775 145)"/>
+</g>
+<g fill="none" stroke="#9aabb4" stroke-width="1.5">
+  <path d="M125 145L193 145M125 145L125 77" stroke-dasharray="4 4"/>
+  <path d="M450 145H555M450 145V97"/>
+  <path d="M775 145L867 96M775 145L798 188"/>
+</g>
+<g fill="none" stroke="#176b87" stroke-width="2.5" marker-end="url(#arr)">
+  <path d="M125 145L175 120"/>
+  <path d="M125 145L150 95"/>
+  <path d="M450 145L540 145"/>
+  <path d="M450 145L450 103"/>
+  <path d="M775 145L857 102"/>
+  <path d="M775 145L795 181"/>
+  <path d="M220 145H325M575 145H675"/>
+</g>
+<g fill="#176b87" font-family="sans-serif" font-size="13">
+  <text x="174" y="115">v₁</text><text x="151" y="91">v₂</text>
+  <text x="535" y="163">σ₁</text><text x="458" y="105">σ₂</text>
+  <text x="850" y="96">u₁</text><text x="800" y="190">u₂</text>
+</g>
+<g fill="#344b59" font-family="sans-serif" font-size="17" text-anchor="middle">
+  <text x="125" y="250">Input unit circle</text>
+  <text x="450" y="250">Axis-wise scaling</text>
+  <text x="775" y="250">Output ellipse</text>
+  <text x="270" y="125" font-size="15">Vᵀ</text>
+  <text x="625" y="125" font-size="15">U</text>
+  <text x="450" y="285" font-size="14">0 ≤ σ₂ ≤ σ₁ · σ₁ and σ₂ are the semi-axis lengths here</text>
+  <text x="450" y="315" font-size="12">Orthogonal factors change orientation; Σ changes lengths.</text>
+</g>
 </svg>
