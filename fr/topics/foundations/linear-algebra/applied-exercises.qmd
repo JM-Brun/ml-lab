@@ -175,7 +175,7 @@ Les valeurs singulières sont $3$ et $2$, dans l'ordre décroissant. L'applicati
 
 ### Exercice 6 — Quantifier une approximation de rang un
 
-Une matrice possède les valeurs singulières $\sigma_1=4$ et $\sigma_2=1$.
+Une matrice de rang exactement deux possède les valeurs singulières non nulles $\sigma_1=4$ et $\sigma_2=1$.
 
 1. Quelle est l'erreur de reconstruction en norme de Frobenius si l'on ne conserve que le premier triplet singulier ?
 2. Quelle est l'erreur en norme spectrale ?
