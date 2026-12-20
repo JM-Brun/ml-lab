@@ -12,7 +12,7 @@ lang: fr
 **Modèle mental :** la SVD décompose une application en changement orthogonal de coordonnées à l'entrée, dilatations non négatives selon des axes, puis changement orthogonal à la sortie.
 :::
 
-![La SVD sépare les coordonnées d'entrée, les dilatations axiales et les coordonnées de sortie.](../../../../assets/diagrams/svd-geometry-accurate-fr.svg){width=100% fig-alt="La SVD sépare les coordonnées d'entrée, les dilatations axiales et les coordonnées de sortie."}
+![La SVD exprime les directions singulières droites, les met à l'échelle selon Σ, puis les réoriente dans l'espace de sortie.](../../../../assets/diagrams/svd-geometry-accurate-fr.svg){width=100% fig-alt="La SVD sépare les coordonnées d'entrée, les dilatations axiales et les coordonnées de sortie."}
 
 ## La géométrie en trois étapes
 
