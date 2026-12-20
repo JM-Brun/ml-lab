@@ -34,7 +34,7 @@
   <text x="775" y="250">Ellipse de sortie</text>
   <text x="270" y="125" font-size="15">Vᵀ</text>
   <text x="625" y="125" font-size="15">U</text>
-  <text x="450" y="285" font-size="14">0 ≤ σ₂ ≤ σ₁ · σ₁ et σ₂ sont ici les demi-axes de l'ellipse</text>
+  <text x="450" y="285" font-size="14">0 < σ₂ ≤ σ₁ · illustration de rang plein ; σ₁ et σ₂ sont les demi-axes</text>
   <text x="450" y="315" font-size="12">Les facteurs orthogonaux changent l'orientation ; Σ change les longueurs.</text>
 </g>
 </svg>
