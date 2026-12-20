@@ -102,10 +102,10 @@ $$
 \Longrightarrow y=0.
 $$
 The eigenspace is exactly
-$
+$$
 E_1=\ker(J-I)=\left\{\begin{bmatrix}x\\0\end{bmatrix}:x\in\mathbb R\right\}
 =\operatorname{span}\left\{\begin{bmatrix}1\\0\end{bmatrix}\right\}.
-$
+$$
 Its dimension is therefore 1, although the algebraic multiplicity is 2. A diagonalization of a $2\times2$ matrix requires two independent eigenvectors, so $J$ is not diagonalizable. This makes the distinction between algebraic and geometric multiplicities explicit.
 
 ## 4. Eigenspaces and multiplicities
