@@ -84,7 +84,7 @@ $$
 $$
 de la variance empirique. Il s'agit d'une propriété de variance/reconstruction, pas d'une garantie d'utilité prédictive.
 
-[Explication complète de l'ACP](pca.qmd) · [Flashcards](pca-flashcards.qmd) · [English](../../../topics/representation/pca-cheat-sheet.qmd)
+[Explication complète de l'ACP](pca.qmd) · [Flashcards](pca-flashcards.qmd)
 
 ## Variance expliquée
 
