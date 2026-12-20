@@ -101,10 +101,10 @@ $$
 \Longrightarrow y=0.
 $$
 Le sous-espace propre est exactement
-$
+$$
 E_1=\ker(J-I)=\left\{\begin{bmatrix}x\\0\end{bmatrix}:x\in\mathbb R\right\}
 =\operatorname{Vect}\left\{\begin{bmatrix}1\\0\end{bmatrix}\right\}.
-$
+$$
 Sa dimension vaut donc 1, alors que la multiplicité algébrique vaut 2. Diagonaliser une matrice $2\times2$ exige deux vecteurs propres indépendants : $J$ n'est donc pas diagonalisable. La distinction entre multiplicités algébrique et géométrique devient ainsi explicite.
 
 ## 4. Sous-espaces et multiplicités
