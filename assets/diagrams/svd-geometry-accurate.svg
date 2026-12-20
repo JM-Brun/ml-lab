@@ -34,7 +34,7 @@
   <text x="775" y="250">Output ellipse</text>
   <text x="270" y="125" font-size="15">Vᵀ</text>
   <text x="625" y="125" font-size="15">U</text>
-  <text x="450" y="285" font-size="14">0 ≤ σ₂ ≤ σ₁ · σ₁ and σ₂ are the semi-axis lengths here</text>
+  <text x="450" y="285" font-size="14">0 < σ₂ ≤ σ₁ · full-rank illustration; σ₁ and σ₂ are the semi-axis lengths</text>
   <text x="450" y="315" font-size="12">Orthogonal factors change orientation; Σ changes lengths.</text>
 </g>
 </svg>
