@@ -156,7 +156,7 @@ Le noyau est réduit au vecteur nul : l'application est injective. En revanche, 
 | Qu'est-ce que le rang ? | La dimension de l'espace colonne (ou de l'espace ligne) |
 | Que dit le théorème du rang ? | $\operatorname{rang}(A)+\dim\ker(A)=n$ |
 | Que représente un produit matriciel ? | Une composition d'applications linéaires |
-| Qu'est-ce qu'une matrice orthogonale ? | Une matrice carrée réelle $Q$ telle que $Q^TQ=QQ^T=I |
+| Qu'est-ce qu'une matrice orthogonale ? | Une matrice carrée réelle $Q$ telle que $Q^TQ=QQ^T=I$ |
 
 ## Références mathématiques
 
