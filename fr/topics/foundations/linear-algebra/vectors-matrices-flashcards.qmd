@@ -40,7 +40,7 @@ Le produit matriciel représente une composition ; l'application la plus à droi
 
 <details><summary><strong>7 · Que conserve une matrice orthogonale ?</strong></summary>
 
-Les produits scalaires, les longueurs euclidiennes et les angles, car $Q^TQ=I$.
+Pour une matrice orthogonale carrée, $Q^TQ=QQ^T=I$ : elle conserve les produits scalaires, les longueurs euclidiennes et les angles.
 </details>
 
 <details><summary><strong>8 · Quand Ax + b est-elle linéaire ?</strong></summary>
