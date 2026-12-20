@@ -36,6 +36,7 @@ Une combinaison linéaire de vecteurs s'écrit
 $$
 x=\alpha_1v_1+\cdots+\alpha_kv_k.
 $$
+
 L'**espace engendré** par une famille de vecteurs est l'ensemble de toutes leurs combinaisons linéaires. Une famille est **linéairement indépendante** si seule la combinaison dont tous les coefficients sont nuls donne le vecteur nul. Une **base** est une famille à la fois libre et génératrice ; le nombre de ses vecteurs est la dimension de l'espace.
 
 Géométriquement, l'espace engendré décrit toutes les directions accessibles à partir des vecteurs considérés. Une base fournit un système minimal de coordonnées pour décrire cet espace.
@@ -46,6 +47,7 @@ Une application $T:V\to W$ est linéaire si, pour tous vecteurs $x,y$ et scalair
 $$
 T(\alpha x+\beta y)=\alpha T(x)+\beta T(y).
 $$
+
 Choisissons une base $B$ de $V$ et une base $C$ de $W$. La matrice $A\in\mathbb R^{m\times n}$ représentant $T$ vérifie
 $$
 [T(x)]_C=A[x]_B,
@@ -69,10 +71,12 @@ Le **rang** est
 $$
 r=\dim\mathcal C(A)=\dim\mathcal C(A^T).
 $$
+
 Le théorème du rang (ou théorème rang-noyau) affirme
 $$
 \operatorname{rang}(A)+\dim\mathcal N(A)=n.
 $$
+
 L'espace ligne et le noyau sont orthogonaux complémentaires dans $\mathbb R^n$. L'espace colonne et le noyau à gauche sont orthogonaux complémentaires dans $\mathbb R^m$. Ces relations structurent les quatre sous-espaces fondamentaux.
 
 ## 5. Le produit matriciel représente une composition
@@ -81,6 +85,7 @@ Supposons que $A$ représente une application de $U$ vers $V$ et que $B$ représ
 $$
 x\mapsto Ax\mapsto B(Ax).
 $$
+
 L'ordre de lecture est donc de droite à gauche. Si $A$ est de taille $m\times n$ et $B$ de taille $p\times m$, alors $BA$ est de taille $p\times n$. En général, $AB\ne BA$ ; l'un des deux produits peut même ne pas être défini.
 
 Le produit $Ax$ peut aussi se lire comme une combinaison linéaire des colonnes de $A$, pondérées par les coordonnées de $x$.
@@ -95,6 +100,7 @@ et la norme associée est
 $$
 \|x\|_2=\sqrt{x^Tx}.
 $$
+
 Une matrice carrée réelle $Q$ est **orthogonale** si $Q^TQ=QQ^T=I$. Elle préserve les produits scalaires, les longueurs et les angles. Pour des vecteurs complexes, le produit scalaire fait intervenir la transposée conjuguée (et non la simple transposée).
 
 L'orthogonalité est centrale en algèbre linéaire numérique : elle permet de changer de base sans déformer la géométrie euclidienne et intervient notamment dans la SVD et l'ACP.
@@ -107,6 +113,7 @@ A=\begin{bmatrix}1&2\\0&1\\1&1\end{bmatrix},
 \qquad
 x=\begin{bmatrix}2\\-1\end{bmatrix}.
 $$
+
 La matrice $A$ est de taille $3\times2$ : elle transforme donc un vecteur de $\mathbb R^2$ en un vecteur de $\mathbb R^3$. En notant $a_1$ et $a_2$ ses colonnes,
 $$
 Ax=2a_1-a_2
@@ -114,10 +121,12 @@ Ax=2a_1-a_2
 -\begin{bmatrix}2\\1\\1\end{bmatrix}
 =\begin{bmatrix}0\\-1\\1\end{bmatrix}.
 $$
+
 Les deux colonnes sont linéairement indépendantes. Le rang vaut donc $2$. Le théorème du rang donne
 $$
 \dim\mathcal N(A)=2-2=0.
 $$
+
 Le noyau est réduit au vecteur nul : l'application est injective. En revanche, son image est un plan de $\mathbb R^3$, et non tout $\mathbb R^3$. Une application peut donc être injective sans être surjective lorsque les dimensions du départ et de l'arrivée diffèrent.
 
 ## 8. Pourquoi ces notions sont importantes en machine learning
@@ -147,7 +156,7 @@ Le noyau est réduit au vecteur nul : l'application est injective. En revanche, 
 | Qu'est-ce que le rang ? | La dimension de l'espace colonne (ou de l'espace ligne) |
 | Que dit le théorème du rang ? | $\operatorname{rang}(A)+\dim\ker(A)=n$ |
 | Que représente un produit matriciel ? | Une composition d'applications linéaires |
-| Qu'est-ce qu'une matrice orthogonale ? | Une matrice carrée réelle $Q$ telle que $Q^TQ=QQ^T=I$ |
+| Qu'est-ce qu'une matrice orthogonale ? | Une matrice carrée réelle $Q$ telle que $Q^TQ=QQ^T=I |
 
 ## Références mathématiques
 
