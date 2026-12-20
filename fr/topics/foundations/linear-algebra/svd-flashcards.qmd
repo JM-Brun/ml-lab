@@ -81,7 +81,7 @@ Le signe peut changer et des rotations sont possibles dans les sous-espaces asso
 
 <details><summary><strong>15 · Qu'est-ce qui change pour une matrice à coefficients complexes ?</strong></summary>
 
-La SVD utilise des facteurs unitaires et la transposée conjuguée : $A=U\Sigma V^*$, et non la simple transposée.
+Dans la SVD complète complexe, $U$ et $V$ sont unitaires. Dans les formes réduites, leurs colonnes sont orthonormées. La décomposition utilise la transposée conjuguée : $A=U\Sigma V^*$.
 </details>
 
 [Fiche visuelle](svd-cheat-sheet.qmd) · [Explication complète](svd.qmd) · [English](../../../../topics/foundations/linear-algebra/svd-flashcards.qmd)
