@@ -12,7 +12,7 @@ subtitle: "Every matrix as orthogonal change of coordinates, scaling and low-ran
 **Mental model:** the SVD separates a linear map into an input rotation/reflection, axis-wise nonnegative scaling, and an output rotation/reflection.
 :::
 
-![SVD separates input coordinates, axis-wise scaling and output coordinates.](../../../assets/diagrams/svd-geometry-accurate.svg){width=100% fig-alt="SVD separates input coordinates, axis-wise scaling and output coordinates."}
+![SVD maps right singular directions to orthogonal scaled axes, then rotates them into the output orientation.](../../../assets/diagrams/svd-geometry-accurate.svg){width=100% fig-alt="SVD separates input coordinates, axis-wise scaling and output coordinates."}
 
 ## The three-stage geometry
 
