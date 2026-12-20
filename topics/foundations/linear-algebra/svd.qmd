@@ -13,6 +13,16 @@ subtitle: "A universal orthogonal factorisation of a matrix"
 - [Visual cheat sheet](svd-cheat-sheet.qmd)
 - [Flashcards — active recall](svd-flashcards.qmd)
 
+## Learning objectives and prerequisites
+
+After this lesson, you should be able to:
+- distinguish full, thin/economy, rank-compact and truncated SVD by their dimensions and purpose;
+- interpret left and right singular vectors geometrically;
+- derive singular values from the spectrum of $A^TA$ and verify a factorisation;
+- explain low-rank approximation and the link between SVD and PCA.
+
+**Prerequisites:** matrix multiplication and transpose; orthogonality and orthonormal bases; eigenvalues/eigenvectors of symmetric matrices; matrix rank and norms. Review [vectors and matrices](vectors-matrices.qmd) and [eigenvalues and eigenvectors](eigenvalues-eigenvectors.qmd) if needed.
+
 ## 1. Why SVD?
 
 Eigen-decomposition does not provide an orthogonal diagonalisation for every matrix. The singular value decomposition exists for every real or complex matrix, including rectangular and rank-deficient matrices.

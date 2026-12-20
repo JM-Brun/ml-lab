@@ -13,6 +13,17 @@ lang: fr
 - [Fiche visuelle](pca-cheat-sheet.qmd)
 - [Flashcards — rappel actif](pca-flashcards.qmd)
 
+## Objectifs d'apprentissage et prérequis
+
+À l'issue de cette leçon, vous devriez pouvoir :
+- formuler la première composante principale comme un problème de maximisation de variance sous contrainte ;
+- obtenir la solution par vecteur propre à l'aide du quotient de Rayleigh ;
+- calculer les scores, les projections orthogonales et les reconstructions de rang $k$ ;
+- interpréter la variance expliquée et relier l'ACP à la SVD ;
+- repérer les effets de la mise à l'échelle, de la fuite de données et de l'instabilité des sous-espaces propres.
+
+**Prérequis :** moyennes et covariance empirique ; produit matriciel et transposition ; orthogonalité, valeurs propres et vecteurs propres ; optimisation élémentaire sous contrainte de norme unitaire. Revoir au besoin [vecteurs et matrices](../foundations/linear-algebra/vectors-matrices.qmd) et [valeurs propres et vecteurs propres](../foundations/linear-algebra/eigenvalues-eigenvectors.qmd).
+
 ## 1. Le problème
 
 L'analyse en composantes principales (ACP) construit une représentation linéaire de dimension réduite qui préserve autant que possible la variance totale sous projection orthogonale.
@@ -55,7 +66,20 @@ $$
 \max_{\|w\|_2=1} w^TSw.
 $$
 
-Le quotient de Rayleigh montre qu'un maximiseur est un vecteur propre associé à la plus grande valeur propre de $S$. Les directions suivantes sont des vecteurs propres orthonormés, classés par valeurs propres décroissantes. Comme $S$ est semi-définie positive, ses valeurs propres sont non négatives.
+La dérivation par multiplicateur de Lagrange rend explicite le lien avec les vecteurs propres. On maximise $w^TSw$ sous la contrainte $w^Tw=1$, en posant
+$$
+\mathcal L(w,\lambda)=w^TSw-\lambda(w^Tw-1).
+$$
+Comme $S$ est symétrique, la condition de stationnarité donne
+$$
+\nabla_w\mathcal L=2Sw-2\lambda w=0
+\quad\Longrightarrow\quad
+Sw=\lambda w.
+$$
+Toute direction stationnaire est donc un vecteur propre, et la valeur de l'objectif est la valeur propre associée. Le quotient de Rayleigh identifie le maximum global à la plus grande valeur propre. Comme $S$ est semi-définie positive, toutes ses valeurs propres sont non négatives. Les composantes suivantes sont choisies parmi les vecteurs propres orthogonaux, par ordre décroissant des valeurs propres ; la symétrie de $S$ garantit une base propre orthonormée.
+
+Si la plus grande valeur propre est multiple, la première direction n'est pas unique : tout vecteur unitaire du sous-espace propre dominant est optimal. Le sous-espace est alors plus fondamental qu'une base particulière choisie en son sein.
+
 
 ## 3. Projection et reconstruction
 

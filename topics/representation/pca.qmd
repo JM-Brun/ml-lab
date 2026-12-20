@@ -13,6 +13,17 @@ lang: en
 - [Visual cheat sheet](pca-cheat-sheet.qmd)
 - [Flashcards — retrieval practice](pca-flashcards.qmd)
 
+## Learning objectives and prerequisites
+
+After this lesson, you should be able to:
+- formulate the first principal component as a constrained variance-maximisation problem;
+- derive the eigenvector solution using the Rayleigh quotient;
+- compute scores, orthogonal projections and rank-$k$ reconstructions;
+- interpret explained variance and connect PCA to the SVD;
+- identify when scaling, leakage or unstable eigenspaces affect interpretation.
+
+**Prerequisites:** means and sample covariance; matrix multiplication and transpose; orthogonality, eigenvalues/eigenvectors and basic optimisation under a unit-norm constraint. Review [vectors and matrices](../foundations/linear-algebra/vectors-matrices.qmd) and [eigenvalues and eigenvectors](../foundations/linear-algebra/eigenvalues-eigenvectors.qmd) if needed.
+
 ## 1. The problem
 
 Principal component analysis (PCA) constructs a lower-dimensional orthogonal representation that preserves as much total variance as possible under a linear projection.
@@ -54,7 +65,20 @@ $$
 \max_{\|w\|_2=1} w^TSw.
 $$
 
-By the Rayleigh quotient, a maximiser is an eigenvector associated with the largest eigenvalue of $S$. Further directions are orthonormal eigenvectors ordered by decreasing eigenvalue. Since $S$ is positive semidefinite, its eigenvalues are nonnegative.
+A Lagrange-multiplier derivation makes the eigenvector result explicit. Maximise $w^TSw$ subject to $w^Tw=1$, and define
+$$
+\mathcal L(w,\lambda)=w^TSw-\lambda(w^Tw-1).
+$$
+Since $S$ is symmetric, stationarity gives
+$$
+\nabla_w\mathcal L=2Sw-2\lambda w=0
+\quad\Longrightarrow\quad
+Sw=\lambda w.
+$$
+Thus every stationary direction is an eigenvector, and its objective value is the eigenvalue. The Rayleigh quotient identifies the global maximum as the largest eigenvalue. Since $S$ is positive semidefinite, all its eigenvalues are nonnegative. Subsequent components are selected as orthogonal eigenvectors in decreasing eigenvalue order; symmetry of $S$ guarantees an orthonormal eigenbasis.
+
+If the largest eigenvalue is repeated, the first direction is not unique: any unit vector in its leading eigenspace is optimal. The corresponding subspace is more fundamental than a particular basis chosen within it.
+
 
 ## 3. Projection and reconstruction
 
