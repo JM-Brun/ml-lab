@@ -37,14 +37,14 @@ La **SVD mince/économique** supprime uniquement les colonnes structurellement s
 $$
 A=U_q\Sigma_qV_q^T,
 $$
-avec $U_q\in\mathbb R^{m\times q}$, $\Sigma_q\in\mathbb R^{q\times q}$ et $V_q\in\mathbb R^{n\times q}$. Elle conserve les valeurs singulières nulles lorsque la matrice est de rang déficient.
+avec $U_q\in\mathbb R^{m\times q}$, $\Sigma_q\in\mathbb R^{q\times q}$ et $V_q\in\mathbb R^{n\times q}$. Les colonnes de $U_q$ et $V_q$ sont orthonormées ; ces facteurs ne sont généralement pas des matrices carrées orthogonales. Elle conserve les valeurs singulières nulles lorsque la matrice est de rang déficient.
 
 La **SVD compacte au sens du rang** ne conserve que les $r=\operatorname{rang}(A)$ directions singulières non nulles :
 $$
 A=U_r\Sigma_rV_r^T,
 $$
-avec $U_r\in\mathbb R^{m\times r}$, $\Sigma_r\in\mathbb R^{r\times r}$ et $V_r\in\mathbb R^{n\times r}$. Elle est plus petite que la SVD mince lorsque $r<q$.
-Pour les matrices complexes, les facteurs sont unitaires et la décomposition s'écrit $A=U\Sigma V^*$, où $^*$ désigne la transposée conjuguée. Sauf indication contraire, les calculs qui suivent portent sur des matrices réelles.
+avec $U_r\in\mathbb R^{m\times r}$, $\Sigma_r\in\mathbb R^{r\times r}$ et $V_r\in\mathbb R^{n\times r}$. Les colonnes de $U_r$ et $V_r$ sont orthonormées ; ces facteurs ne sont généralement pas des matrices carrées orthogonales. Elle est plus petite que la SVD mince lorsque $r<q$.
+Pour les matrices complexes, les facteurs de la SVD complète sont unitaires. Dans les formes minces/économiques et compactes au sens du rang, les facteurs réduits ont des colonnes orthonormées et ne sont pas des matrices unitaires. La décomposition s'écrit $A=U\Sigma V^*$, où $^*$ désigne la transposée conjuguée. Sauf indication contraire, les calculs qui suivent portent sur des matrices réelles.
 
 ::: {.callout-tip .key-takeaway}
 **Idée centrale :** toute matrice agit par changement orthogonal de coordonnées, dilatation non négative, puis changement orthogonal de base de sortie.
