@@ -175,7 +175,7 @@ The singular values are $3$ and $2$, in descending order. The map swaps the inpu
 
 ### Exercise 6 — Quantifying a rank-one approximation
 
-A matrix has singular values $\sigma_1=4$ and $\sigma_2=1$.
+A rank-two matrix has exactly two nonzero singular values, $\sigma_1=4$ and $\sigma_2=1$.
 
 1. What is the Frobenius reconstruction error when retaining only the leading singular triplet?
 2. What is the spectral-norm error?
