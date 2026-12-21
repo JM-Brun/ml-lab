@@ -191,7 +191,7 @@ The first component explains $2/(2+0)=100\%$ of the total variance. The centred 
 | First component? | Leading eigenvector of the sample covariance |
 | Scores? | $Z=X_cW_k$ |
 | Reconstruction? | $\widehat X_c=X_cW_kW_k^T$ |
-| SVD link? | Right singular vectors of centred $X_c$ are principal directions |
+| SVD link? | Right singular vectors for nonzero singular values span the nonzero-variance principal directions; a thin SVD may omit additional null directions when $p>n$ |
 | Explained variance? | $\lambda_i/\operatorname{tr}(S)$, if total variance is positive |
 | Does high variance imply predictive relevance? | No |
 | Fit before train/test split? | No; fit on training data only |
