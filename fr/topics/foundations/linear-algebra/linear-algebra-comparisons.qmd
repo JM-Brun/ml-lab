@@ -28,14 +28,14 @@ S=\frac{X_c^TX_c}{n-1},
 \qquad
 \lambda_i(S)=\frac{\sigma_i^2}{n-1},\quad i=1,\ldots,q.
 $
-Si $p>n$, la SVD mince omet les $p-n$ directions supplémentaires de $\ker(X_c)$ ; elles complètent le sous-espace propre associé à la valeur propre nulle de la covariance ($p\times p$). Les valeurs singulières nulles conservées dans la SVD mince correspondent elles aussi à des directions de variance nulle. La SVD et la décomposition spectrale de la covariance donnent donc les mêmes sous-espaces principaux de variance non nulle en arithmétique exacte, tandis que la décomposition complète de la covariance représente également tout le sous-espace propre associé à zéro.
+Si $p>n, la SVD mince omet les $p-n$ directions supplémentaires de $\ker(X_c)$ ; elles complètent le sous-espace propre associé à la valeur propre nulle de la covariance ($p\times p$). Les valeurs singulières nulles conservées dans la SVD mince correspondent elles aussi à des directions de variance nulle. La SVD et la décomposition spectrale de la covariance donnent donc les mêmes sous-espaces principaux de variance non nulle en arithmétique exacte, tandis que la décomposition complète de la covariance représente également tout le sous-espace propre associé à zéro.
 
 **Choix déterminants :** le centrage fait partie de l'ACP usuelle fondée sur la covariance ; réduire chaque variable change la métrique et donc le résultat. La SVD, à elle seule, ne décide pas si les données doivent être centrées ou standardisées.
 
 ```{mermaid}
 flowchart LR
  X["Données centrées Xc"] --> D["SVD : Xc = UΣVᵀ"]
- D --> V["Colonnes de V : axes de l’ACP"]
+ D --> V["Colonnes non nulles de V : axes de variance non nulle"]
  D --> S["Valeurs singulières σᵢ"]
  S --> L["Valeurs propres de la covariance : σᵢ² / (n − 1)"]
  C["Covariance : XcᵀXc / (n − 1)"] --> E["Vecteurs et valeurs propres"]
