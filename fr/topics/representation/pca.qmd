@@ -192,7 +192,7 @@ La première composante explique $2/(2+0)=100\%$ de la variance totale. La matri
 | Première composante ? | Vecteur propre dominant de la covariance empirique |
 | Scores ? | $Z=X_cW_k$ |
 | Reconstruction ? | $\widehat X_c=X_cW_kW_k^T$ |
-| Lien SVD ? | Les vecteurs singuliers droits de $X_c$ sont les directions principales |
+| Lien SVD ? | Les vecteurs singuliers droits associés aux valeurs non nulles engendrent les directions de variance non nulle ; si $p>n$, la SVD mince peut omettre des directions supplémentaires du noyau |
 | Variance expliquée ? | $\lambda_i/\operatorname{tr}(S)$, si la variance totale est positive |
 | Variance élevée = pertinence prédictive ? | Non |
 | Ajuster avant le découpage train/test ? | Non, ajuster sur l'entraînement uniquement |
