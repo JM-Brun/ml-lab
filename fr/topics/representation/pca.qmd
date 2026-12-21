@@ -103,9 +103,9 @@ $$
 X_c=U\Sigma V^T,
 $$
 Les colonnes de $V$ associées aux valeurs singulières non nulles sont les directions principales de variance non nulle. En posant $q=\min(n,p)$, les valeurs propres correspondantes de la covariance empirique sont
-$
+$$
 \lambda_i=\frac{\sigma_i^2}{n-1},\qquad i=1,\ldots,q.
-$
+$$
 Si $p>n$, la SVD mince ne représente pas les $p-n$ directions supplémentaires de $\ker(X_c)$ ; elles correspondent à des valeurs propres nulles de la covariance ($p\times p$). Les valeurs singulières nulles conservées dans la SVD mince correspondent elles aussi à des directions de variance nulle.
 
 Calculer directement la SVD évite de former explicitement la matrice de covariance et est souvent préférable numériquement pour des données denses. Le choix de l'algorithme dépend de la taille de la matrice, de sa parcimonie et de la précision recherchée.
