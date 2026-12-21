@@ -101,10 +101,11 @@ If the centred data matrix has SVD
 $$
 X_c=U\Sigma V^T,
 $$
-the columns of $V$ are the principal directions and the sample-covariance eigenvalues are
-$$
-\lambda_i=\frac{\sigma_i^2}{n-1}.
-$$
+The columns of $V$ associated with nonzero singular values are the principal directions with nonzero variance. For $q=\min(n,p)$, the corresponding sample-covariance eigenvalues are
+$
+\lambda_i=\frac{\sigma_i^2}{n-1},\qquad i=1,\ldots,q.
+$
+If $p>n$, the thin SVD does not include the additional $p-n$ directions in $\ker(X_c)$; these are zero-eigenvalue directions of the $p\times p$ covariance matrix. Zero singular values retained within the thin SVD also correspond to zero-variance directions.
 
 Computing the SVD directly avoids explicitly forming the covariance matrix and is often preferable numerically for dense data. The algorithm choice depends on matrix size, sparsity and accuracy requirements.
 
