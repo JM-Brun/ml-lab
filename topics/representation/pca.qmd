@@ -101,10 +101,11 @@ If the centred data matrix has SVD
 $$
 X_c=U\Sigma V^T,
 $$
-the columns of $V$ are the principal directions and the sample-covariance eigenvalues are
+The columns of $V$ associated with nonzero singular values are the principal directions with nonzero variance. For $q=\min(n,p)$, the corresponding sample-covariance eigenvalues are
 $$
-\lambda_i=\frac{\sigma_i^2}{n-1}.
+\lambda_i=\frac{\sigma_i^2}{n-1},\qquad i=1,\ldots,q.
 $$
+If $p>n$, the thin SVD does not include the additional $p-n$ directions in $\ker(X_c)$; these are zero-eigenvalue directions of the $p\times p$ covariance matrix. Zero singular values retained within the thin SVD also correspond to zero-variance directions.
 
 Computing the SVD directly avoids explicitly forming the covariance matrix and is often preferable numerically for dense data. The algorithm choice depends on matrix size, sparsity and accuracy requirements.
 
@@ -190,7 +191,7 @@ The first component explains $2/(2+0)=100\%$ of the total variance. The centred 
 | First component? | Leading eigenvector of the sample covariance |
 | Scores? | $Z=X_cW_k$ |
 | Reconstruction? | $\widehat X_c=X_cW_kW_k^T$ |
-| SVD link? | Right singular vectors of centred $X_c$ are principal directions |
+| SVD link? | Right singular vectors for nonzero singular values span the nonzero-variance principal directions; a thin SVD may omit additional null directions when $p>n$ |
 | Explained variance? | $\lambda_i/\operatorname{tr}(S)$, if total variance is positive |
 | Does high variance imply predictive relevance? | No |
 | Fit before train/test split? | No; fit on training data only |

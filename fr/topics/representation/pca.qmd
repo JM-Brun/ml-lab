@@ -102,10 +102,11 @@ Si la matrice de données centrées admet la décomposition
 $$
 X_c=U\Sigma V^T,
 $$
-les colonnes de $V$ sont les directions principales et les valeurs propres de la covariance empirique sont
+Les colonnes de $V$ associées aux valeurs singulières non nulles sont les directions principales de variance non nulle. En posant $q=\min(n,p)$, les valeurs propres correspondantes de la covariance empirique sont
 $$
-\lambda_i=\frac{\sigma_i^2}{n-1}.
+\lambda_i=\frac{\sigma_i^2}{n-1},\qquad i=1,\ldots,q.
 $$
+Si $p>n$, la SVD mince ne représente pas les $p-n$ directions supplémentaires de $\ker(X_c)$ ; elles correspondent à des valeurs propres nulles de la covariance ($p\times p$). Les valeurs singulières nulles conservées dans la SVD mince correspondent elles aussi à des directions de variance nulle.
 
 Calculer directement la SVD évite de former explicitement la matrice de covariance et est souvent préférable numériquement pour des données denses. Le choix de l'algorithme dépend de la taille de la matrice, de sa parcimonie et de la précision recherchée.
 
@@ -191,7 +192,7 @@ La première composante explique $2/(2+0)=100\%$ de la variance totale. La matri
 | Première composante ? | Vecteur propre dominant de la covariance empirique |
 | Scores ? | $Z=X_cW_k$ |
 | Reconstruction ? | $\widehat X_c=X_cW_kW_k^T$ |
-| Lien SVD ? | Les vecteurs singuliers droits de $X_c$ sont les directions principales |
+| Lien SVD ? | Les vecteurs singuliers droits associés aux valeurs non nulles engendrent les directions de variance non nulle ; si $p>n$, la SVD mince peut omettre des directions supplémentaires du noyau |
 | Variance expliquée ? | $\lambda_i/\operatorname{tr}(S)$, si la variance totale est positive |
 | Variance élevée = pertinence prédictive ? | Non |
 | Ajuster avant le découpage train/test ? | Non, ajuster sur l'entraînement uniquement |

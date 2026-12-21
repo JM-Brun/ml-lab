@@ -52,7 +52,7 @@ flowchart TB
  A --> C["S = XcᵀXc / (n−1)"]
  C --> E["Vecteurs propres = directions principales"]
  B --> D["Xc = UΣVᵀ"]
- D --> F["Colonnes de V = directions principales"]
+ D --> F["Colonnes non nulles de V = directions de variance non nulle"]
  E --> G["λᵢ = σᵢ² / (n−1)"]
  F --> G
 ```

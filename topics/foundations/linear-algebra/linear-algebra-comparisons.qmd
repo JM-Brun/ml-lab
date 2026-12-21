@@ -22,20 +22,20 @@ For a centred observations-by-features matrix $X_c\in\mathbb R^{n\times p}$, wit
 $$
 X_c=U\Sigma V^T.
 $$
-The columns of $V$ are the principal directions. Under the sample-covariance convention,
+The columns of $V$ associated with nonzero singular values span the principal directions with nonzero variance. With $q=\min(n,p)$ and the sample-covariance convention,
 $$
 S=\frac{X_c^TX_c}{n-1},
 \qquad
-\lambda_i(S)=\frac{\sigma_i^2}{n-1}.
+\lambda_i(S)=\frac{\sigma_i^2}{n-1},\quad i=1,\ldots,q.
 $$
-Thus PCA can be computed through the SVD of centred data, or through the eigendecomposition of its covariance matrix. These are two computational routes to the same principal subspaces in exact arithmetic.
+If $p>n$, the thin SVD omits the additional $p-n$ directions in $\ker(X_c)$; these complete the zero-eigenvalue subspace of the $p\times p$ covariance matrix. Zero singular values retained within the thin SVD also correspond to zero-variance directions. Thus the SVD and covariance eigendecomposition yield the same nonzero principal subspaces in exact arithmetic, while the full covariance eigendecomposition also represents the entire zero-eigenvalue subspace.
 
 **Important choices:** centring is part of ordinary covariance PCA; scaling each feature changes the metric and therefore the result. The SVD itself does not decide whether data should be centred or standardised.
 
 ```{mermaid}
 flowchart LR
  X["Centred data Xc"] --> D["SVD: Xc = UΣVᵀ"]
- D --> V["Columns of V: PCA directions"]
+ D --> V["Nonzero columns of V: nonzero-variance PCA directions"]
  D --> S["Singular values σᵢ"]
  S --> L["Covariance eigenvalues: σᵢ² / (n − 1)"]
  C["Covariance: XcᵀXc / (n − 1)"] --> E["Eigenvectors and eigenvalues"]
