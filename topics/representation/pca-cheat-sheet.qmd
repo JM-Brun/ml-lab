@@ -52,7 +52,7 @@ flowchart TB
  A --> C["S = XcᵀXc / (n−1)"]
  C --> E["Eigenvectors = principal directions"]
  B --> D["Xc = UΣVᵀ"]
- D --> F["Columns of V = principal directions"]
+ D --> F["Nonzero columns of V = nonzero-variance principal directions"]
  E --> G["λᵢ = σᵢ² / (n−1)"]
  F --> G
 ```
