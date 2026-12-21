@@ -27,7 +27,7 @@ flowchart LR
 $$
 A=U\Sigma V^T.
 $$
-For real matrices, $U$ and $V$ are orthogonal; singular values on $\Sigma$ are nonnegative. For complex matrices, $U$ and $V$ are unitary, and every transpose $^T$ in the formulas below is replaced by the conjugate transpose $^*$. The following formulas are written for the real case.
+In the **full SVD** of a real matrix, $U$ and $V$ are square orthogonal matrices. In the thin/economy and rank-compact forms, they are generally rectangular matrices with orthonormal columns, not orthogonal matrices. For complex matrices, the corresponding full factors are unitary, while reduced factors have orthonormal columns; every transpose $^T$ below is replaced by the conjugate transpose $^*$. The formulas below use the real case.
 
 ## Three objects, three roles
 

@@ -81,7 +81,7 @@ Signs can flip, and rotations are possible within singular subspaces associated 
 
 <details><summary><strong>15 · What changes for a complex-valued matrix?</strong></summary>
 
-The SVD uses unitary factors and conjugate transpose: $A=U\Sigma V^*$, not ordinary transpose.
+For the full complex SVD, $U$ and $V$ are unitary. In reduced forms, their columns are orthonormal. The decomposition uses conjugate transpose: $A=U\Sigma V^*$.
 </details>
 
 [Visual cheat sheet](svd-cheat-sheet.qmd) · [Full explanation](svd.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/svd-flashcards.qmd)
