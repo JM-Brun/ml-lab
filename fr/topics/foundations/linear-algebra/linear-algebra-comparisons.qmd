@@ -22,13 +22,13 @@ Pour une matrice centrée observations × variables $X_c\in\mathbb R^{n\times p}
 $$
 X_c=U\Sigma V^T.
 $$
-Les colonnes de $V$ sont les directions principales. Avec la convention de covariance empirique,
-$$
+Les colonnes de $V$ associées aux valeurs singulières non nulles engendrent les directions principales de variance non nulle. En posant $q=\min(n,p)$ et avec la convention de covariance empirique,
+$
 S=\frac{X_c^TX_c}{n-1},
 \qquad
-\lambda_i(S)=\frac{\sigma_i^2}{n-1}.
-$$
-L'ACP peut donc être calculée par la SVD des données centrées ou par la décomposition spectrale de leur matrice de covariance. En arithmétique exacte, ces deux voies de calcul donnent les mêmes sous-espaces principaux.
+\lambda_i(S)=\frac{\sigma_i^2}{n-1},\quad i=1,\ldots,q.
+$
+Si $p>n$, la SVD mince omet les $p-n$ directions supplémentaires de $\ker(X_c)$ ; elles complètent le sous-espace propre associé à la valeur propre nulle de la covariance ($p\times p$). Les valeurs singulières nulles conservées dans la SVD mince correspondent elles aussi à des directions de variance nulle. La SVD et la décomposition spectrale de la covariance donnent donc les mêmes sous-espaces principaux de variance non nulle en arithmétique exacte, tandis que la décomposition complète de la covariance représente également tout le sous-espace propre associé à zéro.
 
 **Choix déterminants :** le centrage fait partie de l'ACP usuelle fondée sur la covariance ; réduire chaque variable change la métrique et donc le résultat. La SVD, à elle seule, ne décide pas si les données doivent être centrées ou standardisées.
 
