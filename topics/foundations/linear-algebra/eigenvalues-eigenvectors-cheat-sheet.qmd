@@ -51,6 +51,8 @@ $$
 $$
 A matrix is diagonalizable over a field iff it has a basis of eigenvectors over that field. A repeated eigenvalue does not by itself imply failure of diagonalization.
 
+**Diagnostic example — repeated eigenvalue, defective matrix.** For $J=\begin{bmatrix}1&1\\0&1\end{bmatrix}$, the characteristic polynomial is $(1-\lambda)^2$, so $m_a(1)=2$. But $E_1=\ker(J-I)=\operatorname{span}\{(1,0)^T\}$, hence $m_g(1)=1$: there are not enough independent eigenvectors to diagonalize $J$.
+
 ## The special power of symmetry
 
 ```{mermaid}

@@ -84,4 +84,9 @@ Lorsque plusieurs valeurs propres forment un groupe séparé du reste du spectre
 Toute matrice n'est pas diagonalisable sur le corps choisi ; même si elle l'est, une base propre mal conditionnée peut rendre les calculs numériquement sensibles.
 </details>
 
+<details><summary><strong>16 · Pourquoi $J=\begin{bmatrix}1&1\\0&1\end{bmatrix}$ n'est-elle pas diagonalisable ?</strong></summary>
+
+La valeur propre $1$ est de multiplicité algébrique $2$, mais $E_1=\ker(J-I)=\operatorname{Vect}\{(1,0)^T\}$ est de dimension $1$. Il n'existe donc pas deux vecteurs propres indépendants.
+</details>
+
 [Fiche visuelle](eigenvalues-eigenvectors-cheat-sheet.qmd) · [Explication complète](eigenvalues-eigenvectors.qmd) · [English](../../../../topics/foundations/linear-algebra/eigenvalues-eigenvectors-flashcards.qmd)

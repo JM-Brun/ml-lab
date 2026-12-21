@@ -84,4 +84,9 @@ When eigenvalues form a cluster separated from the rest of the spectrum, small p
 Not every matrix is diagonalizable over the chosen field; even when it is, an ill-conditioned eigenvector basis can make computations numerically sensitive.
 </details>
 
+<details><summary><strong>16 · For $J=\begin{bmatrix}1&1\\0&1\end{bmatrix}$, why is the matrix not diagonalizable?</strong></summary>
+
+The eigenvalue $1$ has algebraic multiplicity $2$, but $E_1=\ker(J-I)=\operatorname{span}\{(1,0)^T\}$ has dimension $1$. There are not two independent eigenvectors.
+</details>
+
 [Visual cheat sheet](eigenvalues-eigenvectors-cheat-sheet.qmd) · [Full explanation](eigenvalues-eigenvectors.qmd) · [Français](../../../fr/topics/foundations/linear-algebra/eigenvalues-eigenvectors-flashcards.qmd)
