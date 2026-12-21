@@ -40,7 +40,7 @@ Matrix products represent composition; the rightmost map acts first.
 
 <details><summary><strong>7 · What does an orthogonal matrix preserve?</strong></summary>
 
-Inner products, Euclidean lengths and angles, since $Q^TQ=I$.
+For a square orthogonal matrix, $Q^TQ=QQ^T=I$, so it preserves inner products, Euclidean lengths and angles.
 </details>
 
 <details><summary><strong>8 · When is Ax + b linear?</strong></summary>

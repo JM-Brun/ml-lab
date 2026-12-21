@@ -71,7 +71,7 @@ Si $A:U\to V$ et $B:V\to W$, alors $BA:U\to W$ : on lit la composition de droite
 - **Engendré :** ensemble des combinaisons linéaires d'une famille.
 - **Base :** famille libre et génératrice ; les coordonnées dépendent de la base choisie.
 - **Rang :** nombre de directions indépendantes dans l'image.
-- **Matrice orthogonale :** $Q^TQ=I$ ; conserve longueurs et angles.
+- **Matrice orthogonale :** une matrice carrée réelle $Q$ telle que $Q^TQ=QQ^T=I$ ; conserve longueurs et angles.
 - **Affine ou linéaire :** $Ax+b$ est linéaire seulement si $b=0$.
 
 ## Exemple calculé pas à pas
