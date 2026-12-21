@@ -23,12 +23,12 @@ $$
 X_c=U\Sigma V^T.
 $$
 The columns of $V$ associated with nonzero singular values span the principal directions with nonzero variance. With $q=\min(n,p)$ and the sample-covariance convention,
-$
+$$
 S=\frac{X_c^TX_c}{n-1},
 \qquad
 \lambda_i(S)=\frac{\sigma_i^2}{n-1},\quad i=1,\ldots,q.
-$
-If $p>n, the thin SVD omits the additional $p-n$ directions in $\ker(X_c)$; these complete the zero-eigenvalue subspace of the $p\times p$ covariance matrix. Zero singular values retained within the thin SVD also correspond to zero-variance directions. Thus the SVD and covariance eigendecomposition yield the same nonzero principal subspaces in exact arithmetic, while the full covariance eigendecomposition also represents the entire zero-eigenvalue subspace.
+$$
+If $p>n$, the thin SVD omits the additional $p-n$ directions in $\ker(X_c)$; these complete the zero-eigenvalue subspace of the $p\times p$ covariance matrix. Zero singular values retained within the thin SVD also correspond to zero-variance directions. Thus the SVD and covariance eigendecomposition yield the same nonzero principal subspaces in exact arithmetic, while the full covariance eigendecomposition also represents the entire zero-eigenvalue subspace.
 
 **Important choices:** centring is part of ordinary covariance PCA; scaling each feature changes the metric and therefore the result. The SVD itself does not decide whether data should be centred or standardised.
 
