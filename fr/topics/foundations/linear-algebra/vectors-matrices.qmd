@@ -101,7 +101,7 @@ $$
 \|x\|_2=\sqrt{x^Tx}.
 $$
 
-Une matrice carrée réelle $Q$ est **orthogonale** si $Q^TQ=I$. Elle préserve les produits scalaires, les longueurs et les angles. Pour des vecteurs complexes, le produit scalaire fait intervenir la transposée conjuguée (et non la simple transposée).
+Une matrice carrée réelle $Q$ est **orthogonale** si $Q^TQ=QQ^T=I$. Elle préserve les produits scalaires, les longueurs et les angles. Pour des vecteurs complexes, le produit scalaire fait intervenir la transposée conjuguée (et non la simple transposée).
 
 L'orthogonalité est centrale en algèbre linéaire numérique : elle permet de changer de base sans déformer la géométrie euclidienne et intervient notamment dans la SVD et l'ACP.
 
@@ -156,7 +156,7 @@ Le noyau est réduit au vecteur nul : l'application est injective. En revanche, 
 | Qu'est-ce que le rang ? | La dimension de l'espace colonne (ou de l'espace ligne) |
 | Que dit le théorème du rang ? | $\operatorname{rang}(A)+\dim\ker(A)=n$ |
 | Que représente un produit matriciel ? | Une composition d'applications linéaires |
-| Qu'est-ce qu'une matrice orthogonale ? | Une matrice carrée réelle $Q$ telle que $Q^TQ=I$ |
+| Qu'est-ce qu'une matrice orthogonale ? | Une matrice carrée réelle $Q$ telle que $Q^TQ=QQ^T=I$ |
 
 ## Références mathématiques
 

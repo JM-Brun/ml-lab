@@ -79,7 +79,7 @@ The order is right-to-left. If $A$ is $m\times n$ and $B$ is $p\times m$, then $
 
 ## 6. Inner products and orthogonality
 
-For real vectors, $\langle x,y\rangle=x^Ty$ and $\|x\|_2=\sqrt{x^Tx}$. A matrix $Q$ is orthogonal when $Q^TQ=I$; it preserves inner products and Euclidean norms. For complex vectors, use the conjugate transpose.
+For real vectors, $\langle x,y\rangle=x^Ty$ and $\|x\|_2=\sqrt{x^Tx}$. A square matrix $Q$ is orthogonal when $Q^TQ=QQ^T=I$; it preserves inner products and Euclidean norms. For complex vectors, use the conjugate transpose.
 
 ## 7. Worked example
 
@@ -122,8 +122,7 @@ The columns are the images of the standard basis vectors. They are linearly inde
 | Rank? | Dimension of column space (or row space) |
 | Rank–nullity? | $\operatorname{rank}(A)+\operatorname{nullity}(A)=n$ |
 | Matrix product? | Composition of linear maps |
-| Orthogonal matrix? | $Q^TQ=I$; preserves Euclidean geometry |
-
+| Orthogonal matrix? | A **square** matrix $Q$ with $Q^TQ=QQ^T=I$; preserves Euclidean geometry |
 
 ## Mathematical references
 
