@@ -51,6 +51,8 @@ $$
 $$
 Une matrice est diagonalisable sur un corps si et seulement si elle possède une base de vecteurs propres sur ce corps. Une valeur propre répétée n'implique pas à elle seule une non-diagonalisabilité.
 
+**Exemple diagnostique — valeur propre répétée, matrice défectueuse.** Pour $J=\begin{bmatrix}1&1\\0&1\end{bmatrix}$, le polynôme caractéristique est $(1-\lambda)^2$, donc $m_a(1)=2$. Mais $E_1=\ker(J-I)=\operatorname{Vect}\{(1,0)^T\}$, d'où $m_g(1)=1$ : il n'y a pas assez de vecteurs propres indépendants pour diagonaliser $J$.
+
 ## Le cas privilégié des matrices symétriques
 
 ```{mermaid}
