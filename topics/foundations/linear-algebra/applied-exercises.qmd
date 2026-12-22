@@ -184,7 +184,7 @@ A rank-two matrix has exactly two nonzero singular values, $\sigma_1=4$ and $\si
 <details>
 <summary><strong>Worked solution</strong></summary>
 
-For a rank-$k$ truncated SVD, the residual singular values are $\sigma_{k+1},\ldots,\sigma_r$, where $r=\operatorname{rank}(A)$. Consequently,
+Assume the singular values are ordered $\sigma_1\ge\cdots\ge\sigma_r>0$, with $r=\operatorname{rank}(A)$, and choose a truncation rank $k$ such that $0\le k<r$. The residual singular values are then $\sigma_{k+1},\ldots,\sigma_r$, so
 
 $$
 \|A-A_k\|_F=\sqrt{\sum_{i=k+1}^{r}\sigma_i^2},
