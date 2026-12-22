@@ -184,7 +184,7 @@ Une matrice de rang exactement deux possède les valeurs singulières non nulles
 <details>
 <summary><strong>Corrigé détaillé</strong></summary>
 
-Pour une SVD tronquée au rang $k$, les valeurs singulières résiduelles sont $\sigma_{k+1},\ldots,\sigma_r$, où $r=\operatorname{rang}(A)$. On obtient donc
+On ordonne les valeurs singulières selon $\sigma_1\ge\cdots\ge\sigma_r>0$, avec $r=\operatorname{rang}(A)$, et l'on choisit un rang de troncature $k$ tel que $0\le k<r$. Les valeurs singulières résiduelles sont alors $\sigma_{k+1},\ldots,\sigma_r$, d'où
 
 $$
 \|A-A_k\|_F=\sqrt{\sum_{i=k+1}^{r}\sigma_i^2},
