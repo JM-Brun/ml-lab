@@ -184,7 +184,15 @@ Une matrice de rang exactement deux possède les valeurs singulières non nulles
 <details>
 <summary><strong>Corrigé détaillé</strong></summary>
 
-Pour la SVD tronquée $A_1$, la valeur singulière écartée vaut $1$. Ainsi,
+Pour une SVD tronquée au rang $k$, les valeurs singulières résiduelles sont $\sigma_{k+1},\ldots,\sigma_r$, où $r=\operatorname{rang}(A)$. On obtient donc
+
+$$
+\|A-A_k\|_F=\sqrt{\sum_{i=k+1}^{r}\sigma_i^2},
+\qquad
+\|A-A_k\|_2=\sigma_{k+1}.
+$$
+
+Ici, $k=1$, $r=2$ et la seule valeur singulière écartée est $\sigma_2=1$. Les deux erreurs valent donc $1$ :
 
 $$
 \|A-A_1\|_F=\sqrt{1^2}=1,
@@ -192,7 +200,7 @@ $$
 \|A-A_1\|_2=1.
 $$
 
-Le théorème d'Eckart–Young–Mirsky établit que la SVD tronquée minimise l'erreur parmi toutes les matrices de rang au plus un, en normes spectrale et de Frobenius. Ce résultat porte sur la reconstruction de la matrice, pas sur la performance prédictive vis-à-vis d'une cible distincte.
+La norme de Frobenius agrège les carrés des valeurs singulières résiduelles, tandis que la norme spectrale mesure la plus grande valeur singulière restante. Le théorème d'Eckart–Young–Mirsky établit que cette SVD tronquée minimise chacune de ces erreurs parmi toutes les matrices de rang au plus un. Il s'agit d'une garantie de reconstruction matricielle, et non d'une garantie de performance prédictive sur une cible distincte.
 </details>
 
 ## 4. Analyse en composantes principales
